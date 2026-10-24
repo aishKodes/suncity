@@ -1,6 +1,6 @@
 # Hotel The Suncity — pre-launch migration report
 
-Updated after the complete local Next.js rebuild. No production domain, DNS, registrar, email or booking-provider changes have been made.
+Updated for the October 2026 creative redesign. No production domain, DNS, registrar, email or booking-provider changes have been made. The current visual and functional evidence is in `artifacts/redesign/`; the reports at the root of `artifacts/` are from the previous design.
 
 ## Executive result
 
@@ -93,8 +93,9 @@ They use distinct traveller/event intent, link into rooms and services, include 
 ## Booking, contact and lead flow
 
 - The original SwiftBook property URL is preserved unchanged.
-- Dates/guests in the visual booking strip are not falsely claimed as availability inputs; SwiftBook remains the final live source.
-- Call, WhatsApp, email and directions are consistently exposed on desktop and mobile.
+- The booking strip now offers a transparent handoff to SwiftBook. It contains no date/guest fields whose values would be discarded.
+- The live SwiftBook property and its Executive Double, Superior Double and Premium Double labels were verified. The website provides these labels and never invents a category ID. Non-AC availability goes to reservations.
+- Call, email and directions are exposed on desktop and mobile. WhatsApp remains hidden pending hotel confirmation.
 - Room clicks, booking starts, phone, WhatsApp, directions, room views and venue-enquiry events push to `dataLayer` for future GA4 wiring.
 - Forms have client/server validation, a honeypot, timing validation, success and visible failure states.
 
@@ -102,7 +103,7 @@ They use distinct traveller/event intent, link into rooms and services, include 
 
 These are deployment dependencies, not missing frontend work:
 
-1. Set and test `ENQUIRY_WEBHOOK_URL` for real enquiry delivery; without it, forms intentionally return a visible call/WhatsApp fallback.
+1. Set and test `ENQUIRY_WEBHOOK_URL` for real enquiry delivery; without it, forms explicitly report non-delivery and offer a prepared-email/call fallback. Local fixture tests cover success and failure but do not establish real hotel receipt.
 2. Confirm the WhatsApp number is authorised for public use before production.
 3. Ask the hotel to approve the policy copy and confirm the unresolved facts in `questionable-facts.md`.
 4. Add GA4/Search Console identifiers and verify domain ownership in the deployment environment.
@@ -111,12 +112,11 @@ These are deployment dependencies, not missing frontend work:
 
 ## Local quality gates
 
-- Next.js 16 production build: passing.
+- Next.js 16.4.3 production build: passing.
 - TypeScript: passing.
 - ESLint: passing.
 - 101-URL migration crawl: 30 × 200, 41 × 308, 30 × 410, 0 unexpected.
-- Browser console: no errors or warnings in tested flows.
+- Browser console: no unexpected errors in tested flows.
 - Horizontal overflow: none at tested mobile and desktop widths.
-- Lighthouse mobile (local production): **95 Performance / 100 Accessibility / 100 Best Practices / 100 SEO**; FCP 0.9 s, LCP 3.0 s, CLS 0, TBT 0 ms.
-- Lighthouse desktop (local production): **100 Performance / 100 Accessibility / 100 Best Practices / 100 SEO**; FCP 0.2 s, LCP 0.7 s, CLS 0, TBT 0 ms.
-- Lighthouse HTML/JSON reports are stored in `artifacts/`; repeat on public staging because network/CDN behaviour will differ.
+- Current measured Lighthouse runs and their limitations are recorded in `docs/redesign/qa-report.md` and `artifacts/redesign/`. Repeat on public staging because network/CDN behaviour will differ.
+- `migration/url-map.csv` now records every verified local outcome and destination, with no unresolved placeholder mappings. These local checks do not guarantee search rankings after release.

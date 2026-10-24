@@ -4,160 +4,381 @@ import Link from "next/link";
 import { ArrowDown, ArrowUpRight, MapPin } from "lucide-react";
 import { BookingBar } from "@/components/BookingBar";
 import { BookingCTA } from "@/components/BookingCTA";
+import { SunMark } from "@/components/BrandMark";
 import { JsonLd } from "@/components/JsonLd";
-import { RoomCard } from "@/components/RoomCard";
-import { ServiceCard } from "@/components/ServiceCard";
+import { SolarSculpture } from "@/components/SolarSculpture";
 import { StickyMobileCTA } from "@/components/StickyMobileCTA";
 import { hotelFacts } from "@/content/hotel-facts";
-import { localPages, posts, rooms, services } from "@/content/site-content";
+import { rooms } from "@/content/site-content";
 
 export const metadata: Metadata = {
-  title: "Hotel The Suncity | Stay, Gather & Celebrate in Bhubaneswar",
-  description: "A welcoming hotel in Patrapada, Bhubaneswar with four room categories, wedding and event venues, meeting spaces and Brothers Dhaba restaurant.",
+  title: "Hotel The Suncity | The Art of Arriving in Bhubaneswar",
+  description:
+    "A warm welcome in Patrapada, Bhubaneswar. Explore The Suncity’s rooms, wedding and event spaces, meetings and dining. Book directly through SwiftBook.",
   alternates: { canonical: "/" },
 };
 
 export default function Home() {
-  const hotelSchema = {
-    "@context": "https://schema.org",
-    "@type": "Hotel",
-    "@id": "https://hotelthesuncity.com/#hotel",
-    name: hotelFacts.name,
-    url: "https://hotelthesuncity.com/",
-    telephone: hotelFacts.phone.value,
-    email: hotelFacts.emails[0].value,
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "Besides HDFC Bank, in front of Sani Mandir, Patrapada",
-      addressLocality: "Bhubaneswar",
-      addressRegion: "Odisha",
-      postalCode: "751019",
-      addressCountry: "IN",
-    },
-    image: "https://hotelthesuncity.com/images/latest/hero-exterior.webp",
-    sameAs: [hotelFacts.social.facebook, hotelFacts.social.x, hotelFacts.social.youtube],
-  };
-
   return (
     <main id="main-content">
-      <JsonLd data={hotelSchema} />
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@type": "Hotel",
+          "@id": "https://hotelthesuncity.com/#hotel",
+          name: hotelFacts.name,
+          url: "https://hotelthesuncity.com/",
+          telephone: hotelFacts.phone.value,
+          email: hotelFacts.emails[0].value,
+          address: {
+            "@type": "PostalAddress",
+            streetAddress:
+              "Besides HDFC Bank, in front of Sani Mandir, Patrapada",
+            addressLocality: "Bhubaneswar",
+            addressRegion: "Odisha",
+            postalCode: "751019",
+            addressCountry: "IN",
+          },
+          image:
+            "https://hotelthesuncity.com/images/originals/reception/reception-wide.jpg",
+          sameAs: [
+            hotelFacts.social.facebook,
+            hotelFacts.social.x,
+            hotelFacts.social.youtube,
+          ],
+        }}
+      />
 
-      <section className="home-hero" aria-labelledby="home-hero-title">
-        <div className="home-hero__media">
-          <Image src="/images/latest/hero-exterior.webp" alt="Hotel The Suncity campaign view at dusk" fill priority fetchPriority="high" sizes="100vw" />
+      <section className="arrival-hero" aria-labelledby="arrival-title">
+        <div className="arrival-hero__top">
+          <p className="kicker">Hotel The Suncity · Odisha, India</p>
+          <span>A warm welcome awaits</span>
         </div>
-        <div className="home-hero__wash" />
-        <div className="container home-hero__content">
-          <p className="home-hero__eyebrow">Patrapada · Bhubaneswar</p>
-          <h1 id="home-hero-title"><span>Arrive to warmth.</span><em>Stay for the story.</em></h1>
-          <div className="home-hero__foot">
-            <p>Thoughtful rooms, generous gatherings and the kind of welcome that makes a city feel closer.</p>
-            <div className="home-hero__actions">
-              <a className="button button--gold" href={hotelFacts.booking.url} target="_blank" rel="noreferrer" data-track="book_click" data-track-label="hero">Check availability <ArrowUpRight aria-hidden="true" /></a>
-              <Link className="button button--ghost" href="/our-services/banquet-hall-bhubaneswar/">Plan an occasion</Link>
+        <div className="arrival-hero__canvas">
+          <div className="arrival-hero__copy">
+            <span className="arrival-hero__edition">
+              STAY / GATHER / BELONG
+            </span>
+            <h1 id="arrival-title">
+              The art of
+              <br />
+              <em>arriving.</em>
+            </h1>
+            <div className="arrival-hero__intro">
+              <p>
+                Some places make you feel
+                <br />
+                you have arrived.
+                <br />
+                Welcome to The Suncity.
+              </p>
+              <Link className="text-link" href="/rooms/">
+                Find your room <ArrowUpRight aria-hidden="true" />
+              </Link>
+            </div>
+          </div>
+          <figure className="arrival-hero__image">
+            <Image
+              src="/images/originals/reception/reception-wide.jpg"
+              alt="The sun emblem, timber details and daylight-filled reception at Hotel The Suncity"
+              fill
+              sizes="(max-width: 700px) calc(100vw - 44px), 57vw"
+              loading="eager"
+              fetchPriority="high"
+              decoding="sync"
+            />
+            <figcaption>
+              <span>01 — An invitation to slow down</span>
+              <span>THE SUNCITY, BHUBANESWAR</span>
+            </figcaption>
+          </figure>
+          <SolarSculpture className="arrival-hero__sun" />
+          <a className="arrival-hero__scroll" href="#arrival">
+            <span>Step inside</span>
+            <ArrowDown aria-hidden="true" />
+          </a>
+          <span className="arrival-hero__vertical">
+            PATrapada · BHUBANESWAR
+          </span>
+        </div>
+      </section>
+
+      <BookingBar />
+
+      <section className="arrival-story section" id="arrival">
+        <div className="container">
+          <div className="section-meta">
+            <p className="kicker">01 / A sense of arrival</p>
+            <span>Make yourself at home</span>
+          </div>
+          <div className="arrival-story__heading">
+            <h2>
+              A little warmth.
+              <br />A little pause.
+              <br />
+              <em>A place for you.</em>
+            </h2>
+            <div>
+              <SunMark />
+              <p>
+                In a city of ancient temples and new beginnings, The Suncity is
+                a welcoming address for the things that bring you to
+                Bhubaneswar.
+              </p>
+              <p>
+                A room after a long journey. Family gathered for a celebration.
+                Space for the next good idea. It starts here, in Patrapada.
+              </p>
+              <Link className="text-link" href="/about-us/">
+                Our story <ArrowUpRight aria-hidden="true" />
+              </Link>
+            </div>
+          </div>
+          <div className="arrival-story__images">
+            <figure>
+              <Image
+                src="/images/originals/architecture/corridor-wide.jpg"
+                alt="Timber and limestone tones along the hotel’s interior corridor"
+                fill
+                sizes="(max-width: 700px) 100vw, 65vw"
+              />
+              <figcaption>A quieter rhythm, inside.</figcaption>
+            </figure>
+            <figure>
+              <Image
+                src="/images/originals/branding/sun-emblem.jpg"
+                alt="The sculptural sun emblem on the hotel’s reception wall"
+                fill
+                sizes="(max-width: 700px) 65vw, 25vw"
+              />
+              <figcaption>Our welcome, in every detail.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section className="stay-chapter section section--sand" id="stay">
+        <div className="container">
+          <div className="section-meta">
+            <p className="kicker">02 / The room collection</p>
+            <Link className="text-link" href="/rooms/">
+              All four categories <ArrowUpRight aria-hidden="true" />
+            </Link>
+          </div>
+          <div className="stay-chapter__title">
+            <h2>
+              Close the door.
+              <br />
+              <em>Find your quiet.</em>
+            </h2>
+            <p>
+              Warm finishes. Familiar comforts.
+              <br />A space to return to, whatever
+              <br />
+              the city has in store.
+            </p>
+          </div>
+          <div className="stay-chapter__feature">
+            <Link
+              className="stay-chapter__photo"
+              href={rooms[0].href}
+              aria-label="Explore the room: Double Executive"
+            >
+              <Image
+                src={rooms[0].image}
+                alt="Double Executive Room with a timber headboard, writing desk and window"
+                fill
+                sizes="(max-width: 700px) 100vw, 65vw"
+              />
+              <span>
+                Explore the room <ArrowUpRight aria-hidden="true" />
+              </span>
+            </Link>
+            <div className="stay-chapter__detail">
+              <span className="chapter-number">01</span>
+              <p className="kicker">The featured room</p>
+              <h3>
+                Double <br />
+                <em>Executive.</em>
+              </h3>
+              <p>{rooms[0].summary}</p>
+              <div className="stay-chapter__spec">
+                <span>Double bed</span>
+                <span>Writing desk</span>
+                <span>Private bathroom</span>
+              </div>
+              <Link className="text-link" href={rooms[0].href}>
+                Inside the room <ArrowUpRight aria-hidden="true" />
+              </Link>
+            </div>
+          </div>
+          <div className="stay-chapter__others">
+            {rooms.slice(1).map((room, i) => (
+              <Link href={room.href} key={room.slug}>
+                <span>0{i + 2}</span>
+                <div>
+                  <small>{room.eyebrow}</small>
+                  <h3>{room.name}</h3>
+                </div>
+                <ArrowUpRight aria-hidden="true" />
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="gather-chapter section section--ink">
+        <div className="container">
+          <div className="section-meta">
+            <p className="kicker kicker--light">
+              03 / Together is a good place
+            </p>
+            <span>Weddings · Celebrations · Business</span>
+          </div>
+          <div className="gather-chapter__title">
+            <h2>
+              For the moments
+              <br />
+              that become
+              <br />
+              <em>memories.</em>
+            </h2>
+            <SunMark />
+          </div>
+          <figure className="gather-chapter__image">
+            <Image
+              src="/images/originals/banquet/banquet-wide.jpg"
+              alt="The Suncity’s banquet hall with timber ceilings and event seating"
+              fill
+              sizes="100vw"
+            />
+            <figcaption>The banquet hall / Hotel The Suncity</figcaption>
+            <Link
+              className="image-circle-link"
+              href="/our-services/banquet-hall-bhubaneswar/"
+              aria-label="Explore the banquet hall"
+            >
+              <ArrowUpRight aria-hidden="true" />
+            </Link>
+          </figure>
+          <div className="gather-chapter__foot">
+            <p>
+              A ceremony with meaning. An evening with everyone.
+              <br />A room full of ideas. Find a setting for your occasion.
+            </p>
+            <div>
+              <Link href="/our-services/marriage-mandap-bhubaneswar/">
+                Weddings & rituals <ArrowUpRight aria-hidden="true" />
+              </Link>
+              <Link href="/our-services/conference-hall-bhubaneswar/">
+                Meetings & conferences <ArrowUpRight aria-hidden="true" />
+              </Link>
+              <Link href="/our-services/">
+                Every gathering space <ArrowUpRight aria-hidden="true" />
+              </Link>
             </div>
           </div>
         </div>
-        <a className="home-hero__scroll" href="#welcome"><ArrowDown aria-hidden="true" /><span>Discover The Suncity</span></a>
-        <p className="home-hero__note">Campaign image · supplied for the new website</p>
       </section>
 
-      <div className="booking-wrap"><BookingBar /></div>
-
-      <section className="signature-strip" aria-label="Hotel highlights">
-        <div className="container signature-strip__inner">
-          <span>Comfortable rooms</span><i />
-          <span>Celebration spaces</span><i />
-          <span>Business gatherings</span><i />
-          <span>Patrapada address</span>
+      <section className="dining-chapter section">
+        <div className="container dining-chapter__grid">
+          <div className="dining-chapter__art" aria-hidden="true">
+            <div className="dining-chapter__plate">
+              <SunMark />
+              <span>THE SUNCITY</span>
+            </div>
+            <span className="dining-chapter__art-caption">
+              THE SIMPLE PLEASURE OF TOGETHER
+            </span>
+          </div>
+          <div className="dining-chapter__copy">
+            <p className="kicker">04 / At the table</p>
+            <h2>
+              Good company.
+              <br />
+              <em>Time to linger.</em>
+            </h2>
+            <p>
+              Make time for a shared table. Brothers Dhaba is the restaurant
+              named by the hotel, with dining enquiries welcomed directly by the
+              team.
+            </p>
+            <p className="small-copy">
+              For the current menu, service hours or a meal for your group, give
+              us a call.
+            </p>
+            <Link className="text-link" href="/our-services/restaurant/">
+              Dining at The Suncity <ArrowUpRight aria-hidden="true" />
+            </Link>
+          </div>
         </div>
       </section>
 
-      <section className="welcome section" id="welcome">
-        <div className="container welcome__grid">
-          <div className="welcome__copy">
-            <p className="kicker"><span />A Bhubaneswar welcome</p>
-            <h2>Made for the days<br />that <em>matter.</em></h2>
-            <p>Some visits are about rest. Others are about a wedding, a meeting, family or a new chapter in the city. Hotel The Suncity brings those moments together in one warm Patrapada address.</p>
-            <Link className="text-link" href="/about-us/">Meet The Suncity <ArrowUpRight aria-hidden="true" /></Link>
-          </div>
-          <div className="welcome__visuals">
-            <figure className="welcome__main"><Image src="/images/latest/arrival-reception.webp" alt="A warm welcome at the Hotel The Suncity reception" fill sizes="(max-width: 760px) 90vw, 45vw" /></figure>
-            <figure className="welcome__detail"><Image src="/images/latest/sun-emblem.webp" alt="The Suncity sun emblem detail" fill sizes="(max-width: 760px) 42vw, 19vw" /></figure>
-            <span className="welcome__monogram">S</span>
-          </div>
-        </div>
-      </section>
-
-      <section className="home-stay section section--cream">
+      <section className="city-chapter section section--sand">
         <div className="container">
-          <div className="section-intro section-intro--spread">
-            <div><p className="kicker"><span />Stay</p><h2>Four ways to feel<br /><em>at home.</em></h2></div>
-            <div><p>Explore every room category retained from the hotel’s former website. Live rates and current configurations are always confirmed when you book.</p><Link className="text-link" href="/rooms/">View all rooms <ArrowUpRight aria-hidden="true" /></Link></div>
+          <div className="section-meta">
+            <p className="kicker">05 / Beyond the door</p>
+            <span>Bhubaneswar, Odisha</span>
           </div>
-          <div className="home-stay__grid">{rooms.map((room, index) => <RoomCard key={room.slug} room={room} index={index} />)}</div>
-        </div>
-      </section>
-
-      <section className="celebration-feature">
-        <div className="celebration-feature__media"><Image src="/images/latest/wedding-lifestyle.webp" alt="Styled wedding celebration at Hotel The Suncity" fill sizes="100vw" /></div>
-        <div className="celebration-feature__veil" />
-        <div className="container celebration-feature__content">
-          <p className="kicker kicker--light"><span />Weddings & celebrations</p>
-          <p className="celebration-feature__script">The beautiful beginning</p>
-          <h2>Your moment.<br /><em>Beautifully held.</em></h2>
-          <p>From the rituals of a marriage mandap to the energy of a full reception, create a celebration with space for every part of the story.</p>
-          <Link className="button button--gold" href="/our-services/marriage-mandap-bhubaneswar/">Explore weddings <ArrowUpRight aria-hidden="true" /></Link>
-          <span className="visual-note">Styled wedding image supplied for the new website.</span>
-        </div>
-      </section>
-
-      <section className="home-services section">
-        <div className="container">
-          <div className="section-intro section-intro--spread">
-            <div><p className="kicker"><span />Gather & dine</p><h2>Every occasion<br /><em>has its room.</em></h2></div>
-            <div><p>Six distinct offerings—from grand celebrations to focused meetings and meals around a shared table.</p><Link className="text-link" href="/our-services/">Explore every service <ArrowUpRight aria-hidden="true" /></Link></div>
+          <div className="city-chapter__grid">
+            <div>
+              <h2>
+                An ancient city.
+                <br />
+                <em>A new story.</em>
+              </h2>
+              <p>
+                Temple trails and everyday discoveries. Family visits and fresh
+                beginnings. Start in Patrapada, then find your own Bhubaneswar.
+              </p>
+              <Link className="text-link" href="/near-by-tourists-attractions/">
+                Explore the city <ArrowUpRight aria-hidden="true" />
+              </Link>
+              <div className="city-chapter__address">
+                <MapPin aria-hidden="true" />
+                <p>{hotelFacts.address.value}</p>
+              </div>
+            </div>
+            <div className="city-links">
+              {[
+                {
+                  label: "AIIMS Bhubaneswar",
+                  href: "/hotel-near-aiims-bhubaneswar/",
+                },
+                {
+                  label: "Khandagiri & Udayagiri",
+                  href: "/hotel-near-khandagiri-bhubaneswar/",
+                },
+                {
+                  label: "SOA University",
+                  href: "/hotel-near-near-soa-university-bhubaneswar/",
+                },
+                {
+                  label: "Wonderla Bhubaneswar",
+                  href: "/hotel-near-near-near-wonderla-bhubaneswar/",
+                },
+              ].map((item, i) => (
+                <Link key={item.href} href={item.href}>
+                  <small>0{i + 1}</small>
+                  <span>{item.label}</span>
+                  <ArrowUpRight aria-hidden="true" />
+                </Link>
+              ))}
+              <a
+                className="city-links__directions"
+                href={hotelFacts.directionsUrl}
+                target="_blank"
+                rel="noreferrer"
+                data-track="get_directions"
+              >
+                Plan your arrival with live directions{" "}
+                <ArrowUpRight aria-hidden="true" />
+              </a>
+            </div>
           </div>
-          <div className="home-services__grid">{services.slice(1).map((service, index) => <ServiceCard key={service.slug} service={service} index={index + 1} featured={index === 0} />)}</div>
         </div>
       </section>
-
-      <section className="design-story section section--ink">
-        <div className="container">
-          <div className="design-story__headline"><p className="kicker kicker--light"><span />A sense of place</p><h2>Warm wood.<br />Quiet light.<br /><em>A golden welcome.</em></h2></div>
-          <div className="design-story__mosaic">
-            <figure className="design-story__one"><Image src="/images/latest/buddha-stairwell.webp" alt="Buddha artwork and warm-lit staircase at The Suncity" fill sizes="(max-width: 760px) 100vw, 48vw" /></figure>
-            <figure className="design-story__two"><Image src="/images/latest/13-corridor.webp" alt="Warm hotel corridor" fill sizes="(max-width: 760px) 48vw, 22vw" /></figure>
-            <figure className="design-story__three"><Image src="/images/latest/15-sun-emblem-detail.webp" alt="Golden sun emblem architectural detail" fill sizes="(max-width: 760px) 48vw, 22vw" /></figure>
-            <p>Designed around a palette of walnut, cream stone and sunlit gold—the details give The Suncity its unmistakable warmth.</p>
-          </div>
-        </div>
-      </section>
-
-      <section className="neighbourhood section">
-        <div className="container neighbourhood__grid">
-          <div className="neighbourhood__copy"><p className="kicker"><span />Your Bhubaneswar base</p><h2>Close to what<br /><em>brings you here.</em></h2><p>Patrapada is a practical starting point for south Bhubaneswar. Plan each journey with live maps; city traffic and routes can change.</p></div>
-          <div className="neighbourhood__links">
-            {Object.entries(localPages).map(([slug, page], index) => <Link key={slug} href={`/${slug}/`}><span>{String(index + 1).padStart(2, "0")}</span><strong>{page.intent}</strong><ArrowUpRight aria-hidden="true" /></Link>)}
-            <Link href="/near-by-tourists-attractions/"><span>05</span><strong>Explore the city</strong><ArrowUpRight aria-hidden="true" /></Link>
-          </div>
-        </div>
-      </section>
-
-      <section className="journal-preview section section--cream">
-        <div className="container">
-          <div className="section-intro section-intro--spread"><div><p className="kicker"><span />The Suncity journal</p><h2>Notes from<br /><em>Bhubaneswar.</em></h2></div><Link className="text-link" href="/news/">Read the journal <ArrowUpRight aria-hidden="true" /></Link></div>
-          <div className="journal-preview__grid">{posts.slice(0, 3).map((post) => <article key={post.path}><Link className="journal-preview__image" href={post.path} aria-label={`Read ${post.title}`}><Image src={post.image} alt="" fill sizes="(max-width: 760px) 100vw, 33vw" /></Link><p>{post.category} · {post.date}</p><h3><Link href={post.path}>{post.title}</Link></h3></article>)}</div>
-        </div>
-      </section>
-
-      <section className="home-location section">
-        <div className="container home-location__grid">
-          <div className="home-location__map"><iframe src={hotelFacts.mapEmbedUrl} title="Map showing Hotel The Suncity in Patrapada, Bhubaneswar" loading="lazy" referrerPolicy="no-referrer-when-downgrade" /></div>
-          <div className="home-location__copy"><p className="kicker"><span />Find us</p><h2>A warm arrival<br /><em>in Patrapada.</em></h2><p><MapPin aria-hidden="true" />{hotelFacts.address.value}</p><div><a className="button button--dark" href={hotelFacts.directionsUrl} target="_blank" rel="noreferrer" data-track="get_directions">Get directions <ArrowUpRight aria-hidden="true" /></a><Link className="text-link" href="/contact-us/">Contact the hotel <ArrowUpRight aria-hidden="true" /></Link></div></div>
-        </div>
-      </section>
-
       <BookingCTA />
       <StickyMobileCTA />
     </main>

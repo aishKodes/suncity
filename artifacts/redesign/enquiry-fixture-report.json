@@ -1,0 +1,31 @@
+{
+  "testedAt": "2026-10-24T12:12:34.720Z",
+  "mode": "LOCAL FIXTURE ONLY — no real hotel delivery",
+  "tests": [
+    {
+      "name": "Venue submission forwards the agreed payload and returns success",
+      "passed": true
+    },
+    {
+      "name": "Contact submission is correctly identified",
+      "passed": true
+    },
+    {
+      "name": "A failed delivery returns 502, never a false success",
+      "passed": true
+    },
+    {
+      "name": "Validation failure does not reach the receiver",
+      "passed": true
+    },
+    {
+      "name": "Contact form success message and reset after actual local delivery",
+      "passed": true
+    },
+    {
+      "name": "Venue form success message and reset after actual local delivery",
+      "passed": true
+    }
+  ],
+  "received": 5
+}

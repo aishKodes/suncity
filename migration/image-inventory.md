@@ -1,4 +1,6 @@
-# Image inventory and enhancement plan
+# Image inventory and enhancement plan — historical record
+
+The October 2026 redesign supersedes this earlier enhancement plan. Its current audit is in `docs/redesign/content-and-assets.md`, `content/content-audit.ts` and `artifacts/redesign/media-audit.json`. The redesigned pages use original hotel photography only; generated campaign files and enhancements are retained as archives. Premium and Non-AC originals have now been recovered from their matching room pages. The notes below describe the previous build.
 
 No new photo collection was included with the supplied brief. The staging build therefore uses identifiable Hotel The Suncity photography recovered from the live site. Generic theme/demo photography was excluded.
 

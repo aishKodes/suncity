@@ -1,66 +1,345 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { BookingCTA } from "@/components/BookingCTA";
-import { FAQSection } from "@/components/FAQSection";
-import { JsonLd } from "@/components/JsonLd";
-import { PageHero } from "@/components/PageHero";
-import { StickyMobileCTA } from "@/components/StickyMobileCTA";
-import { VenueQuoteForm } from "@/components/VenueQuoteForm";
+import { BookingCTA } from "./BookingCTA";
+import { SunMark } from "./BrandMark";
+import { FAQSection } from "./FAQSection";
+import { JsonLd } from "./JsonLd";
+import { PhotoGallery } from "./PhotoGallery";
+import { StickyMobileCTA } from "./StickyMobileCTA";
+import { VenueQuoteForm } from "./VenueQuoteForm";
 import { hotelFacts } from "@/content/hotel-facts";
-import type { Service } from "@/content/site-content";
+import { services, type Service } from "@/content/site-content";
 
 export function ServiceDetail({ service }: { service: Service }) {
   const isRestaurant = service.slug === "restaurant";
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": isRestaurant ? "Restaurant" : "Service",
-    name: service.name,
-    url: `https://hotelthesuncity.com${service.href}`,
-    image: `https://hotelthesuncity.com${service.image}`,
-    provider: { "@id": "https://hotelthesuncity.com/#hotel" },
-    areaServed: "Bhubaneswar",
-  };
-
   return (
     <main id="main-content">
-      <JsonLd data={schema} />
-      <PageHero eyebrow={service.eyebrow} title={service.name} description={service.summary} image={service.image} parent={{ label: "Services", href: "/our-services/" }} cta={{ label: isRestaurant ? "Call the hotel" : "Plan your occasion", href: isRestaurant ? hotelFacts.phoneHref : "#enquire" }} note={service.imageNote} />
-
-      <section className="split-story section">
-        <div className="container split-story__grid">
-          <div><p className="kicker"><span />{isRestaurant ? "At the table" : "The experience"}</p><h2>{isRestaurant ? <>Come together<br /><em>over good food.</em></> : <>A setting shaped<br /><em>around your moment.</em></>}</h2></div>
-          <div className="prose-block"><p>{service.introduction}</p><p>{service.audience}</p>{!isRestaurant && <a className="text-link" href="#enquire" data-track="venue_enquiry_start">Start planning <ArrowUpRight aria-hidden="true" /></a>}</div>
-        </div>
-      </section>
-
-      <section className="editorial-gallery section section--ink" aria-label={`${service.name} gallery`}>
-        <div className="container editorial-gallery__grid">
-          {service.gallery.map((image, index) => <figure key={image} className={`editorial-gallery__item editorial-gallery__item--${index + 1}`}><Image src={image} alt={`${service.name} ${index + 1}`} fill sizes={index === 0 ? "(max-width: 760px) 100vw, 60vw" : "(max-width: 760px) 100vw, 40vw"} /></figure>)}
-        </div>
-      </section>
-
-      <section className="feature-section section">
-        <div className="container">
-          <div className="section-intro"><p className="kicker"><span />At a glance</p><h2>{isRestaurant ? <>Dining at<br /><em>The Suncity.</em></> : <>Gather, celebrate<br /><em>and make it yours.</em></>}</h2></div>
-          <div className="feature-list">{service.highlights.map((item, index) => <article key={item}><span>{String(index + 1).padStart(2, "0")}</span><h3>{item}</h3></article>)}</div>
-          <p className="fact-disclaimer">{isRestaurant ? "Current menus, opening times and table availability should be confirmed directly with the hotel." : "Room capacities, layouts, décor and inclusions are confirmed with the events team for each enquiry."}</p>
-          <Link className="text-link" href="/our-services/">Explore every service <ArrowUpRight aria-hidden="true" /></Link>
-        </div>
-      </section>
-
-      <FAQSection items={isRestaurant ? [
-        { question: "What are the current restaurant opening times?", answer: "Please call the hotel to confirm current opening times before visiting, as operating hours were not reliably stated on the former website." },
-        { question: "Can hotel guests dine at the restaurant?", answer: "The restaurant is presented by the hotel as part of its dining offering. Confirm current service and meal arrangements directly with the hotel." },
-        { question: "Can I enquire about dining for a group?", answer: `Yes. Call ${hotelFacts.phone.value} and share the date and approximate group size.` },
-      ] : [
-        { question: `How many guests can the ${service.name} hold?`, answer: "Capacity depends on the final room, seating layout and event requirements. The events team will confirm a suitable arrangement for your enquiry." },
-        { question: "Can the layout be adapted for my occasion?", answer: "The hotel discusses seating and event flow around each occasion. Share the event type, preferred date and expected guest count when enquiring." },
-        { question: "Can guests also book rooms at the hotel?", answer: "The hotel has four established room categories. Room availability and group arrangements should be checked separately with the booking team." },
-        { question: "How do I request a venue quote?", answer: "Use the short enquiry form on this page, call the hotel or continue the conversation on WhatsApp." },
-      ]} />
-
-      {!isRestaurant && <section className="enquiry-section section" id="enquire"><div className="container enquiry-grid"><div className="enquiry-copy"><p className="kicker"><span />Plan with us</p><h2>Tell us about<br /><em>your occasion.</em></h2><p>Share the essential details and continue the conversation with the hotel’s events team.</p><a className="text-link" href={hotelFacts.whatsappHref} target="_blank" rel="noreferrer">WhatsApp the team <ArrowUpRight aria-hidden="true" /></a></div><VenueQuoteForm /></div></section>}
+      <JsonLd
+        data={
+          isRestaurant
+            ? {
+                "@context": "https://schema.org",
+                "@type": "Restaurant",
+                name: service.name,
+                url: `https://hotelthesuncity.com${service.href}`,
+                telephone: hotelFacts.phone.value,
+                containedInPlace: {
+                  "@id": "https://hotelthesuncity.com/#hotel",
+                },
+                address: {
+                  "@type": "PostalAddress",
+                  streetAddress: "Patrapada",
+                  addressLocality: "Bhubaneswar",
+                  addressRegion: "Odisha",
+                  postalCode: "751019",
+                  addressCountry: "IN",
+                },
+              }
+            : {
+                "@context": "https://schema.org",
+                "@type": "Service",
+                name: service.name,
+                url: `https://hotelthesuncity.com${service.href}`,
+                image: `https://hotelthesuncity.com${service.image}`,
+                provider: { "@id": "https://hotelthesuncity.com/#hotel" },
+                areaServed: "Bhubaneswar",
+              }
+        }
+      />
+      {isRestaurant ? (
+        <>
+          <header className="dining-opening">
+            <div className="container dining-opening__grid">
+              <div className="dining-opening__copy">
+                <p className="kicker">The Suncity / Dining</p>
+                <h1>
+                  A table.
+                  <br />A conversation.
+                  <br />
+                  <em>A little time.</em>
+                </h1>
+                <p>
+                  Brothers Dhaba Restaurant
+                  <br />
+                  The pleasure of eating together, at The Suncity.
+                </p>
+                <a className="button button--dark" href={hotelFacts.phoneHref}>
+                  Enquire about dining <ArrowUpRight aria-hidden="true" />
+                </a>
+              </div>
+              <div className="dining-chapter__art" aria-hidden="true">
+                <div className="dining-chapter__plate">
+                  <SunMark />
+                  <span>BROTHERS DHABA</span>
+                </div>
+                <span className="dining-chapter__art-caption">
+                  GATHER AROUND THE TABLE
+                </span>
+              </div>
+            </div>
+          </header>
+          <section className="section">
+            <div className="container dining-details">
+              <div>
+                <p className="kicker">At the table</p>
+                <h2>
+                  Come hungry.
+                  <br />
+                  <em>Stay for a chat.</em>
+                </h2>
+              </div>
+              <div>
+                <h3>Brothers Dhaba.</h3>
+                <p>{service.introduction}</p>
+                <div className="dining-details__rows">
+                  <div>
+                    <span>Menus & service hours</span>
+                    <a href={hotelFacts.phoneHref}>
+                      Ask the hotel{" "}
+                      <ArrowUpRight size={14} aria-hidden="true" />
+                    </a>
+                  </div>
+                  <div>
+                    <span>A meal for your group</span>
+                    <Link href="/contact-us/">
+                      Plan with us <ArrowUpRight size={14} aria-hidden="true" />
+                    </Link>
+                  </div>
+                  <div>
+                    <span>Reservations</span>
+                    <a href={hotelFacts.phoneHref}>{hotelFacts.phone.value}</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+          <FAQSection
+            items={[
+              {
+                question: "Can I see the menu before visiting?",
+                answer:
+                  "Please call the hotel for the current menu, service hours and dining availability.",
+              },
+              {
+                question: "Can I arrange a meal for a group?",
+                answer:
+                  "Share your date, approximate group size and any dietary requirements with the hotel. The team will confirm suitable arrangements.",
+              },
+            ]}
+          />
+        </>
+      ) : (
+        <>
+          <header className="event-opening">
+            <div className="container event-opening__heading">
+              <div>
+                <nav className="breadcrumb" aria-label="Breadcrumb">
+                  <Link href="/">Home</Link>
+                  <span>/</span>
+                  <Link href="/our-services/">Gather</Link>
+                  <span>/</span>
+                  <span aria-current="page">{service.name}</span>
+                </nav>
+                <p className="kicker kicker--light">{service.eyebrow}</p>
+                <h1>{service.name}</h1>
+                <p>{service.summary}</p>
+              </div>
+              <a
+                href="#enquire"
+                className="button button--light"
+                data-track="venue_enquiry_start"
+              >
+                Begin your plans <ArrowUpRight aria-hidden="true" />
+              </a>
+            </div>
+            <figure className="event-opening__photo">
+              <Image
+                src={service.image}
+                alt={`${service.name} — original hotel event-space photograph`}
+                fill
+                loading="eager"
+                fetchPriority="high"
+                sizes="100vw"
+              />
+              <span>
+                {service.imageNote ||
+                  "The Suncity / An original hotel photograph"}
+              </span>
+            </figure>
+          </header>
+          <section className="section">
+            <div className="container">
+              <div className="event-detail__lead">
+                <div>
+                  <p className="kicker">Your occasion, considered</p>
+                  <h2>
+                    {service.slug.includes("conference") ||
+                    service.slug.includes("meeting") ? (
+                      <>
+                        Good ideas need
+                        <br />
+                        <em>room to grow.</em>
+                      </>
+                    ) : (
+                      <>
+                        All your people.
+                        <br />
+                        <em>One good place.</em>
+                      </>
+                    )}
+                  </h2>
+                </div>
+                <div>
+                  <p>{service.introduction}</p>
+                  <p>{service.audience}</p>
+                  <a className="text-link" href="#enquire">
+                    Talk through your plans <ArrowUpRight aria-hidden="true" />
+                  </a>
+                </div>
+              </div>
+              <ul className="event-highlights">
+                {service.highlights.map((item, i) => (
+                  <li key={item}>
+                    <small>0{i + 1}</small>
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </section>
+          <section className="section section--sand">
+            <div className="container">
+              <div className="section-intro section-intro--spread">
+                <div>
+                  <p className="kicker">The space, photographed</p>
+                  <h2>
+                    Picture <em>the occasion.</em>
+                  </h2>
+                </div>
+                <p>
+                  Explore original photographs of the hotel’s event spaces. Your
+                  seating, décor and layout are agreed with the team.
+                </p>
+              </div>
+              <PhotoGallery
+                label={`${service.name} gallery`}
+                items={service.gallery.map((src, i) => ({
+                  src,
+                  alt: `Hotel event space — ${service.name} collection, view ${i + 1}`,
+                }))}
+              />
+            </div>
+          </section>
+          <section className="section">
+            <div className="container event-planning">
+              <div>
+                <p className="kicker">From an idea to an occasion</p>
+                <h2>
+                  Let’s make
+                  <br />
+                  <em>a plan.</em>
+                </h2>
+              </div>
+              <div className="event-planning__steps">
+                <article>
+                  <span>01</span>
+                  <div>
+                    <h3>Tell us what matters.</h3>
+                    <p>
+                      Your date, your people, your occasion. Share a few details
+                      to start the conversation.
+                    </p>
+                  </div>
+                </article>
+                <article>
+                  <span>02</span>
+                  <div>
+                    <h3>Find the right setting.</h3>
+                    <p>
+                      Discuss room capacity, seating, menus, equipment and
+                      arrangements. The team will confirm what is available for
+                      your event.
+                    </p>
+                  </div>
+                </article>
+                <article>
+                  <span>03</span>
+                  <div>
+                    <h3>Bring it all together.</h3>
+                    <p>
+                      Review the written quote, inclusions, timings and booking
+                      terms before confirming your plans.
+                    </p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </section>
+          <section
+            className="enquiry-section section section--sand"
+            id="enquire"
+          >
+            <div className="container enquiry-grid">
+              <div className="enquiry-copy">
+                <p className="kicker">An occasion starts here</p>
+                <h2>
+                  What are
+                  <br />
+                  <em>you planning?</em>
+                </h2>
+                <p>
+                  A few details are all we need to begin. For a conversation
+                  now, call the hotel directly.
+                </p>
+                <a className="text-link" href={hotelFacts.phoneHref}>
+                  {hotelFacts.phone.value} <ArrowUpRight aria-hidden="true" />
+                </a>
+              </div>
+              <VenueQuoteForm />
+            </div>
+          </section>
+          <FAQSection
+            items={[
+              {
+                question: `How many guests can the ${service.name} accommodate?`,
+                answer:
+                  "Capacity depends on the specific room, seating plan and event requirements. Share your expected guest count so the hotel can confirm an appropriate arrangement.",
+              },
+              {
+                question: "What does the venue quote include?",
+                answer:
+                  "The team will confirm the agreed space, timing, seating and any food, décor or equipment arrangements in your quote. Do not assume an item is included until it is confirmed.",
+              },
+              {
+                question: "Can guests stay at the hotel as well?",
+                answer:
+                  "Yes, you can enquire about rooms alongside your occasion. Room availability and group arrangements are confirmed separately by reservations.",
+              },
+            ]}
+          />
+          <section className="next-room container">
+            <p className="kicker">More ways to gather</p>
+            <div className="stay-chapter__others">
+              {services
+                .filter(
+                  (item) =>
+                    item.slug !== service.slug && item.slug !== "restaurant",
+                )
+                .slice(0, 3)
+                .map((item, i) => (
+                  <Link key={item.slug} href={item.href}>
+                    <span>0{i + 1}</span>
+                    <div>
+                      <h3>{item.name}</h3>
+                    </div>
+                    <ArrowUpRight aria-hidden="true" />
+                  </Link>
+                ))}
+            </div>
+          </section>
+        </>
+      )}
       <BookingCTA event={!isRestaurant} />
       <StickyMobileCTA eventMode={!isRestaurant} />
     </main>

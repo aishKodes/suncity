@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
 import { BrandMark } from "./BrandMark";
 import { hotelFacts } from "@/content/hotel-facts";
 import { rooms, services } from "@/content/site-content";
@@ -7,53 +6,83 @@ import { rooms, services } from "@/content/site-content";
 export function SiteFooter() {
   return (
     <footer className="site-footer" id="contact">
-      <div className="container-wide site-footer__lead">
-        <p className="eyebrow eyebrow--light"><span />Hotel The Suncity</p>
-        <h2>Bhubaneswar,<br /><em>beautifully hosted.</em></h2>
-        <a href={hotelFacts.booking.url} target="_blank" rel="noreferrer" className="round-link" data-track="book_click" data-track-label="footer">
-          <span>Check live<br />availability</span><ArrowUpRight aria-hidden="true" />
-        </a>
-      </div>
       <div className="container-wide site-footer__grid">
         <div className="site-footer__identity">
           <BrandMark />
           <p>{hotelFacts.address.value}</p>
           <div className="footer-socials">
-            <a href={hotelFacts.social.facebook} target="_blank" rel="noreferrer">Facebook</a>
-            <a href={hotelFacts.social.x} target="_blank" rel="noreferrer">X</a>
-            <a href={hotelFacts.social.youtube} target="_blank" rel="noreferrer">YouTube</a>
+            <a
+              href={hotelFacts.social.facebook}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Facebook
+            </a>
+            <a href={hotelFacts.social.x} target="_blank" rel="noreferrer">
+              X
+            </a>
+            <a
+              href={hotelFacts.social.youtube}
+              target="_blank"
+              rel="noreferrer"
+            >
+              YouTube
+            </a>
           </div>
         </div>
         <div>
           <p className="footer-title">Stay</p>
           <Link href="/rooms/">All rooms</Link>
-          {rooms.map((room) => <Link key={room.slug} href={room.href}>{room.name}</Link>)}
-          <a href={hotelFacts.booking.url} target="_blank" rel="noreferrer">Book your stay</a>
+          {rooms.map((room) => (
+            <Link key={room.slug} href={room.href}>
+              {room.name}
+            </Link>
+          ))}
+          <a href={hotelFacts.booking.url} target="_blank" rel="noreferrer">
+            Book your stay
+          </a>
         </div>
         <div>
           <p className="footer-title">Gather & dine</p>
           <Link href="/our-services/">All services</Link>
-          {services.map((service) => <Link key={service.slug} href={service.href}>{service.name}</Link>)}
+          {services.map((service) => (
+            <Link key={service.slug} href={service.href}>
+              {service.name}
+            </Link>
+          ))}
         </div>
         <div>
           <p className="footer-title">Explore</p>
           <Link href="/about-us/">About the hotel</Link>
           <Link href="/gallery/">Gallery</Link>
           <Link href="/near-by-tourists-attractions/">Bhubaneswar guide</Link>
-          <Link href="/hotels-in-patrapada-bhubaneswar/">Stay in Patrapada</Link>
+          <Link href="/hotels-in-patrapada-bhubaneswar/">
+            Stay in Patrapada
+          </Link>
           <Link href="/business-hotel-in-bhubaneswar/">Business stays</Link>
           <Link href="/family-hotel-in-bhubaneswar/">Family stays</Link>
           <Link href="/wedding-venue-in-bhubaneswar/">Wedding venue</Link>
           <Link href="/news/">Journal</Link>
           <Link href="/contact-us/">Contact</Link>
           <a href={hotelFacts.phoneHref}>{hotelFacts.phone.value}</a>
-          <a href={`mailto:${hotelFacts.emails[0].value}`}>{hotelFacts.emails[0].value}</a>
-          <a href={hotelFacts.directionsUrl} target="_blank" rel="noreferrer">Get directions</a>
+          <a href={`mailto:${hotelFacts.emails[0].value}`}>
+            {hotelFacts.emails[0].value}
+          </a>
+          <a href={hotelFacts.directionsUrl} target="_blank" rel="noreferrer">
+            Get directions
+          </a>
         </div>
+      </div>
+      <div className="container-wide site-footer__wordmark" aria-hidden="true">
+        SUNCITY
       </div>
       <div className="container-wide site-footer__legal">
         <p>© {new Date().getFullYear()} Hotel The Suncity</p>
-        <div><Link href="/privacy-policy/">Privacy</Link><Link href="/terms-conditions/">Terms</Link><Link href="/cancellation-policy/">Cancellation</Link></div>
+        <div>
+          <Link href="/privacy-policy/">Privacy</Link>
+          <Link href="/terms-conditions/">Terms</Link>
+          <Link href="/cancellation-policy/">Cancellation</Link>
+        </div>
       </div>
     </footer>
   );

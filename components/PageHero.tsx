@@ -14,31 +14,78 @@ type PageHeroProps = {
   compact?: boolean;
 };
 
-export function PageHero({ eyebrow, title, italic, description, image, parent, cta, note, compact }: PageHeroProps) {
+export function PageHero({
+  eyebrow,
+  title,
+  italic,
+  description,
+  image,
+  parent,
+  cta,
+  note,
+  compact,
+}: PageHeroProps) {
   const ctaClass = "button button--light";
   return (
     <section className={`page-hero${compact ? " page-hero--compact" : ""}`}>
       <div className="page-hero__media">
-        <Image src={image} alt="" fill loading="eager" fetchPriority="high" sizes="100vw" />
+        <Image
+          src={image}
+          alt=""
+          fill
+          loading="eager"
+          fetchPriority="high"
+          sizes="(max-width: 700px) 100vw, 48vw"
+        />
       </div>
       <div className="page-hero__veil" />
       <div className="container page-hero__inner">
         <nav className="breadcrumb" aria-label="Breadcrumb">
           <Link href="/">Home</Link>
-          {parent && <><span>/</span><Link href={parent.href}>{parent.label}</Link></>}
-          <span>/</span><span aria-current="page">{title}</span>
+          {parent && (
+            <>
+              <span>/</span>
+              <Link href={parent.href}>{parent.label}</Link>
+            </>
+          )}
+          <span>/</span>
+          <span aria-current="page">{title}</span>
         </nav>
         <div className="page-hero__content">
-          <p className="kicker kicker--light"><span />{eyebrow}</p>
-          <h1>{title}{italic && <><br /><em>{italic}</em></>}</h1>
+          <p className="kicker kicker--light">
+            <span />
+            {eyebrow}
+          </p>
+          <h1>
+            {title}
+            {italic && (
+              <>
+                <br />
+                <em>{italic}</em>
+              </>
+            )}
+          </h1>
           {(description || cta) && (
             <div className="page-hero__foot">
               {description && <p>{description}</p>}
-              {cta && (cta.external ? (
-                <a className={ctaClass} href={cta.href} target="_blank" rel="noreferrer" data-track="book_click">{cta.label}<ArrowUpRight aria-hidden="true" /></a>
-              ) : (
-                <Link className={ctaClass} href={cta.href}>{cta.label}<ArrowUpRight aria-hidden="true" /></Link>
-              ))}
+              {cta &&
+                (cta.external ? (
+                  <a
+                    className={ctaClass}
+                    href={cta.href}
+                    target="_blank"
+                    rel="noreferrer"
+                    data-track="book_click"
+                  >
+                    {cta.label}
+                    <ArrowUpRight aria-hidden="true" />
+                  </a>
+                ) : (
+                  <Link className={ctaClass} href={cta.href}>
+                    {cta.label}
+                    <ArrowUpRight aria-hidden="true" />
+                  </Link>
+                ))}
             </div>
           )}
           {note && <p className="visual-note">{note}</p>}

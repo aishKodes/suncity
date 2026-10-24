@@ -1,74 +1,78 @@
-# Hotel The Suncity — premium Next.js website
+# Hotel The Suncity — The Art of Arriving
 
-Production-ready rebuild of Hotel The Suncity, Patrapada, Bhubaneswar. The site combines an editorial hospitality design system with rooms, celebrations, business events, dining, local discovery and a migration-safe SEO architecture.
+A complete local creative redesign for Hotel The Suncity, Patrapada, Bhubaneswar. The architecture remains Next.js App Router, React, TypeScript, Zod and CSS. This iteration has not been pushed or deployed.
 
-## Local development
+## Preview
 
 ```bash
-npm install
-npm run dev
+npm ci
+npm run dev -- --port 3001
 ```
 
-Open `http://localhost:3000`.
+Open [localhost:3001](http://localhost:3001/).
 
-## Quality checks
+For the production build used by QA:
 
 ```bash
-npm run typecheck
-npm run lint
 npm run build
+npm start -- --port 3001
 ```
 
-Final local Lighthouse results:
+## What changed
 
-- Mobile: 95 Performance, 100 Accessibility, 100 Best Practices, 100 SEO.
-- Desktop: 100 Performance, 100 Accessibility, 100 Best Practices, 100 SEO.
-- CLS: 0; TBT: 0 ms.
+- Limestone, espresso and clay design system; Bodoni Moda and DM Sans with retained OFL notices.
+- A new asymmetric homepage, editorial property story, immersive room feature, event chapter, dining illustration and city section.
+- Four category-specific room presentations, a comparison table, original photo galleries, room essentials and practical booking information.
+- Tailored events, dining and gallery pages, plus redesigned story, contact, local, policy and journal layouts.
+- A layered CSS solar sculpture with restrained motion, mouse response and static reduced-motion/touch behavior.
+- Native dialog galleries and navigation, keyboard/focus behavior, swipe controls, responsive layouts and clear contact actions.
+- Recovered Premium and Non-AC photographs from matching hotel pages. Generated campaign media is retained as an archive and is not used on the redesigned pages.
+- Transparent SwiftBook handoffs with verified provider category labels. Non-AC availability goes to reservations.
+- Validated enquiries with correct contact/venue payload types, success/error states and a prepared-email fallback that retains entered details.
+- Patched Next.js 16.4.3 and compatible dependency security updates.
 
-HTML and JSON reports are stored in `artifacts/`.
+## Validation
 
-## Site coverage
-
-- Premium homepage and responsive navigation.
-- Four established room categories on their legacy URLs.
-- Marriage mandap, banquet, conference, party hall, meeting rooms and Brothers Dhaba restaurant.
-- About, filterable gallery with keyboard lightbox, contact, policies and Bhubaneswar guide.
-- Four retained local-intent pages and four new substantive growth pages.
-- Five improved articles preserved at their dated WordPress URLs.
-- Validated room/event enquiry endpoint with anti-spam checks and visible failure handling.
-- Hotel, room, service, restaurant, article, breadcrumb and FAQ structured data.
-
-## Vercel deployment
-
-Import the GitHub repository into Vercel as a Next.js project. No custom build command is required.
-
-Set this environment variable in Vercel before enabling live enquiry delivery:
-
-```text
-ENQUIRY_WEBHOOK_URL=https://your-approved-enquiry-endpoint.example
+```bash
+npm run lint
+npm run typecheck
+npm run build
+npm audit
+npm run audit:media
+npm run qa:redesign
+npm run qa:enquiries
 ```
 
-Without it, the site deliberately shows a call/WhatsApp fallback instead of reporting a false submission success.
+Run `qa:redesign` while the local production server is running on port 3001, without a real enquiry webhook configured. It checks routes, SEO, legacy outcomes, internal links, screenshots, accessibility and failure states. `QA_BASE_URL` can point it at another local server.
 
-The current SwiftBook property URL remains the source for live rates and availability.
+Browser tests default to installed Google Chrome. For bundled Chromium, run `npx playwright install chromium`, then use `PLAYWRIGHT_CHANNEL=chromium`.
 
-## SEO migration
+`qa:enquiries` owns an isolated Next.js server on port 3002 and a local HTTP receiver. It verifies actual forwarding, errors, browser success messages and form resets. It never sends an enquiry to the hotel. Set `QA_ENQUIRY_PORT` if that port is in use.
 
-The `migration/` directory contains the complete 101-URL old-site inventory, recovered business information, contradictory facts and launch report. Current outcomes:
+Current reports and 17-page screenshot sets at 1440, 1920, 768, 390 and 375px live under `artifacts/redesign/`. The reports directly under `artifacts/` belong to the previous design and are historical. See [the final QA report](docs/redesign/qa-report.md) for measured performance and verification limits.
 
-- 30 meaningful legacy URLs preserved with HTTP 200.
-- 41 legacy/archive URLs permanently redirected to their closest relevant page.
-- 30 unrelated WordPress theme/demo URLs return HTTP 410 with `noindex, follow`.
-- Zero accidental 404s in the legacy inventory.
+## Content and design records
 
-Do not remove `next.config.ts` redirects or `proxy.ts` retirement rules during the domain migration.
+- [Creative direction and design system](docs/redesign/creative-direction.md)
+- [Content integrity and missing assets](docs/redesign/content-and-assets.md)
+- [Structured fact inventory](content/content-audit.ts)
+- [Public room and service catalogue](content/site-content.ts)
+- [Media inventory](artifacts/redesign/media-audit.json)
 
-## Pre-production checklist
+Unverified room areas, occupancies, amenities, venue capacities, prices and reviews are not invented. Restaurant photography and current menu/hours need hotel confirmation. WhatsApp links remain hidden until the account is verified.
 
-Before pointing `hotelthesuncity.com` at Vercel:
+## SEO continuity
 
-1. Configure and test the enquiry webhook.
-2. Confirm the WhatsApp number and facts listed in `migration/questionable-facts.md`.
-3. Obtain hotel approval for the policy copy.
-4. Add GA4 and verify Google Search Console ownership.
-5. Back up the current production site and rerun the 101-URL crawl after cutover.
+The existing routes, canonical domain, sitemap and redirect/retirement rules remain in place. The 101-URL inventory has intentional outcomes: 30 retained pages, 41 permanent redirects and 30 unrelated demo URLs retired with 410 and noindex. The sitemap contains 34 indexable URLs.
+
+Keep `next.config.ts` redirects and `proxy.ts` retirement rules during any later release. No redesign can guarantee Google rankings; public-domain monitoring is still required after an approved migration.
+
+## Future release configuration
+
+Production deployment requires the owner’s approval under the current brief. For Vercel, the repository remains a standard Next.js project; no custom build command is needed.
+
+Set `ENQUIRY_WEBHOOK_URL` to the hotel-approved HTTP endpoint for real form delivery. Without it, forms explicitly report non-delivery and offer call/email actions. Local fixture tests do not verify real hotel receipt.
+
+The existing SwiftBook property URL is unchanged. Guests choose dates, category and rate plan there. This website does not collect payment-card details, invent provider IDs or silently discard date inputs.
+
+Before release, reconcile the missing hotel facts and media in the content inventory, approve the policy copy, test the actual enquiry receiver, and review the migration report. The production domain and DNS have not been changed.

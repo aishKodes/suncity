@@ -7,9 +7,10 @@ export type SourcedValue<T> = {
 
 export const hotelFacts = {
   name: "Hotel The Suncity",
-  strapline: "Stay. Gather. Celebrate.",
+  strapline: "The art of arriving.",
   address: {
-    value: "Besides HDFC Bank, in front of Sani Mandir, Patrapada, Bhubaneswar, Odisha 751019",
+    value:
+      "Besides HDFC Bank, in front of Sani Mandir, Patrapada, Bhubaneswar, Odisha 751019",
     verified: true,
     source: "existing-site",
     note: "Road designation omitted because the live contact page says NH-5 while the footer and map say NH-16.",

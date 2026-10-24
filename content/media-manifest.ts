@@ -2,8 +2,17 @@ export type MediaItem = {
   id: string;
   original: string;
   enhanced?: string;
-  category: "exterior" | "reception" | "room" | "bathroom" | "banquet" | "wedding" | "dining" | "architecture" | "branding";
-  roomType?: "executive" | "superior";
+  category:
+    | "exterior"
+    | "reception"
+    | "room"
+    | "bathroom"
+    | "banquet"
+    | "wedding"
+    | "dining"
+    | "architecture"
+    | "branding";
+  roomType?: "executive" | "superior" | "premium" | "non-ac";
   alt: string;
   factual: boolean;
   enhancement?: "factual-retouch" | "marketing-staging";
@@ -15,6 +24,45 @@ export type MediaItem = {
 
 export const mediaManifest: MediaItem[] = [
   {
+    id: "premium-original",
+    original: "/images/originals/rooms/double-premium-main.jpg",
+    category: "room",
+    roomType: "premium",
+    alt: "Double Premium Room from the hotel’s matching category page",
+    factual: true,
+    focalPoint: { x: 0.5, y: 0.5 },
+    preferredAspectRatios: ["3:2"],
+    suitableFor: ["rooms", "room-detail"],
+    source:
+      "https://hotelthesuncity.com/wp-content/uploads/2023/02/double-premium-rooms-1.jpg — 450×300; keep in a modest frame.",
+  },
+  {
+    id: "non-ac-original",
+    original: "/images/originals/rooms/non-ac-main.jpg",
+    category: "room",
+    roomType: "non-ac",
+    alt: "Bed and linen in the Non-AC category",
+    factual: true,
+    focalPoint: { x: 0.5, y: 0.5 },
+    preferredAspectRatios: ["1.89:1", "4:3"],
+    suitableFor: ["rooms", "room-detail"],
+    source:
+      "https://hotelthesuncity.com/wp-content/uploads/2024/05/nonac-room.jpg",
+  },
+  {
+    id: "non-ac-original-alt",
+    original: "/images/originals/rooms/non-ac-alt.jpg",
+    category: "room",
+    roomType: "non-ac",
+    alt: "Alternative view from the hotel’s Non-AC page",
+    factual: true,
+    focalPoint: { x: 0.5, y: 0.5 },
+    preferredAspectRatios: ["4:3"],
+    suitableFor: ["room-detail"],
+    source:
+      "https://hotelthesuncity.com/wp-content/uploads/2024/05/non-ac-room-500x360.jpg",
+  },
+  {
     id: "hotel-exterior-dusk",
     original: "/images/originals/exterior/hotel-suncity-exterior.jpg",
     enhanced: "/images/enhanced/exterior/hero-dusk.webp",
@@ -25,7 +73,8 @@ export const mediaManifest: MediaItem[] = [
     focalPoint: { x: 0.54, y: 0.46 },
     preferredAspectRatios: ["16:9", "4:5"],
     suitableFor: ["homepage", "og", "closing-cta"],
-    source: "Recovered from the existing hotel website; perspective, light and street clutter enhanced.",
+    source:
+      "Recovered from the existing hotel website; perspective, light and street clutter enhanced.",
   },
   {
     id: "double-executive-main",
@@ -97,7 +146,8 @@ export const mediaManifest: MediaItem[] = [
     focalPoint: { x: 0.5, y: 0.52 },
     preferredAspectRatios: ["3:2", "16:9", "4:5"],
     suitableFor: ["homepage", "weddings", "banquet"],
-    source: "Staged visualisation based on the actual banquet hall photograph; fixed architecture retained.",
+    source:
+      "Staged visualisation based on the actual banquet hall photograph; fixed architecture retained.",
   },
   {
     id: "banquet-seating",
@@ -142,7 +192,8 @@ export const mediaManifest: MediaItem[] = [
     focalPoint: { x: 0.5, y: 0.56 },
     preferredAspectRatios: ["16:9", "4:5"],
     suitableFor: ["homepage", "og"],
-    source: "New supplied campaign artwork; labelled as a campaign image where presented.",
+    source:
+      "New supplied campaign artwork; labelled as a campaign image where presented.",
   },
   {
     id: "campaign-reception-welcome",
@@ -166,7 +217,8 @@ export const mediaManifest: MediaItem[] = [
     focalPoint: { x: 0.55, y: 0.5 },
     preferredAspectRatios: ["16:9", "4:3", "4:5"],
     suitableFor: ["homepage", "rooms", "room-detail"],
-    source: "New supplied lifestyle artwork; factual room photography is shown alongside it.",
+    source:
+      "New supplied lifestyle artwork; factual room photography is shown alongside it.",
   },
   {
     id: "campaign-wedding",
@@ -214,7 +266,8 @@ export const mediaManifest: MediaItem[] = [
     focalPoint: { x: 0.5, y: 0.48 },
     preferredAspectRatios: ["4:5", "4:3"],
     suitableFor: ["homepage", "restaurant", "gallery"],
-    source: "New supplied dining campaign artwork; current menu and times require confirmation.",
+    source:
+      "New supplied dining campaign artwork; current menu and times require confirmation.",
   },
   {
     id: "campaign-buddha-stairwell",
@@ -254,10 +307,17 @@ export const mediaManifest: MediaItem[] = [
   },
 ];
 
-export const mediaById = Object.fromEntries(mediaManifest.map((item) => [item.id, item])) as Record<string, MediaItem>;
+export const mediaById = Object.fromEntries(
+  mediaManifest.map((item) => [item.id, item]),
+) as Record<string, MediaItem>;
 
 export const mediaSrc = (id: string) => {
   const item = mediaById[id];
   if (!item) throw new Error(`Unknown media id: ${id}`);
-  return item.enhanced ?? item.original;
+  if (!item.factual)
+    throw new Error(
+      `Campaign media is archived and is not eligible for property presentation: ${id}`,
+    );
+  // Generated derivatives are archived for provenance, never chosen by default.
+  return item.original;
 };
