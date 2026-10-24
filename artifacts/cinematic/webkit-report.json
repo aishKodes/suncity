@@ -1,0 +1,45 @@
+{
+  "testedAt": "2026-10-24T13:21:33.034Z",
+  "engine": "WebKit",
+  "version": "27.2",
+  "checks": [
+    {
+      "name": "1440: hero autoplay and manual pause",
+      "passed": true
+    },
+    {
+      "name": "1440: room navigation and opening",
+      "passed": true
+    },
+    {
+      "name": "1440: viewer zoom, counter, keyboard containment and focus return",
+      "passed": true
+    },
+    {
+      "name": "390: hero autoplay and manual pause",
+      "passed": true
+    },
+    {
+      "name": "390: room navigation and opening",
+      "passed": true
+    },
+    {
+      "name": "390: viewer zoom, counter, keyboard containment and focus return",
+      "passed": true
+    },
+    {
+      "name": "390: mobile navigation opens and restores focus",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "screenshots": [
+    "screenshots/webkit-hero-1440.jpg",
+    "screenshots/webkit-room-1440.jpg",
+    "screenshots/webkit-viewer-1440.jpg",
+    "screenshots/webkit-hero-390.jpg",
+    "screenshots/webkit-room-390.jpg",
+    "screenshots/webkit-viewer-390.jpg",
+    "screenshots/webkit-menu-390.jpg"
+  ]
+}

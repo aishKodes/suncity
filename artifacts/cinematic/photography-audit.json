@@ -1,0 +1,209 @@
+{
+  "checkedAt": "2026-10-24T12:55:41.580Z",
+  "checks": [
+    {
+      "id": "reception",
+      "passed": true,
+      "declared": [
+        1900,
+        1267
+      ],
+      "actual": [
+        1900,
+        1267
+      ]
+    },
+    {
+      "id": "executive",
+      "passed": true,
+      "declared": [
+        1024,
+        683
+      ],
+      "actual": [
+        1024,
+        683
+      ]
+    },
+    {
+      "id": "executive-alt",
+      "passed": true,
+      "declared": [
+        450,
+        300
+      ],
+      "actual": [
+        450,
+        300
+      ]
+    },
+    {
+      "id": "executive-bathroom",
+      "passed": true,
+      "declared": [
+        1600,
+        1066
+      ],
+      "actual": [
+        1600,
+        1066
+      ]
+    },
+    {
+      "id": "premium",
+      "passed": true,
+      "declared": [
+        450,
+        300
+      ],
+      "actual": [
+        450,
+        300
+      ]
+    },
+    {
+      "id": "superior",
+      "passed": true,
+      "declared": [
+        1600,
+        1066
+      ],
+      "actual": [
+        1600,
+        1066
+      ]
+    },
+    {
+      "id": "superior-alt",
+      "passed": true,
+      "declared": [
+        420,
+        280
+      ],
+      "actual": [
+        420,
+        280
+      ]
+    },
+    {
+      "id": "non-ac",
+      "passed": true,
+      "declared": [
+        1102,
+        582
+      ],
+      "actual": [
+        1102,
+        582
+      ]
+    },
+    {
+      "id": "non-ac-alt",
+      "passed": true,
+      "declared": [
+        500,
+        360
+      ],
+      "actual": [
+        500,
+        360
+      ]
+    },
+    {
+      "id": "banquet",
+      "passed": true,
+      "declared": [
+        1000,
+        667
+      ],
+      "actual": [
+        1000,
+        667
+      ]
+    },
+    {
+      "id": "banquet-tables",
+      "passed": true,
+      "declared": [
+        720,
+        480
+      ],
+      "actual": [
+        720,
+        480
+      ]
+    },
+    {
+      "id": "banquet-seating",
+      "passed": true,
+      "declared": [
+        1000,
+        667
+      ],
+      "actual": [
+        1000,
+        667
+      ]
+    },
+    {
+      "id": "conference",
+      "passed": true,
+      "declared": [
+        920,
+        613
+      ],
+      "actual": [
+        920,
+        613
+      ]
+    },
+    {
+      "id": "party",
+      "passed": true,
+      "declared": [
+        920,
+        613
+      ],
+      "actual": [
+        920,
+        613
+      ]
+    },
+    {
+      "id": "corridor",
+      "passed": true,
+      "declared": [
+        1900,
+        968
+      ],
+      "actual": [
+        1900,
+        968
+      ]
+    },
+    {
+      "id": "emblem",
+      "passed": true,
+      "declared": [
+        1900,
+        1099
+      ],
+      "actual": [
+        1900,
+        1099
+      ]
+    },
+    {
+      "id": "exterior",
+      "passed": true,
+      "declared": [
+        695,
+        600
+      ],
+      "actual": [
+        695,
+        600
+      ]
+    }
+  ]
+}

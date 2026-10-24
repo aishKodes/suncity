@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import Image from "next/image";
+import { PhotoButton } from "@/components/PhotoButton";
+import { photoFor } from "@/content/photography";
 import Link from "next/link";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { notFound } from "next/navigation";
@@ -116,7 +117,11 @@ export default async function JournalPost({ params }: Props) {
       <article className="article-page">
         <header className="article-hero">
           <div className="article-hero__media">
-            <Image src={post.image} alt="" fill loading="eager" fetchPriority="high" sizes="(max-width: 700px) 100vw, 42vw" />
+            <PhotoButton
+              photo={photoFor(post.image)}
+              priority
+              sizes="(max-width: 700px) 100vw, 42vw"
+            />
           </div>
           <div className="article-hero__veil" />
           <div className="container article-hero__content">

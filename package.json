@@ -13,14 +13,20 @@
     "audit:old-site": "node scripts/audit-old-site.mjs",
     "typecheck": "tsc --noEmit",
     "qa:redesign": "node scripts/qa-redesign.mjs",
+    "qa:cinematic": "node scripts/qa-cinematic.mjs",
+    "qa:webkit": "node scripts/qa-webkit.mjs",
+    "qa:navigation": "node scripts/qa-navigation-lifecycle.mjs",
     "qa:enquiries": "node scripts/test-enquiries.mjs",
-    "audit:media": "node scripts/audit-media.mjs"
+    "audit:media": "node scripts/audit-media.mjs",
+    "qa:legacy-media": "node scripts/preserve-legacy-media.mjs"
   },
   "dependencies": {
+    "embla-carousel-react": "8.6.0",
     "lucide-react": "^0.544.0",
     "next": "16.4.3",
     "react": "19.2.8",
     "react-dom": "19.2.8",
+    "yet-another-react-lightbox": "3.32.2",
     "zod": "^4.1.5"
   },
   "devDependencies": {

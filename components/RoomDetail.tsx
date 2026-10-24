@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import {
   ArrowUpRight,
@@ -10,7 +9,8 @@ import {
 import { BookingCTA } from "./BookingCTA";
 import { FAQSection } from "./FAQSection";
 import { JsonLd } from "./JsonLd";
-import { PhotoGallery } from "./PhotoGallery";
+import { RoomGallery } from "./RoomGallery";
+import { photosFor } from "@/content/photography";
 import { StickyMobileCTA } from "./StickyMobileCTA";
 import { hotelFacts } from "@/content/hotel-facts";
 import { rooms, type Room } from "@/content/site-content";
@@ -74,19 +74,7 @@ export function RoomDetail({ room }: { room: Room }) {
             <h1>{room.name}</h1>
           </div>
         </div>
-        <div
-          className={`room-opening__image ${room.slug === "double-premium-rooms" ? "room-opening__image--contained" : ""}`}
-        >
-          <Image
-            src={room.image}
-            alt={`${room.name} at Hotel The Suncity`}
-            fill
-            loading="eager"
-            fetchPriority="high"
-            sizes={room.slug === "double-premium-rooms" ? "600px" : "100vw"}
-          />
-          <span>THE SUNCITY / BHUBANESWAR</span>
-        </div>
+        <RoomGallery items={photosFor(room.gallery)} title={room.name} />
       </header>
       <section className="room-information section">
         <div className="container room-information__grid">
@@ -173,29 +161,9 @@ export function RoomDetail({ room }: { room: Room }) {
           </aside>
         </div>
       </section>
-      <section className="room-photographs section section--sand">
+      <section className="room-photo-note">
         <div className="container">
-          <div className="section-intro section-intro--spread">
-            <div>
-              <p className="kicker">A closer look</p>
-              <h2>
-                Inside <em>the room.</em>
-              </h2>
-            </div>
-            <p>{room.photoNote}</p>
-          </div>
-          <PhotoGallery
-            label={`${room.name} photographs`}
-            items={room.gallery.map((src, i) => ({
-              src,
-              alt: src.includes("bathroom")
-                ? "Executive room private bathroom"
-                : `${room.name} — view ${i + 1}`,
-              caption: src.includes("bathroom")
-                ? "The Executive bathroom"
-                : "The room, photographed",
-            }))}
-          />
+          <p>{room.photoNote}</p>
           {room.panorama && (
             <a
               className="text-link"

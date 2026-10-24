@@ -28,7 +28,8 @@ function categoryFor(file) {
   if (/bathroom/i.test(file)) return "bathroom";
   if (/room|executive|superior|premium|non-ac/i.test(file)) return "room";
   if (/reception|arrival|entrance/i.test(file)) return "reception";
-  if (/banquet|wedding|conference|party|celebration/i.test(file)) return "events";
+  if (/banquet|wedding|conference|party|celebration/i.test(file))
+    return "events";
   if (/dining|restaurant|food/i.test(file)) return "dining";
   if (/exterior|hero-dusk/i.test(file)) return "exterior";
   if (/sun-emblem|logo|branding/i.test(file)) return "branding";
@@ -69,11 +70,11 @@ for (const item of inventory) {
   hashes.set(item.sha256, group);
 }
 const duplicates = [...hashes.values()].filter((group) => group.length > 1);
-await mkdir(new URL("../artifacts/redesign/", import.meta.url), {
+await mkdir(new URL("../artifacts/cinematic/", import.meta.url), {
   recursive: true,
 });
 await writeFile(
-  new URL("../artifacts/redesign/media-audit.json", import.meta.url),
+  new URL("../artifacts/cinematic/media-audit.json", import.meta.url),
   JSON.stringify(
     {
       auditedAt: new Date().toISOString(),

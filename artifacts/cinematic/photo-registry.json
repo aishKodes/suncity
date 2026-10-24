@@ -1,0 +1,141 @@
+{
+  "checkedAt": "2026-10-24T12:55:36.873Z",
+  "photos": [
+    {
+      "id": "reception",
+      "src": "/images/originals/reception/reception-wide.jpg",
+      "width": 1900,
+      "height": 1267,
+      "source": "https://hotelthesuncity.com/gallery/",
+      "roomCategory": null
+    },
+    {
+      "id": "executive",
+      "src": "/images/originals/rooms/double-executive-main.jpg",
+      "width": 1024,
+      "height": 683,
+      "source": "https://hotelthesuncity.com/booking/suite-room/",
+      "roomCategory": "suite-room"
+    },
+    {
+      "id": "executive-alt",
+      "src": "/images/originals/rooms/double-executive-alt.jpg",
+      "width": 450,
+      "height": 300,
+      "source": "https://hotelthesuncity.com/booking/suite-room/",
+      "roomCategory": "suite-room"
+    },
+    {
+      "id": "executive-bathroom",
+      "src": "/images/originals/bathrooms/double-executive-bathroom.jpg",
+      "width": 1600,
+      "height": 1066,
+      "source": "https://hotelthesuncity.com/booking/suite-room/",
+      "roomCategory": "suite-room"
+    },
+    {
+      "id": "premium",
+      "src": "/images/originals/rooms/double-premium-main.jpg",
+      "width": 450,
+      "height": 300,
+      "source": "https://hotelthesuncity.com/booking/double-premium-rooms/",
+      "roomCategory": "double-premium-rooms"
+    },
+    {
+      "id": "superior",
+      "src": "/images/originals/rooms/double-superior-main.jpg",
+      "width": 1600,
+      "height": 1066,
+      "source": "https://hotelthesuncity.com/booking/double-superior-rooms/",
+      "roomCategory": "double-superior-rooms"
+    },
+    {
+      "id": "superior-alt",
+      "src": "/images/originals/rooms/double-superior-alt.jpg",
+      "width": 420,
+      "height": 280,
+      "source": "https://hotelthesuncity.com/booking/double-superior-rooms/",
+      "roomCategory": "double-superior-rooms"
+    },
+    {
+      "id": "non-ac",
+      "src": "/images/originals/rooms/non-ac-main.jpg",
+      "width": 1102,
+      "height": 582,
+      "source": "https://hotelthesuncity.com/booking/non-ac-rooms/",
+      "roomCategory": "non-ac-rooms"
+    },
+    {
+      "id": "non-ac-alt",
+      "src": "/images/originals/rooms/non-ac-alt.jpg",
+      "width": 500,
+      "height": 360,
+      "source": "https://hotelthesuncity.com/booking/non-ac-rooms/",
+      "roomCategory": "non-ac-rooms"
+    },
+    {
+      "id": "banquet",
+      "src": "/images/originals/banquet/banquet-wide.jpg",
+      "width": 1000,
+      "height": 667,
+      "source": "https://hotelthesuncity.com/our-services/banquet-hall-bhubaneswar/",
+      "roomCategory": null
+    },
+    {
+      "id": "banquet-tables",
+      "src": "/images/originals/banquet/banquet-tables.jpg",
+      "width": 720,
+      "height": 480,
+      "source": "https://hotelthesuncity.com/gallery/",
+      "roomCategory": null
+    },
+    {
+      "id": "banquet-seating",
+      "src": "/images/originals/banquet/banquet-seating.jpg",
+      "width": 1000,
+      "height": 667,
+      "source": "https://hotelthesuncity.com/our-services/banquet-hall-bhubaneswar/",
+      "roomCategory": null
+    },
+    {
+      "id": "conference",
+      "src": "/images/originals/banquet/conference-hall.jpg",
+      "width": 920,
+      "height": 613,
+      "source": "https://hotelthesuncity.com/our-services/conference-hall-bhubaneswar/",
+      "roomCategory": null
+    },
+    {
+      "id": "party",
+      "src": "/images/originals/banquet/party-hall.jpg",
+      "width": 920,
+      "height": 613,
+      "source": "https://hotelthesuncity.com/our-services/party-hall/",
+      "roomCategory": null
+    },
+    {
+      "id": "corridor",
+      "src": "/images/originals/architecture/corridor-wide.jpg",
+      "width": 1900,
+      "height": 968,
+      "source": "https://hotelthesuncity.com/gallery/",
+      "roomCategory": null
+    },
+    {
+      "id": "emblem",
+      "src": "/images/originals/branding/sun-emblem.jpg",
+      "width": 1900,
+      "height": 1099,
+      "source": "https://hotelthesuncity.com/gallery/",
+      "roomCategory": null
+    },
+    {
+      "id": "exterior",
+      "src": "/images/originals/exterior/hotel-suncity-exterior.jpg",
+      "width": 695,
+      "height": 600,
+      "source": "https://hotelthesuncity.com/gallery/",
+      "roomCategory": null
+    }
+  ]
+}

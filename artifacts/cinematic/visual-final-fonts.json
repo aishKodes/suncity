@@ -1,0 +1,773 @@
+{
+  "testedAt": "2026-10-24T13:21:34.953Z",
+  "scope": "Final font and initial-caption refinements; refresh the same full-page visual cases",
+  "screenshots": [
+    {
+      "name": "home",
+      "path": "/",
+      "width": 1440,
+      "file": "screenshots/home-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "rooms",
+      "path": "/rooms/",
+      "width": 1440,
+      "file": "screenshots/rooms-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "executive",
+      "path": "/booking/suite-room/",
+      "width": 1440,
+      "file": "screenshots/executive-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "premium",
+      "path": "/booking/double-premium-rooms/",
+      "width": 1440,
+      "file": "screenshots/premium-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "superior",
+      "path": "/booking/double-superior-rooms/",
+      "width": 1440,
+      "file": "screenshots/superior-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "non-ac",
+      "path": "/booking/non-ac-rooms/",
+      "width": 1440,
+      "file": "screenshots/non-ac-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gather",
+      "path": "/our-services/",
+      "width": 1440,
+      "file": "screenshots/gather-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "banquet",
+      "path": "/our-services/banquet-hall-bhubaneswar/",
+      "width": 1440,
+      "file": "screenshots/banquet-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "wedding",
+      "path": "/our-services/marriage-mandap-bhubaneswar/",
+      "width": 1440,
+      "file": "screenshots/wedding-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "conference",
+      "path": "/our-services/conference-hall-bhubaneswar/",
+      "width": 1440,
+      "file": "screenshots/conference-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "dining",
+      "path": "/our-services/restaurant/",
+      "width": 1440,
+      "file": "screenshots/dining-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gallery",
+      "path": "/gallery/",
+      "width": 1440,
+      "file": "screenshots/gallery-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "story",
+      "path": "/about-us/",
+      "width": 1440,
+      "file": "screenshots/story-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "city",
+      "path": "/near-by-tourists-attractions/",
+      "width": 1440,
+      "file": "screenshots/city-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "contact",
+      "path": "/contact-us/",
+      "width": 1440,
+      "file": "screenshots/contact-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "policy",
+      "path": "/cancellation-policy/",
+      "width": 1440,
+      "file": "screenshots/policy-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "journal",
+      "path": "/news/",
+      "width": 1440,
+      "file": "screenshots/journal-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "home",
+      "path": "/",
+      "width": 1920,
+      "file": "screenshots/home-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "rooms",
+      "path": "/rooms/",
+      "width": 1920,
+      "file": "screenshots/rooms-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "executive",
+      "path": "/booking/suite-room/",
+      "width": 1920,
+      "file": "screenshots/executive-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "premium",
+      "path": "/booking/double-premium-rooms/",
+      "width": 1920,
+      "file": "screenshots/premium-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "superior",
+      "path": "/booking/double-superior-rooms/",
+      "width": 1920,
+      "file": "screenshots/superior-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "non-ac",
+      "path": "/booking/non-ac-rooms/",
+      "width": 1920,
+      "file": "screenshots/non-ac-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gather",
+      "path": "/our-services/",
+      "width": 1920,
+      "file": "screenshots/gather-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "banquet",
+      "path": "/our-services/banquet-hall-bhubaneswar/",
+      "width": 1920,
+      "file": "screenshots/banquet-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "wedding",
+      "path": "/our-services/marriage-mandap-bhubaneswar/",
+      "width": 1920,
+      "file": "screenshots/wedding-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "conference",
+      "path": "/our-services/conference-hall-bhubaneswar/",
+      "width": 1920,
+      "file": "screenshots/conference-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "dining",
+      "path": "/our-services/restaurant/",
+      "width": 1920,
+      "file": "screenshots/dining-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gallery",
+      "path": "/gallery/",
+      "width": 1920,
+      "file": "screenshots/gallery-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "story",
+      "path": "/about-us/",
+      "width": 1920,
+      "file": "screenshots/story-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "city",
+      "path": "/near-by-tourists-attractions/",
+      "width": 1920,
+      "file": "screenshots/city-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "contact",
+      "path": "/contact-us/",
+      "width": 1920,
+      "file": "screenshots/contact-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "policy",
+      "path": "/cancellation-policy/",
+      "width": 1920,
+      "file": "screenshots/policy-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "journal",
+      "path": "/news/",
+      "width": 1920,
+      "file": "screenshots/journal-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "home",
+      "path": "/",
+      "width": 768,
+      "file": "screenshots/home-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "rooms",
+      "path": "/rooms/",
+      "width": 768,
+      "file": "screenshots/rooms-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "executive",
+      "path": "/booking/suite-room/",
+      "width": 768,
+      "file": "screenshots/executive-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "premium",
+      "path": "/booking/double-premium-rooms/",
+      "width": 768,
+      "file": "screenshots/premium-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "superior",
+      "path": "/booking/double-superior-rooms/",
+      "width": 768,
+      "file": "screenshots/superior-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "non-ac",
+      "path": "/booking/non-ac-rooms/",
+      "width": 768,
+      "file": "screenshots/non-ac-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gather",
+      "path": "/our-services/",
+      "width": 768,
+      "file": "screenshots/gather-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "banquet",
+      "path": "/our-services/banquet-hall-bhubaneswar/",
+      "width": 768,
+      "file": "screenshots/banquet-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "wedding",
+      "path": "/our-services/marriage-mandap-bhubaneswar/",
+      "width": 768,
+      "file": "screenshots/wedding-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "conference",
+      "path": "/our-services/conference-hall-bhubaneswar/",
+      "width": 768,
+      "file": "screenshots/conference-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "dining",
+      "path": "/our-services/restaurant/",
+      "width": 768,
+      "file": "screenshots/dining-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gallery",
+      "path": "/gallery/",
+      "width": 768,
+      "file": "screenshots/gallery-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "story",
+      "path": "/about-us/",
+      "width": 768,
+      "file": "screenshots/story-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "city",
+      "path": "/near-by-tourists-attractions/",
+      "width": 768,
+      "file": "screenshots/city-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "contact",
+      "path": "/contact-us/",
+      "width": 768,
+      "file": "screenshots/contact-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "policy",
+      "path": "/cancellation-policy/",
+      "width": 768,
+      "file": "screenshots/policy-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "journal",
+      "path": "/news/",
+      "width": 768,
+      "file": "screenshots/journal-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "home",
+      "path": "/",
+      "width": 390,
+      "file": "screenshots/home-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "rooms",
+      "path": "/rooms/",
+      "width": 390,
+      "file": "screenshots/rooms-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "executive",
+      "path": "/booking/suite-room/",
+      "width": 390,
+      "file": "screenshots/executive-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "premium",
+      "path": "/booking/double-premium-rooms/",
+      "width": 390,
+      "file": "screenshots/premium-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "superior",
+      "path": "/booking/double-superior-rooms/",
+      "width": 390,
+      "file": "screenshots/superior-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "non-ac",
+      "path": "/booking/non-ac-rooms/",
+      "width": 390,
+      "file": "screenshots/non-ac-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gather",
+      "path": "/our-services/",
+      "width": 390,
+      "file": "screenshots/gather-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "banquet",
+      "path": "/our-services/banquet-hall-bhubaneswar/",
+      "width": 390,
+      "file": "screenshots/banquet-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "wedding",
+      "path": "/our-services/marriage-mandap-bhubaneswar/",
+      "width": 390,
+      "file": "screenshots/wedding-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "conference",
+      "path": "/our-services/conference-hall-bhubaneswar/",
+      "width": 390,
+      "file": "screenshots/conference-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "dining",
+      "path": "/our-services/restaurant/",
+      "width": 390,
+      "file": "screenshots/dining-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gallery",
+      "path": "/gallery/",
+      "width": 390,
+      "file": "screenshots/gallery-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "story",
+      "path": "/about-us/",
+      "width": 390,
+      "file": "screenshots/story-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "city",
+      "path": "/near-by-tourists-attractions/",
+      "width": 390,
+      "file": "screenshots/city-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "contact",
+      "path": "/contact-us/",
+      "width": 390,
+      "file": "screenshots/contact-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "policy",
+      "path": "/cancellation-policy/",
+      "width": 390,
+      "file": "screenshots/policy-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "journal",
+      "path": "/news/",
+      "width": 390,
+      "file": "screenshots/journal-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "home",
+      "path": "/",
+      "width": 375,
+      "file": "screenshots/home-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "rooms",
+      "path": "/rooms/",
+      "width": 375,
+      "file": "screenshots/rooms-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "executive",
+      "path": "/booking/suite-room/",
+      "width": 375,
+      "file": "screenshots/executive-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "premium",
+      "path": "/booking/double-premium-rooms/",
+      "width": 375,
+      "file": "screenshots/premium-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "superior",
+      "path": "/booking/double-superior-rooms/",
+      "width": 375,
+      "file": "screenshots/superior-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "non-ac",
+      "path": "/booking/non-ac-rooms/",
+      "width": 375,
+      "file": "screenshots/non-ac-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gather",
+      "path": "/our-services/",
+      "width": 375,
+      "file": "screenshots/gather-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "banquet",
+      "path": "/our-services/banquet-hall-bhubaneswar/",
+      "width": 375,
+      "file": "screenshots/banquet-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "wedding",
+      "path": "/our-services/marriage-mandap-bhubaneswar/",
+      "width": 375,
+      "file": "screenshots/wedding-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "conference",
+      "path": "/our-services/conference-hall-bhubaneswar/",
+      "width": 375,
+      "file": "screenshots/conference-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "dining",
+      "path": "/our-services/restaurant/",
+      "width": 375,
+      "file": "screenshots/dining-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gallery",
+      "path": "/gallery/",
+      "width": 375,
+      "file": "screenshots/gallery-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "story",
+      "path": "/about-us/",
+      "width": 375,
+      "file": "screenshots/story-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "city",
+      "path": "/near-by-tourists-attractions/",
+      "width": 375,
+      "file": "screenshots/city-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "contact",
+      "path": "/contact-us/",
+      "width": 375,
+      "file": "screenshots/contact-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "policy",
+      "path": "/cancellation-policy/",
+      "width": 375,
+      "file": "screenshots/policy-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "journal",
+      "path": "/news/",
+      "width": 375,
+      "file": "screenshots/journal-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    }
+  ],
+  "errors": [],
+  "failures": 0
+}

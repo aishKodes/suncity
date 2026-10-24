@@ -1,0 +1,22 @@
+{
+  "testedAt": "2026-10-24T12:59:21.769Z",
+  "checks": [
+    {
+      "selector": ".menu-toggle",
+      "width": 44,
+      "height": 44,
+      "passed": true
+    },
+    {
+      "selector": ".header-book",
+      "width": 119.375,
+      "height": 44,
+      "passed": true
+    },
+    {
+      "name": "Existing Superior category hash selects the correct room",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

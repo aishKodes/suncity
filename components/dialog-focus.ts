@@ -1,7 +1,7 @@
 import type { KeyboardEvent } from "react";
 
-/** Keep keyboard traversal inside a modal, including at the browser-chrome boundary. */
-export function containDialogFocus(event: KeyboardEvent<HTMLDialogElement>) {
+/** Keep modal traversal consistent, including Safari's reduced keyboard traversal mode. */
+export function containDialogFocus(event: KeyboardEvent<HTMLElement>) {
   if (event.key !== "Tab") return;
   const dialog = event.currentTarget;
   const controls = Array.from(
@@ -16,11 +16,14 @@ export function containDialogFocus(event: KeyboardEvent<HTMLDialogElement>) {
     dialog.focus();
     return;
   }
-  if (event.shiftKey && document.activeElement === first) {
-    event.preventDefault();
-    last.focus();
-  } else if (!event.shiftKey && document.activeElement === last) {
-    event.preventDefault();
-    first.focus();
-  }
+  const current = controls.indexOf(document.activeElement as HTMLElement);
+  const next =
+    current < 0
+      ? event.shiftKey
+        ? controls.length - 1
+        : 0
+      : (current + (event.shiftKey ? -1 : 1) + controls.length) %
+        controls.length;
+  event.preventDefault();
+  controls[next].focus();
 }

@@ -1,4 +1,5 @@
-import Image from "next/image";
+import { PhotoGallery } from "@/components/PhotoGallery";
+import { photoById } from "@/content/photography";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { BookingCTA } from "@/components/BookingCTA";
@@ -54,14 +55,11 @@ export default function AboutPage() {
       </section>
       <section className="about-manifesto section section--ink">
         <div className="container about-manifesto__grid">
-          <figure>
-            <Image
-              src="/images/originals/architecture/corridor-wide.jpg"
-              alt="Warm interior detail at Hotel The Suncity"
-              fill
-              sizes="(max-width: 760px) 100vw, 48vw"
-            />
-          </figure>
+          <PhotoGallery
+            layout="collage"
+            label="The Suncity’s architectural details"
+            items={[photoById("corridor"), photoById("emblem")]}
+          />
           <div>
             <p className="kicker kicker--light">
               <span />

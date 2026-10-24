@@ -1,9 +1,9 @@
 "use client";
 
-import Link from "next/link";
+import { IntentLink as Link } from "./IntentLink";
 import { usePathname } from "next/navigation";
 import { ArrowUpRight, Menu, X } from "lucide-react";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { BrandMark, SunMark } from "./BrandMark";
 import { hotelFacts } from "@/content/hotel-facts";
 import { containDialogFocus } from "./dialog-focus";
@@ -16,9 +16,20 @@ const links = [
   { label: "Gallery", href: "/gallery/" },
 ];
 
+function subscribeScroll(callback: () => void) {
+  window.addEventListener("scroll", callback, { passive: true });
+  return () => window.removeEventListener("scroll", callback);
+}
+
 export function SiteHeader() {
   const pathname = usePathname();
+  const scrolled = useSyncExternalStore(
+    subscribeScroll,
+    () => window.scrollY > 35,
+    () => false,
+  );
   const dialog = useRef<HTMLDialogElement>(null);
+  const menuButton = useRef<HTMLButtonElement>(null);
   const [open, setOpen] = useState(false);
   function close() {
     dialog.current?.close();
@@ -33,7 +44,9 @@ export function SiteHeader() {
     };
   }, [open]);
   return (
-    <header className="site-header">
+    <header
+      className={`site-header ${pathname === "/" ? "site-header--home" : ""} ${pathname === "/" && !scrolled ? "site-header--over-hero" : ""}`}
+    >
       <div className="site-header__inner container-wide">
         <Link
           href="/"
@@ -68,12 +81,15 @@ export function SiteHeader() {
             Reserve a stay <ArrowUpRight aria-hidden="true" />
           </a>
           <button
+            ref={menuButton}
             className="menu-toggle"
             type="button"
             aria-label="Open menu"
             aria-expanded={open}
             aria-controls="site-navigation"
             onClick={() => {
+              // The modal obscures the page's photographic players.
+              window.dispatchEvent(new Event("suncity:gallery-open"));
               dialog.current?.showModal();
               setOpen(true);
             }}
@@ -86,7 +102,10 @@ export function SiteHeader() {
         id="site-navigation"
         ref={dialog}
         className="navigation-dialog"
-        onClose={() => setOpen(false)}
+        onClose={() => {
+          setOpen(false);
+          menuButton.current?.focus({ preventScroll: true });
+        }}
         onCancel={() => setOpen(false)}
         onKeyDown={containDialogFocus}
         aria-label="Hotel navigation"

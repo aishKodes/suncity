@@ -1,15 +1,20 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
-import { ArrowDown, ArrowUpRight, MapPin } from "lucide-react";
+import { ArrowUpRight, MapPin } from "lucide-react";
 import { BookingBar } from "@/components/BookingBar";
 import { BookingCTA } from "@/components/BookingCTA";
 import { SunMark } from "@/components/BrandMark";
+import { CinematicHero } from "@/components/CinematicHero";
+import { BanquetShowcase } from "@/components/BanquetShowcase";
+import { RoomShowcase } from "@/components/RoomShowcase";
+import { HorizontalLookbook } from "@/components/HorizontalLookbook";
+import { StickyVisualStory } from "@/components/StickyVisualStory";
 import { JsonLd } from "@/components/JsonLd";
 import { SolarSculpture } from "@/components/SolarSculpture";
 import { StickyMobileCTA } from "@/components/StickyMobileCTA";
 import { hotelFacts } from "@/content/hotel-facts";
 import { rooms } from "@/content/site-content";
+import { banquetPhotos, lookbookPhotos } from "@/content/photography";
 
 export const metadata: Metadata = {
   title: "Hotel The Suncity | The Art of Arriving in Bhubaneswar",
@@ -49,60 +54,7 @@ export default function Home() {
         }}
       />
 
-      <section className="arrival-hero" aria-labelledby="arrival-title">
-        <div className="arrival-hero__top">
-          <p className="kicker">Hotel The Suncity · Odisha, India</p>
-          <span>A warm welcome awaits</span>
-        </div>
-        <div className="arrival-hero__canvas">
-          <div className="arrival-hero__copy">
-            <span className="arrival-hero__edition">
-              STAY / GATHER / BELONG
-            </span>
-            <h1 id="arrival-title">
-              The art of
-              <br />
-              <em>arriving.</em>
-            </h1>
-            <div className="arrival-hero__intro">
-              <p>
-                Some places make you feel
-                <br />
-                you have arrived.
-                <br />
-                Welcome to The Suncity.
-              </p>
-              <Link className="text-link" href="/rooms/">
-                Find your room <ArrowUpRight aria-hidden="true" />
-              </Link>
-            </div>
-          </div>
-          <figure className="arrival-hero__image">
-            <Image
-              src="/images/originals/reception/reception-wide.jpg"
-              alt="The sun emblem, timber details and daylight-filled reception at Hotel The Suncity"
-              fill
-              sizes="(max-width: 700px) calc(100vw - 44px), 57vw"
-              loading="eager"
-              fetchPriority="high"
-              decoding="sync"
-            />
-            <figcaption>
-              <span>01 — An invitation to slow down</span>
-              <span>THE SUNCITY, BHUBANESWAR</span>
-            </figcaption>
-          </figure>
-          <SolarSculpture className="arrival-hero__sun" />
-          <a className="arrival-hero__scroll" href="#arrival">
-            <span>Step inside</span>
-            <ArrowDown aria-hidden="true" />
-          </a>
-          <span className="arrival-hero__vertical">
-            PATrapada · BHUBANESWAR
-          </span>
-        </div>
-      </section>
-
+      <CinematicHero />
       <BookingBar />
 
       <section className="arrival-story section" id="arrival">
@@ -119,7 +71,6 @@ export default function Home() {
               <em>A place for you.</em>
             </h2>
             <div>
-              <SunMark />
               <p>
                 In a city of ancient temples and new beginnings, The Suncity is
                 a welcoming address for the things that bring you to
@@ -134,27 +85,17 @@ export default function Home() {
               </Link>
             </div>
           </div>
-          <div className="arrival-story__images">
-            <figure>
-              <Image
-                src="/images/originals/architecture/corridor-wide.jpg"
-                alt="Timber and limestone tones along the hotel’s interior corridor"
-                fill
-                sizes="(max-width: 700px) 100vw, 65vw"
-              />
-              <figcaption>A quieter rhythm, inside.</figcaption>
-            </figure>
-            <figure>
-              <Image
-                src="/images/originals/branding/sun-emblem.jpg"
-                alt="The sculptural sun emblem on the hotel’s reception wall"
-                fill
-                sizes="(max-width: 700px) 65vw, 25vw"
-              />
-              <figcaption>Our welcome, in every detail.</figcaption>
-            </figure>
-          </div>
         </div>
+        <div className="arrival-story__signature container">
+          <SolarSculpture />
+          <span>
+            The Suncity
+            <br />
+            <em>An architectural study of warmth.</em>
+          </span>
+          <span className="arrival-story__signature-line" />
+        </div>
+        <StickyVisualStory />
       </section>
 
       <section className="stay-chapter section section--sand" id="stay">
@@ -162,7 +103,7 @@ export default function Home() {
           <div className="section-meta">
             <p className="kicker">02 / The room collection</p>
             <Link className="text-link" href="/rooms/">
-              All four categories <ArrowUpRight aria-hidden="true" />
+              Explore all rooms <ArrowUpRight aria-hidden="true" />
             </Link>
           </div>
           <div className="stay-chapter__title">
@@ -172,59 +113,15 @@ export default function Home() {
               <em>Find your quiet.</em>
             </h2>
             <p>
-              Warm finishes. Familiar comforts.
-              <br />A space to return to, whatever
+              Four ways to stay.
               <br />
-              the city has in store.
+              Your own little pause
+              <br />
+              in Bhubaneswar.
             </p>
           </div>
-          <div className="stay-chapter__feature">
-            <Link
-              className="stay-chapter__photo"
-              href={rooms[0].href}
-              aria-label="Explore the room: Double Executive"
-            >
-              <Image
-                src={rooms[0].image}
-                alt="Double Executive Room with a timber headboard, writing desk and window"
-                fill
-                sizes="(max-width: 700px) 100vw, 65vw"
-              />
-              <span>
-                Explore the room <ArrowUpRight aria-hidden="true" />
-              </span>
-            </Link>
-            <div className="stay-chapter__detail">
-              <span className="chapter-number">01</span>
-              <p className="kicker">The featured room</p>
-              <h3>
-                Double <br />
-                <em>Executive.</em>
-              </h3>
-              <p>{rooms[0].summary}</p>
-              <div className="stay-chapter__spec">
-                <span>Double bed</span>
-                <span>Writing desk</span>
-                <span>Private bathroom</span>
-              </div>
-              <Link className="text-link" href={rooms[0].href}>
-                Inside the room <ArrowUpRight aria-hidden="true" />
-              </Link>
-            </div>
-          </div>
-          <div className="stay-chapter__others">
-            {rooms.slice(1).map((room, i) => (
-              <Link href={room.href} key={room.slug}>
-                <span>0{i + 2}</span>
-                <div>
-                  <small>{room.eyebrow}</small>
-                  <h3>{room.name}</h3>
-                </div>
-                <ArrowUpRight aria-hidden="true" />
-              </Link>
-            ))}
-          </div>
         </div>
+        <RoomShowcase rooms={rooms} />
       </section>
 
       <section className="gather-chapter section section--ink">
@@ -245,38 +142,26 @@ export default function Home() {
             </h2>
             <SunMark />
           </div>
-          <figure className="gather-chapter__image">
-            <Image
-              src="/images/originals/banquet/banquet-wide.jpg"
-              alt="The Suncity’s banquet hall with timber ceilings and event seating"
-              fill
-              sizes="100vw"
-            />
-            <figcaption>The banquet hall / Hotel The Suncity</figcaption>
-            <Link
-              className="image-circle-link"
-              href="/our-services/banquet-hall-bhubaneswar/"
-              aria-label="Explore the banquet hall"
-            >
-              <ArrowUpRight aria-hidden="true" />
+        </div>
+        <BanquetShowcase
+          items={banquetPhotos}
+          title="The Suncity banquet spaces"
+        />
+        <div className="container gather-chapter__foot">
+          <p>
+            A ceremony with meaning. An evening with everyone.
+            <br />A room full of ideas. Find a setting for your occasion.
+          </p>
+          <div>
+            <Link href="/our-services/marriage-mandap-bhubaneswar/">
+              Weddings & rituals <ArrowUpRight aria-hidden="true" />
             </Link>
-          </figure>
-          <div className="gather-chapter__foot">
-            <p>
-              A ceremony with meaning. An evening with everyone.
-              <br />A room full of ideas. Find a setting for your occasion.
-            </p>
-            <div>
-              <Link href="/our-services/marriage-mandap-bhubaneswar/">
-                Weddings & rituals <ArrowUpRight aria-hidden="true" />
-              </Link>
-              <Link href="/our-services/conference-hall-bhubaneswar/">
-                Meetings & conferences <ArrowUpRight aria-hidden="true" />
-              </Link>
-              <Link href="/our-services/">
-                Every gathering space <ArrowUpRight aria-hidden="true" />
-              </Link>
-            </div>
+            <Link href="/our-services/conference-hall-bhubaneswar/">
+              Meetings & conferences <ArrowUpRight aria-hidden="true" />
+            </Link>
+            <Link href="/our-services/banquet-hall-bhubaneswar/#enquire">
+              Begin your plans <ArrowUpRight aria-hidden="true" />
+            </Link>
           </div>
         </div>
       </section>
@@ -315,10 +200,28 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="property-lookbook section section--sand">
+        <div className="container">
+          <div className="section-meta">
+            <p className="kicker">05 / The property, in frames</p>
+            <Link href="/gallery/" className="text-link">
+              The complete gallery <ArrowUpRight aria-hidden="true" />
+            </Link>
+          </div>
+          <div className="section-intro">
+            <h2>
+              A walk through.
+              <br />
+              <em>A closer look.</em>
+            </h2>
+          </div>
+        </div>
+        <HorizontalLookbook items={lookbookPhotos} />
+      </section>
       <section className="city-chapter section section--sand">
         <div className="container">
           <div className="section-meta">
-            <p className="kicker">05 / Beyond the door</p>
+            <p className="kicker">06 / Beyond the door</p>
             <span>Bhubaneswar, Odisha</span>
           </div>
           <div className="city-chapter__grid">

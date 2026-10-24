@@ -1,7 +1,7 @@
-import Image from "next/image";
 import Link from "next/link";
-import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { BookingCTA } from "./BookingCTA";
+import { RoomShowcase } from "./RoomShowcase";
 import { StickyMobileCTA } from "./StickyMobileCTA";
 import { hotelFacts } from "@/content/hotel-facts";
 import { rooms } from "@/content/site-content";
@@ -23,57 +23,8 @@ export function RoomsIndex() {
             Find your place in Bhubaneswar.
           </p>
         </div>
-        <nav className="room-category-nav" aria-label="Browse room categories">
-          {rooms.map((room, i) => (
-            <a key={room.slug} href={`#${room.slug}`}>
-              <small>0{i + 1}</small>
-              {room.name}
-              <ArrowDown aria-hidden="true" />
-            </a>
-          ))}
-        </nav>
       </header>
-      <section className="room-stories container" aria-label="Room collection">
-        {rooms.map((room, i) => (
-          <article
-            key={room.slug}
-            id={room.slug}
-            className={`room-story room-story--${i + 1}`}
-          >
-            <Link
-              className="room-story__photo"
-              href={room.href}
-              aria-label={`Explore ${room.name}`}
-            >
-              <Image
-                src={room.image}
-                alt={`${room.name} photographed for the hotel’s original website`}
-                fill
-                sizes="(max-width: 700px) 100vw, 60vw"
-                loading={i === 0 ? "eager" : undefined}
-                fetchPriority={i === 0 ? "high" : undefined}
-              />
-              <span className="photo-gallery__expand">
-                <ArrowUpRight aria-hidden="true" />
-              </span>
-            </Link>
-            <div className="room-story__copy">
-              <span className="chapter-number">0{i + 1}</span>
-              <p className="kicker">{room.eyebrow}</p>
-              <h2>{room.name}</h2>
-              <p>{room.summary}</p>
-              <ul>
-                {room.features.map((feature) => (
-                  <li key={feature}>{feature}</li>
-                ))}
-              </ul>
-              <Link className="text-link" href={room.href}>
-                Explore this room <ArrowUpRight aria-hidden="true" />
-              </Link>
-            </div>
-          </article>
-        ))}
-      </section>
+      <RoomShowcase rooms={rooms} heading="h2" priority />
       <section className="room-comparison section section--sand">
         <div className="container">
           <div className="section-intro section-intro--spread">

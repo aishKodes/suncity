@@ -1,12 +1,40 @@
 "use client";
 
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
 
 /** Decorative CSS geometry. No WebGL, room simulation, or continuous JS loop. */
 export function SolarSculpture({ className = "" }: { className?: string }) {
   const sculpture = useRef<HTMLDivElement>(null);
+  const host = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const node = host.current;
+    if (!node) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        node.dataset.solarVisible = String(
+          entry.isIntersecting && !document.hidden,
+        );
+      },
+      { threshold: 0.1 },
+    );
+    observer.observe(node);
+    const visibility = () => {
+      node.dataset.solarVisible = String(
+        !document.hidden &&
+          node.getBoundingClientRect().bottom > 0 &&
+          node.getBoundingClientRect().top < window.innerHeight,
+      );
+    };
+    document.addEventListener("visibilitychange", visibility);
+    return () => {
+      observer.disconnect();
+      document.removeEventListener("visibilitychange", visibility);
+    };
+  }, []);
   return (
     <div
+      ref={host}
+      data-solar-visible="false"
       className={`solar ${className}`}
       aria-hidden="true"
       onPointerMove={(event) => {

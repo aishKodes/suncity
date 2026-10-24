@@ -1,0 +1,26 @@
+{
+  "testedAt": "2026-10-24T13:32:29.030Z",
+  "checks": [
+    {
+      "engine": "Chrome",
+      "name": "Opening navigation persistently pauses background photography",
+      "passed": true
+    },
+    {
+      "engine": "Chrome",
+      "name": "Browser Back closes the old album and Forward does not reopen it",
+      "passed": true
+    },
+    {
+      "engine": "WebKit",
+      "name": "Opening navigation persistently pauses background photography",
+      "passed": true
+    },
+    {
+      "engine": "WebKit",
+      "name": "Browser Back closes the old album and Forward does not reopen it",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

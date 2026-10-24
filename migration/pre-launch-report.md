@@ -1,6 +1,6 @@
 # Hotel The Suncity — pre-launch migration report
 
-Updated for the October 2026 creative redesign. No production domain, DNS, registrar, email or booking-provider changes have been made. The current visual and functional evidence is in `artifacts/redesign/`; the reports at the root of `artifacts/` are from the previous design.
+Updated for the October 2026 cinematic redesign. No production domain, DNS, registrar, email or booking-provider changes have been made. Current visual and functional evidence is in `artifacts/cinematic/` and `docs/cinematic/qa-report.md`; earlier redesign reports are historical. The 86 available legacy WordPress images now also retain their exact public paths. Three already-missing image URLs are listed in `migration/legacy-media-unavailable.json`.
 
 ## Executive result
 

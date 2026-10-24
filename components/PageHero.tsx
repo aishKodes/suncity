@@ -1,4 +1,5 @@
-import Image from "next/image";
+import { PhotoButton } from "./PhotoButton";
+import { photoFor } from "@/content/photography";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
@@ -29,12 +30,9 @@ export function PageHero({
   return (
     <section className={`page-hero${compact ? " page-hero--compact" : ""}`}>
       <div className="page-hero__media">
-        <Image
-          src={image}
-          alt=""
-          fill
-          loading="eager"
-          fetchPriority="high"
+        <PhotoButton
+          photo={photoFor(image)}
+          priority
           sizes="(max-width: 700px) 100vw, 48vw"
         />
       </div>

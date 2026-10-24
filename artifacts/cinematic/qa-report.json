@@ -1,0 +1,2754 @@
+{
+  "testedAt": "2026-10-24T13:21:32.978Z",
+  "origin": "http://localhost:3001",
+  "pages": [
+    {
+      "path": "/",
+      "status": 200,
+      "title": "Hotel The Suncity | The Art of Arriving in Bhubaneswar",
+      "description": "A warm welcome in Patrapada, Bhubaneswar. Explore The Suncity’s rooms, wedding and event spaces, meetings and dining. Book directly through SwiftBook.",
+      "canonical": "https://hotelthesuncity.com/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/rooms/",
+      "status": 200,
+      "title": "Rooms in Patrapada, Bhubaneswar | Hotel The Suncity",
+      "description": "Explore Double Executive, Double Premium, Double Superior and Non-AC rooms at Hotel The Suncity in Patrapada, Bhubaneswar.",
+      "canonical": "https://hotelthesuncity.com/rooms/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/our-services/",
+      "status": 200,
+      "title": "Hotel Services, Event Spaces & Restaurant | Hotel The Suncity",
+      "description": "Explore Hotel The Suncity's banquet hall, marriage mandap, conference hall, party hall, meeting rooms, restaurant and guest services.",
+      "canonical": "https://hotelthesuncity.com/our-services/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/about-us/",
+      "status": 200,
+      "title": "About Hotel The Suncity, Bhubaneswar | Hotel The Suncity",
+      "description": "Discover Hotel The Suncity, a Patrapada hotel for comfortable stays, weddings, celebrations, business gatherings and dining.",
+      "canonical": "https://hotelthesuncity.com/about-us/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/gallery/",
+      "status": 200,
+      "title": "Hotel Gallery | Hotel The Suncity",
+      "description": "Explore rooms, reception, hotel details, wedding settings, meeting spaces and dining at Hotel The Suncity, Bhubaneswar.",
+      "canonical": "https://hotelthesuncity.com/gallery/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/near-by-tourists-attractions/",
+      "status": 200,
+      "title": "Nearby Tourist Attractions in Bhubaneswar | Hotel The Suncity",
+      "description": "A guide to heritage, museums, science and cultural attractions to explore while staying at Hotel The Suncity in Patrapada.",
+      "canonical": "https://hotelthesuncity.com/near-by-tourists-attractions/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/news/",
+      "status": 200,
+      "title": "The Suncity Journal | Hotel The Suncity",
+      "description": "Ideas for stays, gatherings and exploring Bhubaneswar from Hotel The Suncity in Patrapada.",
+      "canonical": "https://hotelthesuncity.com/news/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/contact-us/",
+      "status": 200,
+      "title": "Contact Hotel The Suncity | Hotel The Suncity",
+      "description": "Call, email, message or get directions to Hotel The Suncity in Patrapada, Bhubaneswar.",
+      "canonical": "https://hotelthesuncity.com/contact-us/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/hotels-in-patrapada-bhubaneswar/",
+      "status": 200,
+      "title": "Hotel in Patrapada, Bhubaneswar | Hotel The Suncity",
+      "description": "A warm Patrapada hotel for room stays, family occasions, business gatherings and dining under one roof.",
+      "canonical": "https://hotelthesuncity.com/hotels-in-patrapada-bhubaneswar/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/business-hotel-in-bhubaneswar/",
+      "status": 200,
+      "title": "Business Hotel in Bhubaneswar | Hotel The Suncity",
+      "description": "Bring business stays, focused meetings, presentations and company gatherings together at Hotel The Suncity in Patrapada.",
+      "canonical": "https://hotelthesuncity.com/business-hotel-in-bhubaneswar/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/family-hotel-in-bhubaneswar/",
+      "status": 200,
+      "title": "Family Hotel in Bhubaneswar | Hotel The Suncity",
+      "description": "A Patrapada base for family stays, celebrations, shared meals and exploring Bhubaneswar at your own pace.",
+      "canonical": "https://hotelthesuncity.com/family-hotel-in-bhubaneswar/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/wedding-venue-in-bhubaneswar/",
+      "status": 200,
+      "title": "Wedding Venue in Bhubaneswar | Hotel The Suncity",
+      "description": "Plan the ceremony, reception, family gathering and guest stay at Hotel The Suncity in Patrapada, Bhubaneswar.",
+      "canonical": "https://hotelthesuncity.com/wedding-venue-in-bhubaneswar/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/privacy-policy/",
+      "status": 200,
+      "title": "Privacy Policy | Hotel The Suncity",
+      "description": "Privacy information for visitors and guests of Hotel The Suncity website.",
+      "canonical": "https://hotelthesuncity.com/privacy-policy/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/terms-conditions/",
+      "status": 200,
+      "title": "Terms & Conditions | Hotel The Suncity",
+      "description": "Website and booking terms for Hotel The Suncity, Bhubaneswar.",
+      "canonical": "https://hotelthesuncity.com/terms-conditions/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/cancellation-policy/",
+      "status": 200,
+      "title": "Cancellation Policy | Hotel The Suncity",
+      "description": "Cancellation guidance for Hotel The Suncity room reservations and events.",
+      "canonical": "https://hotelthesuncity.com/cancellation-policy/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/booking/suite-room/",
+      "status": 200,
+      "title": "Double Executive Room in Bhubaneswar | Hotel The Suncity",
+      "description": "Warm timber, a double bed and a writing desk beside the window. A comfortable pause between days in the city.",
+      "canonical": "https://hotelthesuncity.com/booking/suite-room/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/booking/double-premium-rooms/",
+      "status": 200,
+      "title": "Double Premium Room in Bhubaneswar | Hotel The Suncity",
+      "description": "A double bed framed by timber and soft bedside light. An established category for your Bhubaneswar stay.",
+      "canonical": "https://hotelthesuncity.com/booking/double-premium-rooms/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/booking/double-superior-rooms/",
+      "status": 200,
+      "title": "Double Superior Room in Bhubaneswar | Hotel The Suncity",
+      "description": "A double bed, warm finishes and a place for your belongings. A straightforward base in Patrapada.",
+      "canonical": "https://hotelthesuncity.com/booking/double-superior-rooms/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/booking/non-ac-rooms/",
+      "status": 200,
+      "title": "Non-AC Room in Bhubaneswar | Hotel The Suncity",
+      "description": "The essentials of a private stay, without air conditioning. Speak with the hotel about the room that suits you.",
+      "canonical": "https://hotelthesuncity.com/booking/non-ac-rooms/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/our-services/marriage-mandap-bhubaneswar/",
+      "status": 200,
+      "title": "Marriage Mandap in Bhubaneswar | Hotel The Suncity",
+      "description": "A place for the ceremony, the family and everything the day means to you.",
+      "canonical": "https://hotelthesuncity.com/our-services/marriage-mandap-bhubaneswar/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/our-services/banquet-hall-bhubaneswar/",
+      "status": 200,
+      "title": "Banquet Hall & Wedding Venue in Bhubaneswar | Hotel The Suncity",
+      "description": "Receptions, milestones and evenings that bring everyone together.",
+      "canonical": "https://hotelthesuncity.com/our-services/banquet-hall-bhubaneswar/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/our-services/conference-hall-bhubaneswar/",
+      "status": 200,
+      "title": "Conference Hall in Bhubaneswar | Hotel The Suncity",
+      "description": "Space for presentations, shared ideas and time together away from the everyday.",
+      "canonical": "https://hotelthesuncity.com/our-services/conference-hall-bhubaneswar/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/our-services/party-hall/",
+      "status": 200,
+      "title": "Party Hall in Bhubaneswar | Hotel The Suncity",
+      "description": "Birthdays, anniversaries and a good reason to bring your favourite people together.",
+      "canonical": "https://hotelthesuncity.com/our-services/party-hall/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/our-services/meeting-rooms/",
+      "status": 200,
+      "title": "Meeting Rooms in Bhubaneswar | Hotel The Suncity",
+      "description": "For the conversations that call for a quieter setting and a smaller group.",
+      "canonical": "https://hotelthesuncity.com/our-services/meeting-rooms/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/our-services/restaurant/",
+      "status": 200,
+      "title": "Brothers Dhaba Restaurant in Bhubaneswar | Hotel The Suncity",
+      "description": "A meal, a conversation, a little time together. Dining at The Suncity.",
+      "canonical": "https://hotelthesuncity.com/our-services/restaurant/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/hotel-near-aiims-bhubaneswar/",
+      "status": 200,
+      "title": "Hotel Near AIIMS Bhubaneswar | Hotel The Suncity",
+      "description": "A comfortable hotel option in Patrapada for patients, families, medical professionals and other visitors travelling to the AIIMS Bhubaneswar area.",
+      "canonical": "https://hotelthesuncity.com/hotel-near-aiims-bhubaneswar/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/hotel-near-khandagiri-bhubaneswar/",
+      "status": 200,
+      "title": "Hotel Near Khandagiri, Bhubaneswar | Hotel The Suncity",
+      "description": "Stay in Patrapada with straightforward access towards Khandagiri and the wider south Bhubaneswar area, whether the visit is for work, family or leisure.",
+      "canonical": "https://hotelthesuncity.com/hotel-near-khandagiri-bhubaneswar/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/hotel-near-near-near-wonderla-bhubaneswar/",
+      "status": 200,
+      "title": "Hotel Near Wonderla Bhubaneswar | Hotel The Suncity",
+      "description": "Combine a comfortable hotel stay in Patrapada with a family visit towards Wonderla Bhubaneswar. Confirm current travel time with maps before setting out.",
+      "canonical": "https://hotelthesuncity.com/hotel-near-near-near-wonderla-bhubaneswar/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/hotel-near-near-soa-university-bhubaneswar/",
+      "status": 200,
+      "title": "Hotel Near SOA University, Bhubaneswar | Hotel The Suncity",
+      "description": "A Patrapada hotel for families, guests and professionals travelling to the SOA University area and nearby parts of Bhubaneswar.",
+      "canonical": "https://hotelthesuncity.com/hotel-near-near-soa-university-bhubaneswar/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/2024/07/10/discover-comfort-and-convenience-at-hotel-the-suncity-bhubaneswar/",
+      "status": 200,
+      "title": "Discover Comfort and Convenience at Hotel The Suncity Bhubaneswar | Hotel The Suncity",
+      "description": "What to consider when choosing a practical hotel base for visits to the AIIMS Bhubaneswar area.",
+      "canonical": "https://hotelthesuncity.com/2024/07/10/discover-comfort-and-convenience-at-hotel-the-suncity-bhubaneswar/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/2024/07/10/experience-comfort-and-fun-at-hotel-the-suncity-bhubaneswar/",
+      "status": 200,
+      "title": "Experience Comfort and Fun at Hotel The Suncity Bhubaneswar | Hotel The Suncity",
+      "description": "Planning a family stay while exploring attractions in and around south Bhubaneswar.",
+      "canonical": "https://hotelthesuncity.com/2024/07/10/experience-comfort-and-fun-at-hotel-the-suncity-bhubaneswar/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/2024/05/03/facts-figures-outlined-under-boutique-hotels-in-bhubaneswar/",
+      "status": 200,
+      "title": "The Best Corporate Venue in Bhubaneswar for Your Event | Hotel The Suncity",
+      "description": "A practical guide to matching a conference or meeting venue with the needs of your group.",
+      "canonical": "https://hotelthesuncity.com/2024/05/03/facts-figures-outlined-under-boutique-hotels-in-bhubaneswar/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/2024/03/28/why-is-display-of-art-for-hotels-in-bhubaneswar-so-significant/",
+      "status": 200,
+      "title": "Why Is the Display of Art in Bhubaneswar Hotels Significant? | Hotel The Suncity",
+      "description": "How art, material and local references can give a hotel a more memorable sense of place.",
+      "canonical": "https://hotelthesuncity.com/2024/03/28/why-is-display-of-art-for-hotels-in-bhubaneswar-so-significant/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    },
+    {
+      "path": "/2023/12/19/best-hotels-and-resorts-in-the-world/",
+      "status": 200,
+      "title": "Bhubaneswar Travel Guide: Interesting Facts | Hotel The Suncity",
+      "description": "A short introduction to the heritage, living culture and architectural identity of Odisha’s capital.",
+      "canonical": "https://hotelthesuncity.com/2023/12/19/best-hotels-and-resorts-in-the-world/",
+      "h1": 1,
+      "invalidSchema": false,
+      "campaignImages": 0,
+      "passed": true
+    }
+  ],
+  "links": [
+    {
+      "href": "/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/rooms/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/our-services/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/our-services/restaurant/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/about-us/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/gallery/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/contact-us/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/near-by-tourists-attractions/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/#arrival",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/booking/suite-room/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/booking/double-premium-rooms/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/booking/double-superior-rooms/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/booking/non-ac-rooms/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/our-services/marriage-mandap-bhubaneswar/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/our-services/conference-hall-bhubaneswar/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/our-services/banquet-hall-bhubaneswar/#enquire",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/hotel-near-aiims-bhubaneswar/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/hotel-near-khandagiri-bhubaneswar/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/hotel-near-near-soa-university-bhubaneswar/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/hotel-near-near-near-wonderla-bhubaneswar/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/our-services/banquet-hall-bhubaneswar/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/our-services/party-hall/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/our-services/meeting-rooms/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/hotels-in-patrapada-bhubaneswar/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/business-hotel-in-bhubaneswar/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/family-hotel-in-bhubaneswar/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/wedding-venue-in-bhubaneswar/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/news/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/privacy-policy/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/terms-conditions/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/cancellation-policy/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/rooms/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/our-services/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/about-us/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/gallery/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/near-by-tourists-attractions/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/news/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/2024/07/10/discover-comfort-and-convenience-at-hotel-the-suncity-bhubaneswar/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/2024/07/10/experience-comfort-and-fun-at-hotel-the-suncity-bhubaneswar/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/2024/05/03/facts-figures-outlined-under-boutique-hotels-in-bhubaneswar/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/2024/03/28/why-is-display-of-art-for-hotels-in-bhubaneswar-so-significant/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/2023/12/19/best-hotels-and-resorts-in-the-world/",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/contact-us/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/hotels-in-patrapada-bhubaneswar/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/business-hotel-in-bhubaneswar/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/family-hotel-in-bhubaneswar/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/wedding-venue-in-bhubaneswar/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/privacy-policy/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/terms-conditions/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/cancellation-policy/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/booking/suite-room/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/booking/double-premium-rooms/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/booking/double-superior-rooms/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/booking/non-ac-rooms/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/our-services/marriage-mandap-bhubaneswar/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/our-services/marriage-mandap-bhubaneswar/#enquire",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/our-services/banquet-hall-bhubaneswar/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/our-services/conference-hall-bhubaneswar/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/our-services/conference-hall-bhubaneswar/#enquire",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/our-services/party-hall/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/our-services/party-hall/#enquire",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/our-services/meeting-rooms/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/our-services/meeting-rooms/#enquire",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/our-services/restaurant/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/hotel-near-aiims-bhubaneswar/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/hotel-near-khandagiri-bhubaneswar/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/hotel-near-near-near-wonderla-bhubaneswar/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/hotel-near-near-soa-university-bhubaneswar/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/2024/07/10/discover-comfort-and-convenience-at-hotel-the-suncity-bhubaneswar/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/2024/07/10/experience-comfort-and-fun-at-hotel-the-suncity-bhubaneswar/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/2024/05/03/facts-figures-outlined-under-boutique-hotels-in-bhubaneswar/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/2024/03/28/why-is-display-of-art-for-hotels-in-bhubaneswar-so-significant/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    },
+    {
+      "href": "/2023/12/19/best-hotels-and-resorts-in-the-world/#main-content",
+      "status": 200,
+      "hashExists": true,
+      "passed": true
+    }
+  ],
+  "legacy": [
+    {
+      "path": "/news/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/2024/03/28/why-is-display-of-art-for-hotels-in-bhubaneswar-so-significant/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/2024/05/03/facts-figures-outlined-under-boutique-hotels-in-bhubaneswar/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/2023/12/19/best-hotels-and-resorts-in-the-world/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/2024/07/10/experience-comfort-and-fun-at-hotel-the-suncity-bhubaneswar/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/2024/07/10/discover-comfort-and-convenience-at-hotel-the-suncity-bhubaneswar/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/ba-checkout/",
+      "status": 308,
+      "location": "/rooms/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/gallery/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/portfolio-01/",
+      "status": 308,
+      "location": "/gallery/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/rooms-list-view/",
+      "status": 308,
+      "location": "/rooms/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/rooms-sidebar-filter/",
+      "status": 308,
+      "location": "/rooms/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/testimonials/",
+      "status": 308,
+      "location": "/about-us/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/team/",
+      "status": 308,
+      "location": "/about-us/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/confirmation-2/",
+      "status": 308,
+      "location": "/contact-us/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/admin-confirmation-2/",
+      "status": 308,
+      "location": "/contact-us/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/ba-my-account/",
+      "status": 308,
+      "location": "/contact-us/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/restaurant/",
+      "status": 308,
+      "location": "/our-services/restaurant/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/my-account-2/",
+      "status": 308,
+      "location": "/contact-us/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/cancellation-policy/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/terms-conditions/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/near-by-tourists-attractions/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/rooms/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/our-services/marriage-mandap-bhubaneswar/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/our-services/banquet-hall-bhubaneswar/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/our-services/conference-hall-bhubaneswar/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/our-services/party-hall/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/our-services/meeting-rooms/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/our-services/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/contact-us/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/about-us/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/privacy-policys/",
+      "status": 308,
+      "location": "/privacy-policy/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/privacy-policy/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/our-services/restaurant/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/hotel-near-aiims-bhubaneswar/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/hotel-near-khandagiri-bhubaneswar/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/hotel-near-near-near-wonderla-bhubaneswar/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/hotel-near-near-soa-university-bhubaneswar/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/all-items/",
+      "status": 308,
+      "location": "/rooms/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/booking/",
+      "status": 308,
+      "location": "/rooms/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/booking/suite-room/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/booking/double-premium-rooms/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/booking/double-superior-rooms/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/booking/non-ac-rooms/",
+      "status": 200,
+      "location": null,
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/case/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/case/private-house/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/case/modern-villa/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/case/insurance-claims/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/case/luxury-art-house/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/case/white-luxury-villa/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/case/luxury-house-interior/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/case/minimalist-art-house/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/case/family-appartment/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/gva_template/template_header_layout_817557301/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/gva_template/template_header_layout_2557941535/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/gva_template/template_post_single_layout_2451414820/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/gva_template/template_post_archive_layout_2063609647/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/gva_template/template_single_product_layout_3018395690/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/gva_template/template_archive_booking_layout_3220054970/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/gva_template/template_archive_product_layout_1690225764/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/gva_template/template_single_booking_layout_4083498448/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/gva_template/template_header_layout_3961448586/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/gva_template/template_header_layout_716987673/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/gva_template/template_single_booking_layout_3869506751/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/gva_template/template_footer_layout_1471084399/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/events/",
+      "status": 308,
+      "location": "/our-services/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/event/an-ideal-destination-for-adventure-elevate/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/event/switzerland-summit-marks-for-adventure-travel/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/event/adventures-and-connections-make-for-networking/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/event/relationships-at-adventure-travel-world-summit/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/event/adventure-travel-highlights-travel-diverse-landscapes/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/event/vancouver-international-travel-expo/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/category/city-tours/",
+      "status": 308,
+      "location": "/news/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/category/life-style/",
+      "status": 308,
+      "location": "/news/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/category/uncategorized/",
+      "status": 308,
+      "location": "/news/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/tag/adventure/",
+      "status": 308,
+      "location": "/news/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/tag/camping/",
+      "status": 308,
+      "location": "/news/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/tag/policy/",
+      "status": 308,
+      "location": "/news/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/categories/hotel/",
+      "status": 308,
+      "location": "/news/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/ts_amenities/24-hour-coffee-shop/",
+      "status": 308,
+      "location": "/our-services/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/ts_amenities/24-hour-room-service/",
+      "status": 308,
+      "location": "/our-services/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/ts_amenities/bar/",
+      "status": 308,
+      "location": "/our-services/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/ts_amenities/dining-area/",
+      "status": 308,
+      "location": "/our-services/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/ts_amenities/doctor-on-call/",
+      "status": 308,
+      "location": "/our-services/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/ts_amenities/free-parking/",
+      "status": 308,
+      "location": "/our-services/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/ts_amenities/free-wi-fi/",
+      "status": 308,
+      "location": "/our-services/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/ts_amenities/health-and-wellness/",
+      "status": 308,
+      "location": "/our-services/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/ts_amenities/housekeeping/",
+      "status": 308,
+      "location": "/our-services/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/ts_amenities/laundry/",
+      "status": 308,
+      "location": "/our-services/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/ts_amenities/luggage-assistance/",
+      "status": 308,
+      "location": "/our-services/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/ts_amenities/newspapers/",
+      "status": 308,
+      "location": "/our-services/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/ts_amenities/paid-airport-transfers/",
+      "status": 308,
+      "location": "/our-services/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/ts_amenities/restaurant/",
+      "status": 308,
+      "location": "/our-services/restaurant/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/ts_amenities/safety-and-security/",
+      "status": 308,
+      "location": "/our-services/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/ts_amenities/spa/",
+      "status": 308,
+      "location": "/our-services/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/ts_amenities/swimming-pool/",
+      "status": 308,
+      "location": "/our-services/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/category-portfolio/adventure/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/category-portfolio/family-friendly/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/category-portfolio/wildlife/",
+      "status": 410,
+      "location": null,
+      "robots": "noindex, follow",
+      "passed": true
+    },
+    {
+      "path": "/events/category/seminars/",
+      "status": 308,
+      "location": "/our-services/conference-hall-bhubaneswar/",
+      "robots": null,
+      "passed": true
+    },
+    {
+      "path": "/author/admin/",
+      "status": 308,
+      "location": "/news/",
+      "robots": null,
+      "passed": true
+    }
+  ],
+  "screenshots": [
+    {
+      "name": "home",
+      "path": "/",
+      "width": 1440,
+      "file": "screenshots/home-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "rooms",
+      "path": "/rooms/",
+      "width": 1440,
+      "file": "screenshots/rooms-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "executive",
+      "path": "/booking/suite-room/",
+      "width": 1440,
+      "file": "screenshots/executive-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "premium",
+      "path": "/booking/double-premium-rooms/",
+      "width": 1440,
+      "file": "screenshots/premium-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "superior",
+      "path": "/booking/double-superior-rooms/",
+      "width": 1440,
+      "file": "screenshots/superior-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "non-ac",
+      "path": "/booking/non-ac-rooms/",
+      "width": 1440,
+      "file": "screenshots/non-ac-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gather",
+      "path": "/our-services/",
+      "width": 1440,
+      "file": "screenshots/gather-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "banquet",
+      "path": "/our-services/banquet-hall-bhubaneswar/",
+      "width": 1440,
+      "file": "screenshots/banquet-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "wedding",
+      "path": "/our-services/marriage-mandap-bhubaneswar/",
+      "width": 1440,
+      "file": "screenshots/wedding-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "conference",
+      "path": "/our-services/conference-hall-bhubaneswar/",
+      "width": 1440,
+      "file": "screenshots/conference-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "dining",
+      "path": "/our-services/restaurant/",
+      "width": 1440,
+      "file": "screenshots/dining-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gallery",
+      "path": "/gallery/",
+      "width": 1440,
+      "file": "screenshots/gallery-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "story",
+      "path": "/about-us/",
+      "width": 1440,
+      "file": "screenshots/story-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "city",
+      "path": "/near-by-tourists-attractions/",
+      "width": 1440,
+      "file": "screenshots/city-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "contact",
+      "path": "/contact-us/",
+      "width": 1440,
+      "file": "screenshots/contact-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "policy",
+      "path": "/cancellation-policy/",
+      "width": 1440,
+      "file": "screenshots/policy-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "journal",
+      "path": "/news/",
+      "width": 1440,
+      "file": "screenshots/journal-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "home",
+      "path": "/",
+      "width": 1920,
+      "file": "screenshots/home-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "rooms",
+      "path": "/rooms/",
+      "width": 1920,
+      "file": "screenshots/rooms-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "executive",
+      "path": "/booking/suite-room/",
+      "width": 1920,
+      "file": "screenshots/executive-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "premium",
+      "path": "/booking/double-premium-rooms/",
+      "width": 1920,
+      "file": "screenshots/premium-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "superior",
+      "path": "/booking/double-superior-rooms/",
+      "width": 1920,
+      "file": "screenshots/superior-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "non-ac",
+      "path": "/booking/non-ac-rooms/",
+      "width": 1920,
+      "file": "screenshots/non-ac-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gather",
+      "path": "/our-services/",
+      "width": 1920,
+      "file": "screenshots/gather-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "banquet",
+      "path": "/our-services/banquet-hall-bhubaneswar/",
+      "width": 1920,
+      "file": "screenshots/banquet-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "wedding",
+      "path": "/our-services/marriage-mandap-bhubaneswar/",
+      "width": 1920,
+      "file": "screenshots/wedding-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "conference",
+      "path": "/our-services/conference-hall-bhubaneswar/",
+      "width": 1920,
+      "file": "screenshots/conference-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "dining",
+      "path": "/our-services/restaurant/",
+      "width": 1920,
+      "file": "screenshots/dining-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gallery",
+      "path": "/gallery/",
+      "width": 1920,
+      "file": "screenshots/gallery-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "story",
+      "path": "/about-us/",
+      "width": 1920,
+      "file": "screenshots/story-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "city",
+      "path": "/near-by-tourists-attractions/",
+      "width": 1920,
+      "file": "screenshots/city-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "contact",
+      "path": "/contact-us/",
+      "width": 1920,
+      "file": "screenshots/contact-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "policy",
+      "path": "/cancellation-policy/",
+      "width": 1920,
+      "file": "screenshots/policy-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "journal",
+      "path": "/news/",
+      "width": 1920,
+      "file": "screenshots/journal-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "home",
+      "path": "/",
+      "width": 768,
+      "file": "screenshots/home-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "rooms",
+      "path": "/rooms/",
+      "width": 768,
+      "file": "screenshots/rooms-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "executive",
+      "path": "/booking/suite-room/",
+      "width": 768,
+      "file": "screenshots/executive-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "premium",
+      "path": "/booking/double-premium-rooms/",
+      "width": 768,
+      "file": "screenshots/premium-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "superior",
+      "path": "/booking/double-superior-rooms/",
+      "width": 768,
+      "file": "screenshots/superior-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "non-ac",
+      "path": "/booking/non-ac-rooms/",
+      "width": 768,
+      "file": "screenshots/non-ac-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gather",
+      "path": "/our-services/",
+      "width": 768,
+      "file": "screenshots/gather-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "banquet",
+      "path": "/our-services/banquet-hall-bhubaneswar/",
+      "width": 768,
+      "file": "screenshots/banquet-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "wedding",
+      "path": "/our-services/marriage-mandap-bhubaneswar/",
+      "width": 768,
+      "file": "screenshots/wedding-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "conference",
+      "path": "/our-services/conference-hall-bhubaneswar/",
+      "width": 768,
+      "file": "screenshots/conference-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "dining",
+      "path": "/our-services/restaurant/",
+      "width": 768,
+      "file": "screenshots/dining-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gallery",
+      "path": "/gallery/",
+      "width": 768,
+      "file": "screenshots/gallery-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "story",
+      "path": "/about-us/",
+      "width": 768,
+      "file": "screenshots/story-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "city",
+      "path": "/near-by-tourists-attractions/",
+      "width": 768,
+      "file": "screenshots/city-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "contact",
+      "path": "/contact-us/",
+      "width": 768,
+      "file": "screenshots/contact-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "policy",
+      "path": "/cancellation-policy/",
+      "width": 768,
+      "file": "screenshots/policy-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "journal",
+      "path": "/news/",
+      "width": 768,
+      "file": "screenshots/journal-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "home",
+      "path": "/",
+      "width": 390,
+      "file": "screenshots/home-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "rooms",
+      "path": "/rooms/",
+      "width": 390,
+      "file": "screenshots/rooms-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "executive",
+      "path": "/booking/suite-room/",
+      "width": 390,
+      "file": "screenshots/executive-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "premium",
+      "path": "/booking/double-premium-rooms/",
+      "width": 390,
+      "file": "screenshots/premium-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "superior",
+      "path": "/booking/double-superior-rooms/",
+      "width": 390,
+      "file": "screenshots/superior-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "non-ac",
+      "path": "/booking/non-ac-rooms/",
+      "width": 390,
+      "file": "screenshots/non-ac-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gather",
+      "path": "/our-services/",
+      "width": 390,
+      "file": "screenshots/gather-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "banquet",
+      "path": "/our-services/banquet-hall-bhubaneswar/",
+      "width": 390,
+      "file": "screenshots/banquet-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "wedding",
+      "path": "/our-services/marriage-mandap-bhubaneswar/",
+      "width": 390,
+      "file": "screenshots/wedding-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "conference",
+      "path": "/our-services/conference-hall-bhubaneswar/",
+      "width": 390,
+      "file": "screenshots/conference-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "dining",
+      "path": "/our-services/restaurant/",
+      "width": 390,
+      "file": "screenshots/dining-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gallery",
+      "path": "/gallery/",
+      "width": 390,
+      "file": "screenshots/gallery-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "story",
+      "path": "/about-us/",
+      "width": 390,
+      "file": "screenshots/story-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "city",
+      "path": "/near-by-tourists-attractions/",
+      "width": 390,
+      "file": "screenshots/city-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "contact",
+      "path": "/contact-us/",
+      "width": 390,
+      "file": "screenshots/contact-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "policy",
+      "path": "/cancellation-policy/",
+      "width": 390,
+      "file": "screenshots/policy-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "journal",
+      "path": "/news/",
+      "width": 390,
+      "file": "screenshots/journal-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "home",
+      "path": "/",
+      "width": 375,
+      "file": "screenshots/home-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "rooms",
+      "path": "/rooms/",
+      "width": 375,
+      "file": "screenshots/rooms-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "executive",
+      "path": "/booking/suite-room/",
+      "width": 375,
+      "file": "screenshots/executive-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "premium",
+      "path": "/booking/double-premium-rooms/",
+      "width": 375,
+      "file": "screenshots/premium-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "superior",
+      "path": "/booking/double-superior-rooms/",
+      "width": 375,
+      "file": "screenshots/superior-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "non-ac",
+      "path": "/booking/non-ac-rooms/",
+      "width": 375,
+      "file": "screenshots/non-ac-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gather",
+      "path": "/our-services/",
+      "width": 375,
+      "file": "screenshots/gather-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "banquet",
+      "path": "/our-services/banquet-hall-bhubaneswar/",
+      "width": 375,
+      "file": "screenshots/banquet-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "wedding",
+      "path": "/our-services/marriage-mandap-bhubaneswar/",
+      "width": 375,
+      "file": "screenshots/wedding-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "conference",
+      "path": "/our-services/conference-hall-bhubaneswar/",
+      "width": 375,
+      "file": "screenshots/conference-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "dining",
+      "path": "/our-services/restaurant/",
+      "width": 375,
+      "file": "screenshots/dining-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gallery",
+      "path": "/gallery/",
+      "width": 375,
+      "file": "screenshots/gallery-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "story",
+      "path": "/about-us/",
+      "width": 375,
+      "file": "screenshots/story-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "city",
+      "path": "/near-by-tourists-attractions/",
+      "width": 375,
+      "file": "screenshots/city-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "contact",
+      "path": "/contact-us/",
+      "width": 375,
+      "file": "screenshots/contact-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "policy",
+      "path": "/cancellation-policy/",
+      "width": 375,
+      "file": "screenshots/policy-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "journal",
+      "path": "/news/",
+      "width": 375,
+      "file": "screenshots/journal-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "hero-mid-dissolve-1440",
+      "file": "screenshots/hero-mid-dissolve-1440.jpg",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "name": "hero-state-0-375",
+      "file": "screenshots/hero-state-0-375.jpg",
+      "width": 375,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "name": "hero-state-1-375",
+      "file": "screenshots/hero-state-1-375.jpg",
+      "width": 375,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "name": "hero-state-2-375",
+      "file": "screenshots/hero-state-2-375.jpg",
+      "width": 375,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "name": "hero-state-0-390",
+      "file": "screenshots/hero-state-0-390.jpg",
+      "width": 390,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "name": "hero-state-1-390",
+      "file": "screenshots/hero-state-1-390.jpg",
+      "width": 390,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "name": "hero-state-2-390",
+      "file": "screenshots/hero-state-2-390.jpg",
+      "width": 390,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "name": "hero-state-0-768",
+      "file": "screenshots/hero-state-0-768.jpg",
+      "width": 768,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "name": "hero-state-1-768",
+      "file": "screenshots/hero-state-1-768.jpg",
+      "width": 768,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "name": "hero-state-2-768",
+      "file": "screenshots/hero-state-2-768.jpg",
+      "width": 768,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "name": "hero-state-0-1440",
+      "file": "screenshots/hero-state-0-1440.jpg",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "name": "hero-state-1-1440",
+      "file": "screenshots/hero-state-1-1440.jpg",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "name": "hero-state-2-1440",
+      "file": "screenshots/hero-state-2-1440.jpg",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "name": "hero-state-0-1920",
+      "file": "screenshots/hero-state-0-1920.jpg",
+      "width": 1920,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "name": "hero-state-1-1920",
+      "file": "screenshots/hero-state-1-1920.jpg",
+      "width": 1920,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "name": "hero-state-2-1920",
+      "file": "screenshots/hero-state-2-1920.jpg",
+      "width": 1920,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "name": "lightbox-zoom-1440",
+      "file": "screenshots/lightbox-zoom-1440.jpg",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "name": "reduced-motion-gallery-1440",
+      "file": "screenshots/reduced-motion-gallery-1440.jpg",
+      "width": 1440,
+      "overflow": false,
+      "brokenImages": []
+    },
+    {
+      "name": "mobile-pinch-zoom",
+      "file": "screenshots/mobile-pinch-zoom-390.jpg",
+      "width": 390,
+      "overflow": false,
+      "brokenImages": []
+    }
+  ],
+  "interactions": [
+    {
+      "name": "Hero starts with current and adjacent photo, then advances automatically",
+      "passed": true
+    },
+    {
+      "name": "Hero manual navigation and pause stay paused; explicit play resumes",
+      "passed": true
+    },
+    {
+      "name": "Hero focus, leaving viewport and hidden tab persistently stop playback",
+      "passed": true
+    },
+    {
+      "name": "Changing the OS motion preference pauses until explicit playback",
+      "passed": true
+    },
+    {
+      "name": "Hero keyboard navigation and all compositions at five sizes",
+      "passed": true
+    },
+    {
+      "name": "Room collection arrows, category selection, keyboard and desktop drag",
+      "passed": true
+    },
+    {
+      "name": "Room preview selection and verified category-only lightbox",
+      "passed": true
+    },
+    {
+      "name": "Lightbox zoom, thumbnail selection and optional slideshow",
+      "passed": true
+    },
+    {
+      "name": "Sticky image story, lookbook and venue controls",
+      "passed": true
+    },
+    {
+      "name": "Reduced motion leaves hero manual, static motion and gallery slideshow disabled",
+      "passed": true
+    },
+    {
+      "name": "Mobile native touch swipes navigate hero, rooms and fullscreen gallery",
+      "passed": true
+    },
+    {
+      "name": "Mobile menu opens, traps focus, and Escape returns focus",
+      "passed": true
+    },
+    {
+      "name": "Mobile menu room navigation",
+      "passed": true
+    },
+    {
+      "name": "Gallery category filter",
+      "passed": true
+    },
+    {
+      "name": "Gallery fullscreen, keyboard navigation, Escape and focus return",
+      "passed": true
+    },
+    {
+      "name": "Room detail fullscreen gallery and truthful SwiftBook handoff",
+      "passed": true
+    },
+    {
+      "name": "Unverified WhatsApp links are omitted",
+      "passed": true
+    },
+    {
+      "name": "Contact form displays failed delivery and preserves enquiry for email",
+      "passed": true
+    },
+    {
+      "name": "Event form rejects past dates in the browser",
+      "passed": true
+    },
+    {
+      "name": "Reduced motion uses static solar geometry",
+      "passed": true
+    },
+    {
+      "name": "Valid enquiry without delivery connection",
+      "passed": true
+    },
+    {
+      "name": "Invalid required fields",
+      "passed": true
+    },
+    {
+      "name": "Honeypot rejection",
+      "passed": true
+    },
+    {
+      "name": "Fast submission rejection",
+      "passed": true
+    },
+    {
+      "name": "Past event date rejection",
+      "passed": true
+    }
+  ],
+  "accessibility": [
+    {
+      "path": "/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "path": "/rooms/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "path": "/booking/suite-room/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "path": "/booking/double-premium-rooms/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "path": "/booking/double-superior-rooms/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "path": "/booking/non-ac-rooms/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "path": "/our-services/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "path": "/our-services/banquet-hall-bhubaneswar/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "path": "/our-services/marriage-mandap-bhubaneswar/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "path": "/our-services/conference-hall-bhubaneswar/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "path": "/our-services/restaurant/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "path": "/gallery/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "path": "/about-us/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "path": "/near-by-tourists-attractions/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "path": "/contact-us/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "path": "/cancellation-policy/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "path": "/news/",
+      "width": 1440,
+      "violations": []
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "path": "/rooms/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "path": "/booking/suite-room/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "path": "/booking/double-premium-rooms/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "path": "/booking/double-superior-rooms/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "path": "/booking/non-ac-rooms/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "path": "/our-services/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "path": "/our-services/banquet-hall-bhubaneswar/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "path": "/our-services/marriage-mandap-bhubaneswar/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "path": "/our-services/conference-hall-bhubaneswar/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "path": "/our-services/restaurant/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "path": "/gallery/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "path": "/about-us/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "path": "/near-by-tourists-attractions/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "path": "/contact-us/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "path": "/cancellation-policy/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "path": "/news/",
+      "width": 390,
+      "violations": []
+    },
+    {
+      "path": "/booking/suite-room/ [viewer open]",
+      "width": 1440,
+      "violations": []
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "pages": 34,
+    "pageFailures": 0,
+    "internalLinks": 74,
+    "linkFailures": 0,
+    "legacy": 101,
+    "legacyFailures": 0,
+    "statusCounts": {
+      "200": 30,
+      "308": 41,
+      "410": 30
+    },
+    "screenshots": 104,
+    "layoutFailures": 0,
+    "interactionFailures": 0,
+    "accessibilityViolations": 0,
+    "browserErrors": 0,
+    "mobileLcpTargetMet": false
+  },
+  "assembledAt": "2026-10-24T13:27:27.526Z",
+  "sources": {
+    "visualSweep": "qa-visual-sweep.json",
+    "finalVisualRefresh": "visual-final-fonts.json",
+    "finalInteractionRetest": "qa-final-interactions.json",
+    "webkit": "webkit-report.json",
+    "navigationLifecycle": "navigation-lifecycle-report.json",
+    "intentPrefetch": "prefetch-intent-report.json",
+    "enquiryFixture": "enquiry-fixture-report.json",
+    "legacyMedia": "legacy-media-report.json"
+  },
+  "performance": {
+    "mobileScore": 95,
+    "desktopScore": 100,
+    "mobileLcpMs": 2918.83565,
+    "desktopLcpMs": 683.836,
+    "cls": 0,
+    "lcpTargetMs": 2500,
+    "mobileLcpTargetMet": false
+  }
+}

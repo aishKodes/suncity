@@ -3,13 +3,16 @@ import { Bodoni_Moda, DM_Sans } from "next/font/google";
 import { AnalyticsEvents } from "@/components/AnalyticsEvents";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { GalleryProvider } from "@/components/GalleryProvider";
+import { MotionCoordinator } from "@/components/MotionCoordinator";
 import "./globals.css";
+import "./cinematic.css";
 
 const displayFont = Bodoni_Moda({
   variable: "--font-display",
   subsets: ["latin"],
   display: "swap",
-  weight: ["400", "500"],
+  weight: "400",
   style: ["normal", "italic"],
 });
 
@@ -17,7 +20,7 @@ const bodyFont = DM_Sans({
   variable: "--font-body",
   subsets: ["latin"],
   display: "swap",
-  weight: ["400", "500", "600", "700"],
+  weight: "400",
 });
 
 export const metadata: Metadata = {
@@ -64,9 +67,12 @@ export default function RootLayout({
         <a className="skip-link" href="#main-content">
           Skip to content
         </a>
-        <SiteHeader />
-        {children}
-        <SiteFooter />
+        <GalleryProvider>
+          <SiteHeader />
+          {children}
+          <SiteFooter />
+          <MotionCoordinator />
+        </GalleryProvider>
         <AnalyticsEvents />
       </body>
     </html>

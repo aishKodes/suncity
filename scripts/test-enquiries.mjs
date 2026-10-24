@@ -161,7 +161,7 @@ try {
   });
   await writeFile(
     new URL(
-      "../artifacts/redesign/enquiry-fixture-report.json",
+      "../artifacts/cinematic/enquiry-fixture-report.json",
       import.meta.url,
     ),
     JSON.stringify(

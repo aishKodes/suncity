@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { BookingCTA } from "./BookingCTA";
@@ -6,6 +5,8 @@ import { SunMark } from "./BrandMark";
 import { FAQSection } from "./FAQSection";
 import { JsonLd } from "./JsonLd";
 import { PhotoGallery } from "./PhotoGallery";
+import { BanquetShowcase } from "./BanquetShowcase";
+import { photosFor } from "@/content/photography";
 import { StickyMobileCTA } from "./StickyMobileCTA";
 import { VenueQuoteForm } from "./VenueQuoteForm";
 import { hotelFacts } from "@/content/hotel-facts";
@@ -153,20 +154,17 @@ export function ServiceDetail({ service }: { service: Service }) {
                 Begin your plans <ArrowUpRight aria-hidden="true" />
               </a>
             </div>
-            <figure className="event-opening__photo">
-              <Image
-                src={service.image}
-                alt={`${service.name} — original hotel event-space photograph`}
-                fill
-                loading="eager"
-                fetchPriority="high"
-                sizes="100vw"
-              />
-              <span>
-                {service.imageNote ||
-                  "The Suncity / An original hotel photograph"}
-              </span>
-            </figure>
+            <BanquetShowcase
+              items={photosFor([
+                service.image,
+                ...service.gallery.filter((src) => src !== service.image),
+              ])}
+              title={service.name}
+              priority
+            />
+            {service.imageNote && (
+              <p className="event-photo-note container">{service.imageNote}</p>
+            )}
           </header>
           <section className="section">
             <div className="container">

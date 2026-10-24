@@ -1,4 +1,5 @@
-import Image from "next/image";
+import { PhotoButton } from "@/components/PhotoButton";
+import { photoFor } from "@/content/photography";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { BookingCTA } from "@/components/BookingCTA";
@@ -34,22 +35,15 @@ export default function NewsPage() {
                 index === 0 ? "journal-card journal-card--lead" : "journal-card"
               }
             >
-              <Link
+              <PhotoButton
                 className="journal-card__image"
-                href={post.path}
-                aria-label={`Read ${post.title}`}
-              >
-                <Image
-                  src={post.image}
-                  alt=""
-                  fill
-                  sizes={
-                    index === 0
-                      ? "(max-width: 760px) 100vw, 65vw"
-                      : "(max-width: 760px) 100vw, 36vw"
-                  }
-                />
-              </Link>
+                photo={photoFor(post.image)}
+                sizes={
+                  index === 0
+                    ? "(max-width: 760px) 100vw, 65vw"
+                    : "(max-width: 760px) 100vw, 36vw"
+                }
+              />
               <div>
                 <p>
                   {post.category} · {post.date}

@@ -1,0 +1,59 @@
+{
+  "testedAt": "2026-10-24T13:30:53.096Z",
+  "method": "Three quiet pre-release runs, with an additional final-build confirmation after the native history listener refinement",
+  "includedRuns": [
+    1,
+    3,
+    4
+  ],
+  "excluded": [
+    {
+      "run": 2,
+      "reason": "ESLint and TypeScript were running concurrently; excluded for contention regardless of score"
+    }
+  ],
+  "runs": [
+    {
+      "run": 1,
+      "performance": 96,
+      "lcp": 2841.6613500000003,
+      "fcp": 904.4409,
+      "cls": 0,
+      "tbt": 5
+    },
+    {
+      "run": 3,
+      "performance": 95,
+      "lcp": 2908.5208,
+      "fcp": 904.3471999999999,
+      "cls": 0,
+      "tbt": 1
+    },
+    {
+      "run": 4,
+      "performance": 95,
+      "lcp": 2910.6594499999997,
+      "fcp": 905.1062999999999,
+      "cls": 0,
+      "tbt": 1.5
+    }
+  ],
+  "representative": {
+    "run": 3,
+    "performance": 95,
+    "lcp": 2908.5208,
+    "fcp": 904.3471999999999,
+    "cls": 0,
+    "tbt": 1
+  },
+  "range": {
+    "lcpMin": 2841.6613500000003,
+    "lcpMax": 2910.6594499999997
+  },
+  "finalConfirmation": {
+    "file": "lighthouse-popstate-mobile.report.json",
+    "performance": 95,
+    "lcp": 2918.83565
+  },
+  "note": "The main mobile report is the final-build confirmation. The earlier three-run batch used pathname-scoped overlay state; the final implementation uses a native popstate listener and reproduced the same performance range. Run 2 was excluded only for concurrent QA load."
+}

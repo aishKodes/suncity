@@ -1,0 +1,9 @@
+{
+  "checkedAt": "2026-10-24",
+  "reason": "These three media URLs already returned HTTP 404 from the original production website during preservation. No substitute image is invented. Recover from the hotel's WordPress backup if available.",
+  "urls": [
+    "https://hotelthesuncity.com/wp-content/uploads/2024/07/hotelsuncity-bed-175x175.png",
+    "https://hotelthesuncity.com/wp-content/uploads/2024/07/hotelsuncity-bed-500x360.png",
+    "https://hotelthesuncity.com/wp-content/uploads/2024/07/hotelsuncity-bed.png"
+  ]
+}
