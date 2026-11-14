@@ -41,9 +41,9 @@ export const metadata: Metadata = {
       "Thoughtful stays and memorable celebrations in Patrapada, Bhubaneswar.",
     images: [
       {
-        url: "/images/originals/reception/reception-wide.jpg",
-        width: 1900,
-        height: 1267,
+        url: "/images/property/reception-arrival.jpg",
+        width: 2560,
+        height: 1707,
         alt: "Reception at Hotel The Suncity",
       },
     ],
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
     title: "Hotel The Suncity | The Art of Arriving",
     description:
       "Thoughtful stays and memorable celebrations in Patrapada, Bhubaneswar.",
-    images: ["/images/originals/reception/reception-wide.jpg"],
+    images: ["/images/property/reception-arrival.jpg"],
   },
   icons: { icon: "/images/originals/branding/logo.png" },
 };

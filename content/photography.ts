@@ -1,3 +1,5 @@
+import suppliedPhotos from "./property-photography.json";
+
 export type HotelPhoto = {
   id: string;
   src: string;
@@ -9,6 +11,7 @@ export type HotelPhoto = {
   roomCategory?: string;
   focal: { x: number; y: number };
   mobileFocal?: { x: number; y: number };
+  mobileSrc?: string;
   order: number;
   source: string;
   thumbnail?: string;
@@ -27,8 +30,8 @@ const photo = (data: PhotoInput, order: number): HotelPhoto => ({
   order,
 });
 
-/** Original hotel-site assets only. Dimensions and category attribution were audited. */
-export const propertyPhotos: HotelPhoto[] = [
+/** Legacy sources remain available for existing references and public image URLs. */
+const legacyPhotos: HotelPhoto[] = [
   photo(
     {
       id: "reception",
@@ -265,14 +268,29 @@ export const propertyPhotos: HotelPhoto[] = [
   ),
 ];
 
+/** Curated owner-supplied shoot, supplemented where a category still needs its legacy source. */
+export const propertyPhotos: HotelPhoto[] = [
+  ...(suppliedPhotos as HotelPhoto[]),
+  ...legacyPhotos.filter((item) =>
+    [
+      "premium", "superior", "superior-alt", "non-ac", "non-ac-alt",
+      "executive-bathroom", "emblem",
+    ].includes(item.id),
+  ),
+];
+
 export function photoById(id: string): HotelPhoto {
-  const result = propertyPhotos.find((item) => item.id === id);
+  const result =
+    propertyPhotos.find((item) => item.id === id) ||
+    legacyPhotos.find((item) => item.id === id);
   if (!result) throw new Error(`Unknown verified photo: ${id}`);
   return result;
 }
 
 export function photoFor(src: string): HotelPhoto {
-  const result = propertyPhotos.find((item) => item.src === src);
+  const result =
+    propertyPhotos.find((item) => item.src === src) ||
+    legacyPhotos.find((item) => item.src === src);
   if (!result)
     throw new Error(
       `Unverified image is not eligible for a property gallery: ${src}`,
@@ -304,28 +322,30 @@ export const heroScenes: HeroScene[] = [
     action: "Find your room",
   },
   {
-    photo: photoById("corridor"),
+    photo: photoById("executive"),
     label: "02 / A quieter rhythm",
-    title: "Step inside.",
-    italic: "Slow down.",
-    description: "Timber, quiet light and a welcome in the details.",
-    href: "/about-us/",
-    action: "Meet The Suncity",
+    title: "Slow down.",
+    italic: "Settle in.",
+    description: "Warm timber, soft light and a room to return to.",
+    href: "/booking/suite-room/",
+    action: "Explore the Executive",
   },
   {
-    photo: photoById("emblem"),
-    label: "03 / A sense of belonging",
-    title: "Stay a while.",
-    italic: "Feel the welcome.",
-    description: "Rooms, shared occasions and a city to make your own.",
-    href: "/our-services/",
-    action: "Explore your stay",
+    photo: photoById("banquet"),
+    label: "03 / A reason to come together",
+    title: "Your people.",
+    italic: "Your occasion.",
+    description: "A shared table. A celebration. A memory in the making.",
+    href: "/our-services/banquet-hall-bhubaneswar/",
+    action: "Picture your occasion",
   },
 ];
 export const lookbookPhotos = [
-  "reception",
-  "corridor",
-  "emblem",
+  "lounge",
+  "corridor-portrait",
+  "reception-desk",
+  "stairwell",
+  "arrival-passage",
   "exterior",
 ].map(photoById);
 export const banquetPhotos = [

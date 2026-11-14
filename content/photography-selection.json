@@ -1,0 +1,258 @@
+[
+  {
+    "id": "reception",
+    "file": "DSC_2534.JPEG",
+    "category": "Hotel",
+    "alt": "Reception and lounge at Hotel The Suncity",
+    "caption": "The first welcome / Reception",
+    "focal": {
+      "x": 60,
+      "y": 58
+    },
+    "mobileFocal": {
+      "x": 65,
+      "y": 55
+    },
+    "assetName": "reception-arrival"
+  },
+  {
+    "id": "executive",
+    "file": "DSC_2397.JPEG",
+    "category": "Rooms",
+    "roomCategory": "suite-room",
+    "alt": "Double Executive Room with a double bed, writing desk and window",
+    "caption": "Double Executive Room / A little space to yourself",
+    "focal": {
+      "x": 48,
+      "y": 57
+    },
+    "attribution": "Exact visual match to the established Executive main photograph: daisy artwork, window, desk and bed arrangement."
+  },
+  {
+    "id": "banquet",
+    "file": "DSC_2434.JPEG",
+    "category": "Gatherings",
+    "alt": "The Suncity banquet hall arranged with round tables and burgundy chair sashes",
+    "caption": "The banquet hall / An occasion takes shape",
+    "focal": {
+      "x": 52,
+      "y": 56
+    }
+  },
+  {
+    "id": "lounge",
+    "file": "DSC_2538.JPEG",
+    "category": "Hotel",
+    "alt": "Lounge seating beside the reception windows",
+    "caption": "Take a seat / The reception lounge",
+    "focal": {
+      "x": 50,
+      "y": 58
+    }
+  },
+  {
+    "id": "executive-perspective",
+    "file": "DSC_2389.JPEG",
+    "category": "Rooms",
+    "roomCategory": "suite-room",
+    "alt": "Executive room with its double bed, wardrobe and glass side table",
+    "caption": "Double Executive Room / A different perspective",
+    "attribution": "Same daisy-artwork room and furnishings as DSC_2397, matched to the established Executive photograph."
+  },
+  {
+    "id": "conference",
+    "file": "DSC_2449.JPEG",
+    "category": "Gatherings",
+    "alt": "Rows of white chairs with blue sashes facing the event hall stage",
+    "caption": "A meeting of minds / Theatre seating",
+    "focal": {
+      "x": 50,
+      "y": 55
+    }
+  },
+  {
+    "id": "exterior",
+    "file": "DSC_2545.JPEG",
+    "category": "Hotel",
+    "alt": "The illuminated Hotel The Suncity fa\u00e7ade at dusk",
+    "caption": "Your Patrapada address / The Suncity at dusk",
+    "focal": {
+      "x": 49,
+      "y": 40
+    }
+  },
+  {
+    "id": "room-swan",
+    "file": "DSC_2366.JPEG",
+    "category": "Rooms",
+    "alt": "A hotel double bed with folded swan towels and warm bedside lighting",
+    "caption": "The room collection / A thoughtful welcome",
+    "attribution": "Hotel identity established by the shoot; room category unconfirmed. Filename labels are unreliable according to the owner."
+  },
+  {
+    "id": "banquet-tables",
+    "file": "DSC_2461.JPEG",
+    "category": "Gatherings",
+    "alt": "Burgundy-covered tables and white chairs in the banquet hall",
+    "caption": "Around the table / A banquet arrangement"
+  },
+  {
+    "id": "corridor",
+    "file": "DSC_2522.JPEG",
+    "category": "Hotel",
+    "alt": "A timber-lined hotel passage opening into the reception lounge",
+    "caption": "Between the moments / A passage into the light",
+    "focal": {
+      "x": 50,
+      "y": 52
+    }
+  },
+  {
+    "id": "executive-portrait",
+    "file": "DSC_2399.JPEG",
+    "category": "Rooms",
+    "roomCategory": "suite-room",
+    "alt": "A vertical view of the Executive room and illuminated timber ceiling",
+    "caption": "Double Executive Room / Warmth in the details",
+    "attribution": "Same daisy artwork, bed and room furnishings as the matched Executive main photograph."
+  },
+  {
+    "id": "banquet-seating",
+    "file": "DSC_2444.JPEG",
+    "category": "Gatherings",
+    "alt": "Banquet tables and theatre seating photographed together in the event hall",
+    "caption": "Different ways to gather / The hall, arranged"
+  },
+  {
+    "id": "reception-desk",
+    "file": "DSC_2530.JPEG",
+    "category": "Hotel",
+    "alt": "The sun emblem above the geometric timber reception desk",
+    "caption": "A familiar warmth / The reception desk"
+  },
+  {
+    "id": "room-warmth",
+    "file": "DSC_2370.JPEG",
+    "category": "Rooms",
+    "alt": "Double bed and wardrobe beneath soft ceiling lighting in a hotel room",
+    "caption": "The room collection / A quieter corner",
+    "attribution": "Same room as DSC_2366. Category unconfirmed; general hotel album only."
+  },
+  {
+    "id": "event-stage",
+    "file": "DSC_2455.JPEG",
+    "category": "Gatherings",
+    "alt": "The event hall stage with a lectern and illuminated backdrop",
+    "caption": "Set the scene / Stage and lectern"
+  },
+  {
+    "id": "arrival-passage",
+    "file": "DSC_2542.JPEG",
+    "category": "Hotel",
+    "alt": "The hotel passage and reception-side architectural details",
+    "caption": "An invitation to explore / Inside The Suncity"
+  },
+  {
+    "id": "executive-desk",
+    "file": "DSC_2404.JPEG",
+    "category": "Rooms",
+    "roomCategory": "suite-room",
+    "alt": "The Executive room writing desk and wall-mounted television",
+    "caption": "Double Executive Room / A place for the last email",
+    "attribution": "Desk visible in the established Executive main photograph; same furnishing layout."
+  },
+  {
+    "id": "conference-perspective",
+    "file": "DSC_2446.JPEG",
+    "category": "Gatherings",
+    "alt": "A side view of theatre seating in the hotel event hall",
+    "caption": "Space for ideas / A different perspective"
+  },
+  {
+    "id": "lounge-wide",
+    "file": "DSC_2536.JPEG",
+    "category": "Hotel",
+    "alt": "Reception lounge and glass windows at The Suncity",
+    "caption": "A moment before the city / Reception lounge"
+  },
+  {
+    "id": "room-detail",
+    "file": "DSC_2362.JPEG",
+    "category": "Rooms",
+    "alt": "Folded towels and cushions on a hotel double bed",
+    "caption": "The room collection / Small gestures",
+    "attribution": "Room category unconfirmed; general hotel album only."
+  },
+  {
+    "id": "banquet-ceiling",
+    "file": "DSC_2435.JPEG",
+    "category": "Gatherings",
+    "alt": "Patterned illuminated ceiling panels above the banquet seating",
+    "caption": "Light above the occasion / The banquet hall"
+  },
+  {
+    "id": "corridor-portrait",
+    "file": "DSC_2519.JPEG",
+    "category": "Hotel",
+    "alt": "A long guest-room corridor with timber panels and cream stone flooring",
+    "caption": "Lines of light / The guest corridor"
+  },
+  {
+    "id": "room-portrait",
+    "file": "DSC_2365.JPEG",
+    "category": "Rooms",
+    "alt": "A vertical view of a double-bed room with a wardrobe and ceiling fan",
+    "caption": "The room collection / Room to unwind",
+    "attribution": "Room category unconfirmed; general hotel album only."
+  },
+  {
+    "id": "event-foyer",
+    "file": "DSC_2418.JPEG",
+    "category": "Gatherings",
+    "alt": "An open event space with stone flooring and recessed ceiling lighting",
+    "caption": "Before the occasion / The event spaces"
+  },
+  {
+    "id": "stairwell",
+    "file": "DSC_2411.JPEG",
+    "category": "Hotel",
+    "alt": "An illuminated Buddha mural beside the hotel staircase",
+    "caption": "A pause on the way / Art and architecture"
+  },
+  {
+    "id": "banquet-table-detail",
+    "file": "DSC_2459.JPEG",
+    "category": "Gatherings",
+    "alt": "A round banquet table set with glasses and a floral centrepiece",
+    "caption": "An invitation to gather / A table, set"
+  },
+  {
+    "id": "reception-evening",
+    "file": "DSC_2533.JPEG",
+    "category": "Hotel",
+    "alt": "Warm reception lighting and lounge windows at evening",
+    "caption": "When the day slows / Reception at evening"
+  },
+  {
+    "id": "bathroom-shoot",
+    "file": "DSC_2393.JPEG",
+    "category": "Rooms",
+    "alt": "A hotel bathroom with a washbasin and patterned wall tiles",
+    "caption": "The room collection / Bathroom details",
+    "attribution": "Hotel bathroom; category unconfirmed. Not included in any category-specific room album."
+  },
+  {
+    "id": "event-stage-detail",
+    "file": "DSC_2475.JPEG",
+    "category": "Gatherings",
+    "alt": "The hotel event stage and timber lectern",
+    "caption": "Ready for your words / The event stage"
+  },
+  {
+    "id": "exterior-portrait",
+    "file": "DSC_2547.JPEG",
+    "category": "Hotel",
+    "alt": "A vertical view of The Suncity fa\u00e7ade and illuminated sign",
+    "caption": "An evening landmark / Patrapada"
+  }
+]

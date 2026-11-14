@@ -6,7 +6,7 @@ export const metadata = pageMetadata({
   description:
     "Explore Double Executive, Double Premium, Double Superior and Non-AC rooms at Hotel The Suncity in Patrapada, Bhubaneswar.",
   path: "/rooms/",
-  image: "/images/originals/rooms/double-executive-main.jpg",
+  image: "/images/property/executive.jpg",
 });
 
 export default function RoomsPage() {

@@ -4,7 +4,7 @@ export function pageMetadata({
   title,
   description,
   path,
-  image = "/images/originals/reception/reception-wide.jpg",
+  image = "/images/property/reception-arrival.jpg",
   type = "website",
 }: {
   title: string;

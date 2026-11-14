@@ -1,0 +1,1352 @@
+{
+  "importedAt": "2026-11-14T13:02:18.941Z",
+  "sourceDescription": "Owner-designated hotel photographs in Downloads. Camera/file dates do not establish current physical condition.",
+  "categoryPolicy": "Owner says filename labels may be incorrect. Only visually matched Executive images receive a room category. Other new room shots appear in the general gallery only.",
+  "totalSourceFiles": 137,
+  "selected": 30,
+  "sourceBytes": 1687620023,
+  "websiteBytes": 13906472,
+  "inventory": [
+    {
+      "file": "DSC_2362 (2).JPEG",
+      "width": 800,
+      "height": 533,
+      "bytes": 294478,
+      "sha256": "60f836b451fb91d178285afc84aa863a182d6cc8ff562a8c71b974ad67e11d1c",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2362.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13088123,
+      "sha256": "ce6ce8099164dea88d688ae4042ef6a4ba5ec0dec83b278418c4ba8f1a731087",
+      "selected": true,
+      "treatment": "Curated for website",
+      "attribution": "Room category unconfirmed; general hotel album only.",
+      "output": "public/images/property/room-detail.jpg",
+      "optimizedBytes": 370040,
+      "optimizedSha256": "1580e18791e2aa032f0b6c61618ed3676c273dcf8789e8ee55a376c96ab077e4"
+    },
+    {
+      "file": "DSC_2363 2.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13612171,
+      "sha256": "5473a92ea744f01bb3d9386975f1eb39c0388e7aee60bf780b9f13c06cab6448",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2363.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13612171,
+      "sha256": "5473a92ea744f01bb3d9386975f1eb39c0388e7aee60bf780b9f13c06cab6448",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2365.JPEG",
+      "width": 4000,
+      "height": 6000,
+      "bytes": 13090869,
+      "sha256": "35b3991f6fa6511d0ae30c7ddbf1d184c0f07f343172ee6cdf8c2ec408b3a07c",
+      "selected": true,
+      "treatment": "Curated for website",
+      "attribution": "Room category unconfirmed; general hotel album only.",
+      "output": "public/images/property/room-portrait.jpg",
+      "optimizedBytes": 446179,
+      "optimizedSha256": "89320bfca550133bb7c552093a33e9b95731655d6205c6e09398567f2f49aefa"
+    },
+    {
+      "file": "DSC_2366.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13767639,
+      "sha256": "4cb1157e9c04edaf5c5ef2f3c6fc2872b5d6f5558f56258dcb74375b6e80643e",
+      "selected": true,
+      "treatment": "Curated for website",
+      "attribution": "Hotel identity established by the shoot; room category unconfirmed. Filename labels are unreliable according to the owner.",
+      "output": "public/images/property/room-swan.jpg",
+      "optimizedBytes": 416635,
+      "optimizedSha256": "8b15eb9b67892993b119a03bca537fcb05703a0ad2cf0a37d5d58d20a2257caa"
+    },
+    {
+      "file": "DSC_2367.JPEG",
+      "width": 4000,
+      "height": 6000,
+      "bytes": 13062670,
+      "sha256": "52ca0e005b39da2c13d77d36861d9192cca6aab57b66f96d67632460964f0be8",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2369.JPEG",
+      "width": 4000,
+      "height": 6000,
+      "bytes": 13011573,
+      "sha256": "a4c78887d6daa29e1ac81d318e90d871a33b7bb38755c58718264995e7278105",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2370.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13788810,
+      "sha256": "3adce57c407ecfe5cd9f6b5be166112d766e8d01f2a2133620aaf598c078e65d",
+      "selected": true,
+      "treatment": "Curated for website",
+      "attribution": "Same room as DSC_2366. Category unconfirmed; general hotel album only.",
+      "output": "public/images/property/room-warmth.jpg",
+      "optimizedBytes": 402722,
+      "optimizedSha256": "fbb76772a561d8a2d8105f32ea91c36c55a80e035140be1a9750b1a26373dbe5"
+    },
+    {
+      "file": "DSC_2382.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14128823,
+      "sha256": "b8eff8c78be57dd8dacf204ed722dda70802de186ccd33f029ff90758ba54a2a",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2383.JPEG",
+      "width": 800,
+      "height": 533,
+      "bytes": 296903,
+      "sha256": "81588ad6510fc75fdfbae628075fee7972ba4af078459b671d4e2e7546cd0873",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2388.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13856217,
+      "sha256": "16fc9fefc3945640ad1952dfd337a8a07bc450d3954a3d70cfbc19c0818b3b83",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2389.JPEG",
+      "width": 800,
+      "height": 533,
+      "bytes": 332987,
+      "sha256": "93c801fdf2fd083b7f46fa07aaf5b077b5263fe9b8556ccfe075b104a85bc7d2",
+      "selected": true,
+      "treatment": "Curated for website",
+      "attribution": "Same daisy-artwork room and furnishings as DSC_2397, matched to the established Executive photograph.",
+      "output": "public/images/property/executive-perspective.jpg",
+      "optimizedBytes": 69455,
+      "optimizedSha256": "57d96a07541d4e13776066f220031a5e8c7b23c888ec6fe8a9acb576c18653d8"
+    },
+    {
+      "file": "DSC_2390.JPEG",
+      "width": 800,
+      "height": 533,
+      "bytes": 294183,
+      "sha256": "fa8ea56948cd94f76081ecabcdc3fba3a768be2b2e75b319b379912caaa8dc91",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2391.JPEG",
+      "width": 4000,
+      "height": 6000,
+      "bytes": 11605624,
+      "sha256": "a10b51cc8b0cd28b9fc81a0527fe2ca543ff9e86242e696c4c17c8b703e2ecaa",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2392.JPEG",
+      "width": 4000,
+      "height": 6000,
+      "bytes": 11762109,
+      "sha256": "ad4fc1929da15511d941844d3958758635111e5b21486429c26ec04d6e105522",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2393.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13080492,
+      "sha256": "e9cd73f7158e5d3e9c715a1e3c4be834ceaa1f85c0c4700f553b4d9020920a18",
+      "selected": true,
+      "treatment": "Curated for website",
+      "attribution": "Hotel bathroom; category unconfirmed. Not included in any category-specific room album.",
+      "output": "public/images/property/bathroom-shoot.jpg",
+      "optimizedBytes": 497931,
+      "optimizedSha256": "2661cbf6dd7d15b05f47648e5603fd0aed741200c87e0c51b350dc437795a2c6"
+    },
+    {
+      "file": "DSC_2394.JPEG",
+      "width": 4000,
+      "height": 6000,
+      "bytes": 11771894,
+      "sha256": "590d9886254a2ad83b6b35b746bb6f6911065c3c26f2d10dbcabcc30bc324c22",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2395.JPEG",
+      "width": 4000,
+      "height": 6000,
+      "bytes": 11811343,
+      "sha256": "9bd3bbed630e6a6809061af9b05d11f9fd199a74267ed32815f6d9f86b56be65",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2397.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12527355,
+      "sha256": "0bcf0fb745fe79f3e21c1f73c411771ee97897085bd49f494ea1e8c8fd718e46",
+      "selected": true,
+      "treatment": "Curated for website",
+      "attribution": "Exact visual match to the established Executive main photograph: daisy artwork, window, desk and bed arrangement.",
+      "mobileOutput": "public/images/property/executive-mobile.jpg",
+      "mobileBytes": 183706,
+      "mobileSha256": "f73557268f4c0240cecb57d87da8b8f2570abaec821c854a7ec9d657dddf6526",
+      "output": "public/images/property/executive.jpg",
+      "optimizedBytes": 469924,
+      "optimizedSha256": "ad2483e864a01b8b5142f9bc00159fdedb09e290fa39f7ce8617c32addea955c"
+    },
+    {
+      "file": "DSC_2398.JPEG",
+      "width": 4000,
+      "height": 6000,
+      "bytes": 10916579,
+      "sha256": "a1ac8cec4c486b9f3c7e6ae4bd9ec2b9f17ce0309f88667ccfc0cadc13e68662",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2399.JPEG",
+      "width": 533,
+      "height": 800,
+      "bytes": 312409,
+      "sha256": "8ccd65509f738b9f00e1f2c5e1fb000364e1609f1890ce7bc3f1df78498e4645",
+      "selected": true,
+      "treatment": "Curated for website",
+      "attribution": "Same daisy artwork, bed and room furnishings as the matched Executive main photograph.",
+      "output": "public/images/property/executive-portrait.jpg",
+      "optimizedBytes": 61247,
+      "optimizedSha256": "f77a7dfc72e959ed09b3b891e2f436a8b83fcc82ba31e6a1aa78ae358d317643"
+    },
+    {
+      "file": "DSC_2400.JPEG",
+      "width": 4000,
+      "height": 6000,
+      "bytes": 13377884,
+      "sha256": "b6a9e772d70df00c56cf67996082f95c167b3bc868266cecd9e345b7fd044b13",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2401.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13267057,
+      "sha256": "aa5e7f749a87db2c889a99d39df83d204a9ff8231bf82ad6180ff7649be8f945",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2402.JPEG",
+      "width": 4000,
+      "height": 6000,
+      "bytes": 12953173,
+      "sha256": "9e8cd40609e1bf6652c839c4246650ed2d1d6a4c9d27303db63d5e01b34f1b89",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2403.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13942745,
+      "sha256": "1ea67cd90ba0d31d9b398b8972006f3868a0385af7f08de2bae5c1e248485524",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2404.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14072243,
+      "sha256": "6b8e23bcd4e74ef6cd5d6f017f5449aa15175936900adb7f5c591b8efd2e0dad",
+      "selected": true,
+      "treatment": "Curated for website",
+      "attribution": "Desk visible in the established Executive main photograph; same furnishing layout.",
+      "output": "public/images/property/executive-desk.jpg",
+      "optimizedBytes": 427072,
+      "optimizedSha256": "b14c78b9a70155b80e02f327714112318cdfe529f1f6a69e88822aa5d942e757"
+    },
+    {
+      "file": "DSC_2405.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14104405,
+      "sha256": "9a1042cef64a11bb414c09a7d8b843d4ab53c251380bf28c364636ab624bc540",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2406.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13517224,
+      "sha256": "2d98219f77354a21741ec6e8943755d4c70cb60471584e574f13855ad49058aa",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2407.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13691769,
+      "sha256": "3c4d7379c61fe9f43f6c9e1aa6e0eb31c5a056c3086060e0a5bf809e716fa6be",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2408.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14671881,
+      "sha256": "bfe75317900f09d3debeec5ef1794cc831b4a4f079a3b2b6a0e0a839b07c4f93",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2409.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 15167830,
+      "sha256": "cba29ce079aa7eef11d7dfae846426324505e6ff502a2082510dbf1c1c7e24c3",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2410.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13303574,
+      "sha256": "d3d8227a53eb848dd405ff47c475c5b76a854cc52c4009c0077d2f592425f667",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2411.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13232614,
+      "sha256": "8368644277d5f64cdc7eea3575e4ec19479d13a5abfabf37907b44109b408815",
+      "selected": true,
+      "treatment": "Curated for website",
+      "output": "public/images/property/stairwell.jpg",
+      "optimizedBytes": 493586,
+      "optimizedSha256": "2a32f1454ae804858ebe85abcf243648ec90a605bbb3cccfe86b40cabf70c6ef"
+    },
+    {
+      "file": "DSC_2412.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 11802825,
+      "sha256": "e9fabc7e978a465fa7d75aac4e714327a51644136944418b56790c221b4a7c07",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2413.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 11936434,
+      "sha256": "f4d30575f1d56978a3f8b04b73031abcc5c42070f47effddb76f4b2484264a75",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2414.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12859948,
+      "sha256": "a0989cc606d58d6eceae27c85117e5d5ffc50d979aa9a30c86b51e181342104b",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2415.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12778633,
+      "sha256": "3cf073e671ef1ccf673cb32341377419fce713eebeb90fadd9bccb2c77061bdd",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2416.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12173140,
+      "sha256": "f0a4d5116f2ad9356325ffe79b24e13cad1ef5c7f40acadd99d429426eae349b",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2417.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12908075,
+      "sha256": "c3cc5ea9da97130f614ec3cfda4b6d22fcf39028e5d6a5e456bd7a4c09735165",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2418.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 10897713,
+      "sha256": "3ebe6969954f27ae2553fe444e037af59a99c74059780a42c8fa5d46b36dbbd4",
+      "selected": true,
+      "treatment": "Curated for website",
+      "output": "public/images/property/event-foyer.jpg",
+      "optimizedBytes": 414299,
+      "optimizedSha256": "41394ada5bb68b0fe913ba59335b56bd6001afa1e585b4060c3bd68e6826874a"
+    },
+    {
+      "file": "DSC_2419.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 11515153,
+      "sha256": "ef4062cff367e29867c7165105b5196fecc15d4d71cd17d8224c469b2c3a5fb4",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2420.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 11518883,
+      "sha256": "2625effb2ee6aa92b84dae278e3389d042241c0259371714ed81b1631521a97c",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2421.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 11335090,
+      "sha256": "2668d9e17aedf5db532a4770dd5f3b7eebe832894d06760c63e84932ddc51952",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2422.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 11437408,
+      "sha256": "06840397257c108d4eb765cfe175abe0af194df374c8659db90729f45498593e",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2423.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 11769967,
+      "sha256": "71de67831114e228ae2a2855820702a19a43be37a40382e30d5c309c8830aedf",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2424.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 11867057,
+      "sha256": "2db42144c9ba61158195b4c7d9b5a27cab7e3a4167201e34188e3d520eada040",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2425.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 11754298,
+      "sha256": "d745825a9fc424291806503406ac6e508488286778ba6b7c9c26954e00b0de56",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2426.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 11989310,
+      "sha256": "33f703cfa196bb93cafc1dfd6120c6da5bb3fd01b767b41a4a6c23a95b4b97b1",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2427.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13412087,
+      "sha256": "bbde59c9f8dce0b68b8d848e2d8501f59cde9bbfe7c378c03cd8a40bb3f53637",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2428.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 11621537,
+      "sha256": "781118facb94e5706c4544dbb904a10ac57347c526691264ff389ebdc01cb57d",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2429.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13713251,
+      "sha256": "57345159390c4596099f67a3f2890611dc07004e2e629e8ce25b7f6c6aac5381",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2430.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13751793,
+      "sha256": "5d9797d9fe6ed0a25ff2868bfa670ee9702f5d4ec82c4ba5fe87e9995670b2b0",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2431.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13720981,
+      "sha256": "f35028de532979f45c05170f41e43c239e37acf1d13e6968a63a9c981992e16c",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2432.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13820735,
+      "sha256": "ab80263e3937cbe71980e488f19e110082b6e94647c53ace68db878850fd89a7",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2433.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14082396,
+      "sha256": "7e15ce8884f13e715d281966c603ee2977409356c4e2e71d147a3593db1319bc",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2434.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14568754,
+      "sha256": "d5f2ea15e62538afb213ecb59ead90b3b2a8bc78dd204ea826eaf332c10648ba",
+      "selected": true,
+      "treatment": "Curated for website",
+      "mobileOutput": "public/images/property/banquet-mobile.jpg",
+      "mobileBytes": 217248,
+      "mobileSha256": "30c0ea985e4919a87eda2309f0ba80ad801944a4501d6b451cfc490acca7088f",
+      "output": "public/images/property/banquet.jpg",
+      "optimizedBytes": 513407,
+      "optimizedSha256": "201780bc3244b8031afd04b94820a6866f05994b83b59f8827ecfadb840d5947"
+    },
+    {
+      "file": "DSC_2435.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14879820,
+      "sha256": "de4da8552117f5f2c011afb377707d73775935b8cffe428c0cc1cde55da91394",
+      "selected": true,
+      "treatment": "Curated for website",
+      "output": "public/images/property/banquet-ceiling.jpg",
+      "optimizedBytes": 548007,
+      "optimizedSha256": "efed18827e53e7c5fdf339ceec1b55c935f3c76854de3bee61edbd6456a42bb4"
+    },
+    {
+      "file": "DSC_2436.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14828751,
+      "sha256": "afba3163ef570cb2c6114403ec667e1ad184f094c3da4e0420955afbbee3b546",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2437.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14298478,
+      "sha256": "5a68deab726e40aa75c78f776a6cde113482b310ed7ec48a2e94eec58b82d11d",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2438.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13869641,
+      "sha256": "2eba992d7e648b517e8be5fe03649dc39ba9bcf257e64d86939f3c6b0f9953f4",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2439.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14229231,
+      "sha256": "e58fc2f4ef0d455d5b7fbbfaf026ac5a99bb3beafb3cd448ce302814b27884cd",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2440.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14041051,
+      "sha256": "7ac1db156a565bd0111ce7f97e8fac784595c781c2bef4cfc26aaf139c603da6",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2441.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13430186,
+      "sha256": "32776e1ef4b21cdfdc8169d8a1293c0e8b6a22c53ff79576504a739eea8c180c",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2442.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14174963,
+      "sha256": "c1576fa17221f009dca0032af318f394e19600151be254b6083f8bcd7cb90d65",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2443.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14224605,
+      "sha256": "6e72ce3af2ec19a932c8294efd3f535c8f1e783b8f3e1b24d88bae955e25587f",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2444.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13885507,
+      "sha256": "f25e1dc68bc89f02b8835b654fd2740f2d322e1e85b2bca5019fe8a27a4c2aeb",
+      "selected": true,
+      "treatment": "Curated for website",
+      "output": "public/images/property/banquet-seating.jpg",
+      "optimizedBytes": 495454,
+      "optimizedSha256": "c0c42ad19895d1373a26b02043751cf59310087fffddb4da36d1c00bd0ac3189"
+    },
+    {
+      "file": "DSC_2445.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14504191,
+      "sha256": "cbdb86a92fc71dc365e7ff3570ef7189c890569786267e83809c7ae4705ac28f",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2446.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14335353,
+      "sha256": "9171acd2644b266216e3c212f6ec8ad57845f00eeff36d187a573d332e7fef8b",
+      "selected": true,
+      "treatment": "Curated for website",
+      "output": "public/images/property/conference-perspective.jpg",
+      "optimizedBytes": 506571,
+      "optimizedSha256": "ce52943b84ac4b36da7c9e800e9a2c63122eb84b5c63a8ab4bbbbaaea8042411"
+    },
+    {
+      "file": "DSC_2447.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14411441,
+      "sha256": "655a6d0b5169ee0954d3f9b7dfa5a92854064d689409149ad281ab26f6e39f6b",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2448.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14452297,
+      "sha256": "e58a91db7a1731a2826ff5fb12874095506961273f9182e8121394ad70955056",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2449.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14546082,
+      "sha256": "acf2a0b4ec7179f90a02ffd8ba7a36c0232fc0b80d4f706aefee4653e47a7f9b",
+      "selected": true,
+      "treatment": "Curated for website",
+      "output": "public/images/property/conference.jpg",
+      "optimizedBytes": 534572,
+      "optimizedSha256": "8ef992bfcb7da8739047857282ee0850be585c359a1fd98d1322a87163c519d9"
+    },
+    {
+      "file": "DSC_2450.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14453419,
+      "sha256": "e245544d70fddd3344b9df5939af1e78e319b3685b37de4c437ebe1fefdd8202",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2451.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14895232,
+      "sha256": "5c1f354b2da5d731db8deb105c090623aeace71a1a67d19cb4dce578422c3bff",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2452.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14719190,
+      "sha256": "0b046d61fc135b663739571d40f3027d7af8192323236a1c1706117f3d93816d",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2453.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14600978,
+      "sha256": "d014d8989bda28d2aebd79c9e3ea4eb2f7a94e19fc792d315ace7516da972cfa",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2454.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14466120,
+      "sha256": "9d1cfc5b863e23730445a46d8f7a60d0e087766dee8988e2dffef0453bd02bd4",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2455.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14058301,
+      "sha256": "c3a519584231050fb3d5b36a585daf859996c6ff8b20d384a54bbe084ba33943",
+      "selected": true,
+      "treatment": "Curated for website",
+      "output": "public/images/property/event-stage.jpg",
+      "optimizedBytes": 449919,
+      "optimizedSha256": "2e8f755891cd7b23d248f35441a759ad4f5595a0754ab911b026913ab691ab68"
+    },
+    {
+      "file": "DSC_2456.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13401041,
+      "sha256": "4890a9364ef7481605d92b0d3225cb1705d8213777efb76faa2047f0e554d236",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2457.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13697346,
+      "sha256": "64322dbf9fb72e5d770035b06e6a214ac054401434366a868d246de5ada553fa",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2458.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13945971,
+      "sha256": "22b6d66fd04eb96c79073d1322d51b4e6260d555be52d39c6756b2a7528158f8",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2459.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13736621,
+      "sha256": "8a6c6021f92d3cabb358d2d277d14eea324e301830282fbaaa80c696995ec2f4",
+      "selected": true,
+      "treatment": "Curated for website",
+      "output": "public/images/property/banquet-table-detail.jpg",
+      "optimizedBytes": 393796,
+      "optimizedSha256": "611c9852f5f4ce8acfcf0e1bfcd9ffc7a27cadf3f5c808ecf9228c6948f027ec"
+    },
+    {
+      "file": "DSC_2460.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13796941,
+      "sha256": "3203749be632be2dd728e60396545295beb11e17eb2bf37d18aa7a1de9a32293",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2461.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13820778,
+      "sha256": "4ff6ddf3c54e831b41d2ff4a7920534620ad60cbc65ec514d797a66eff433331",
+      "selected": true,
+      "treatment": "Curated for website",
+      "output": "public/images/property/banquet-tables.jpg",
+      "optimizedBytes": 449190,
+      "optimizedSha256": "ab489ebd3d35cf0d80de2b835ef10add713df8e262c2d6d37df76ab0f1239017"
+    },
+    {
+      "file": "DSC_2462.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13955398,
+      "sha256": "b71083e6be7d297bc195886a814db0d1a4639d2707433a3a68e030b1834c994a",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2463.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13887441,
+      "sha256": "d9713c82c3e3241731f4482751e079a9a05006d9c807bec1a9634fbf8268f773",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2464.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14598302,
+      "sha256": "98f19eb75543cc85f879ddf0d7308428f0c560f2f0af606e73a8053a478fc33c",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2465.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14512515,
+      "sha256": "0d7edce9ff9bb69d56adaf6f41ba21bbb9ec83b19dfe7070dc48782d392e31c4",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2466.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14388328,
+      "sha256": "8c3779eff8030228226141d2d667c6fb3476d6a035dbfd609fb3614d76ff086d",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2467.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14541613,
+      "sha256": "85c6a89ff0f99c57cc1aa72d528895ef04511d0e32d6523eb35255da8f1be9a7",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2468.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14379636,
+      "sha256": "8ee80741af8508c61a27fb38ebda0af277093367aeac599054f363b6c5388cbe",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2469.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13988424,
+      "sha256": "d489793708b8f7483630df81ea2b0fe08f6199aff20f7baf6b91cd5fbc6b89aa",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2470.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14347124,
+      "sha256": "067f27af9b855c8c8836df4540ac07896d5f31336839db5f4e0313a7b3c84400",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2471.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14004760,
+      "sha256": "49b1972e575cb433a154fb959430e4f79ea7730985fe9d5356b2545d33b86e4d",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2472.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14351804,
+      "sha256": "60ff8ff0a5d32ff0c57602d9151199693c44f7701fb8bc212ea200dd6227de73",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2473.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 14294528,
+      "sha256": "7a1151025c6c336469096ffe207b9bc008d0bb4584661c6ee84dd326d6531239",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2474.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13711344,
+      "sha256": "b9ac1dcb4b883587bfe77f7b46fc68b4d4a2250b33a35755ab98400bbc48f232",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2475.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13563050,
+      "sha256": "8ea66cea8b79917297d01c3530183f5423d775c643c77f23957692f981a3fdfc",
+      "selected": true,
+      "treatment": "Curated for website",
+      "output": "public/images/property/event-stage-detail.jpg",
+      "optimizedBytes": 359727,
+      "optimizedSha256": "c460b9ef5b4d44eebffdf17dacfe43487d198ce2461a2791b5a8451d3d99503a"
+    },
+    {
+      "file": "DSC_2476.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13097125,
+      "sha256": "88f282487162834f08a1e7f6bc55299479b00f630e9d7c965d8fe8c39ffcf296",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2492.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 11403545,
+      "sha256": "4c1a11494029f38c19c51b82b01be4350a097fd86a40397b20ea94df5243d087",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2494.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 11891765,
+      "sha256": "78a8db789aa5d61d29867515f6d70ef304448f1ce9ab924a3c619dfb7a5de343",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2517.JPEG",
+      "width": 4000,
+      "height": 6000,
+      "bytes": 9371605,
+      "sha256": "670339d6307a4b8ff175954a7d28b59b15172dc7ab2928f486a770840d54c63d",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2518.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 11090160,
+      "sha256": "baa29d3ab12177dadac91eb3121266999bd3c516555b3d027798f7b1655a575e",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2519.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 10168138,
+      "sha256": "69e61902fc7f71f2e4ba6df032c818fa1310c0f10ad671cd21279843ae805dd6",
+      "selected": true,
+      "treatment": "Curated for website",
+      "output": "public/images/property/corridor-portrait.jpg",
+      "optimizedBytes": 440085,
+      "optimizedSha256": "a1b8053766888e186d715ad4874b88a2ca0b5918a151ba9db82c8169603b43d9"
+    },
+    {
+      "file": "DSC_2520.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 10916089,
+      "sha256": "b9efc13ba31bab4c61a49a030594f7f414f1493e9e327f4ffed9f09113e19f1f",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2521.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 9622398,
+      "sha256": "bd098ec36a3300fe9dc9d5d3a0f72a3f6b4c4458df973695168471afd309d09d",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2522.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 11467857,
+      "sha256": "4a3a7ce3d4c54f055b423c8da2fc1e5ae1e20ef90612ae82426c60df81e690e8",
+      "selected": true,
+      "treatment": "Curated for website",
+      "output": "public/images/property/corridor.jpg",
+      "optimizedBytes": 433148,
+      "optimizedSha256": "a5bef144aba5e37befd0101b56c5cdc5db6d5e50181ba0fb0f520ec942643d74"
+    },
+    {
+      "file": "DSC_2523.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12632279,
+      "sha256": "54af9cb2b9c757b98aed7e969f02f94ba1d0f47b39fe09fab2831a2c9c89b9c7",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2524.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12386363,
+      "sha256": "d2363a18e8e17f3526c11309353d235e194b4b9dcf340ca8caed5a2ba08a3d65",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2525.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12367910,
+      "sha256": "20910936c4cbd4add26c8caf58038a079bb32a34c6df7cd8ad883979233da452",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2526.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12387947,
+      "sha256": "2bab66bfb2e434fdc97a2e8a1797fb44d746b5e8f0596a5c75b81626e2685f09",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2527.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12224072,
+      "sha256": "0250b57fc0d81ab7c05858a5076cf2c9407610717103259eb3a7915bc857533b",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2528.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12900676,
+      "sha256": "a80007b6e0af8e7a4329853d5464ace300981d768e85fefd579c580848ad59b2",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2529.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12888247,
+      "sha256": "a3adc04ea3bfb300b2836d513e414fa281ad5e1417d3f7cd5d45172bb3c2fa59",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2530.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12482200,
+      "sha256": "a8358e6d74294383e184e9a11ee8b32538752c385b145a77d61e3bf388d4177a",
+      "selected": true,
+      "treatment": "Curated for website",
+      "output": "public/images/property/reception-desk.jpg",
+      "optimizedBytes": 495705,
+      "optimizedSha256": "8ceabbef908985c19428469c892f0c0d8ef9075ba504d437e568f2c72916866d"
+    },
+    {
+      "file": "DSC_2531.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12538953,
+      "sha256": "10fc718e1306364db0d8bf21cfdf8c846c723e902ef00041ef668da4ea2b8411",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2532.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12559173,
+      "sha256": "98a5f3fcd25fe621a2892d17a7d9c9e33a578c078d0645ba4efaa47340361504",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2533.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13167091,
+      "sha256": "328f83b3ab210c1feeaa408e0182cb1cfa3c4fcd8f200b9ad199071fe9638642",
+      "selected": true,
+      "treatment": "Curated for website",
+      "output": "public/images/property/reception-evening.jpg",
+      "optimizedBytes": 497289,
+      "optimizedSha256": "f13e9fac2a5ab1e1fe061510d0f48ca28f56279427927855539d0dfc7461a06d"
+    },
+    {
+      "file": "DSC_2534.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12516735,
+      "sha256": "770f1be287bc37488fd71179b4bc5d4e3de6d067e39fe18faab519db36eb8159",
+      "selected": true,
+      "treatment": "Curated for website",
+      "mobileOutput": "public/images/property/reception-arrival-mobile.jpg",
+      "mobileBytes": 235905,
+      "mobileSha256": "778e9b1fb7e9079ac7976220632624a2552c9fd00ab7847763735b9f1557cb77",
+      "output": "public/images/property/reception-arrival.jpg",
+      "optimizedBytes": 528603,
+      "optimizedSha256": "0cc72f1312f39deeb950b3374054947d8682f5406049a9746810f3a7371bd226"
+    },
+    {
+      "file": "DSC_2535.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12136440,
+      "sha256": "06f97c910feec79b262aa46ce713f865af7e17df1c47af25e9700e7c5eba6cf2",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2536.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12559940,
+      "sha256": "6325e4a875010dd3c1c39711ab16ee46b394382efbf665f51cd2d8d9a6d82247",
+      "selected": true,
+      "treatment": "Curated for website",
+      "output": "public/images/property/lounge-wide.jpg",
+      "optimizedBytes": 523440,
+      "optimizedSha256": "464fc214f0a67d31f199b1a2607c404fb2ac9a397a12e17fc486cd2d343a0bb4"
+    },
+    {
+      "file": "DSC_2537.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12685474,
+      "sha256": "f7b749e0b359b275e3b2303709936d6cc798c03f93bc7a346f2a6e4d205db1af",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2538.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12809005,
+      "sha256": "6b4af17f488232773672f04f9a0d05ad94b38fab3220e5e6131772c4bcdb66c7",
+      "selected": true,
+      "treatment": "Curated for website",
+      "output": "public/images/property/lounge.jpg",
+      "optimizedBytes": 530743,
+      "optimizedSha256": "59de0d78584c5f2253bedaf5300edfae4d9e93f98d3bebae1437f6b5e23fb37b"
+    },
+    {
+      "file": "DSC_2539.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13362434,
+      "sha256": "9617772b9f83dbd55baf8780d65b573837934a4ed331e24e253ec812c3d47c99",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2540.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13510901,
+      "sha256": "0b4b052700896f54b8d06514c35ff1f949dcea91cf6b453a7c7aeb42c2fc631e",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2541.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12499207,
+      "sha256": "4bca40c211c0e969f1f2cd5e7e8aba45ed61c8c72167e2c65d7fe3a0593c6144",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2542.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12896154,
+      "sha256": "8d87a97f6bee74ed4b30e6a2836a864325cb3e504e0580abe9ed4cbd941ef02a",
+      "selected": true,
+      "treatment": "Curated for website",
+      "output": "public/images/property/arrival-passage.jpg",
+      "optimizedBytes": 447759,
+      "optimizedSha256": "ea4c2f4cab62eac52d350878111c3b18ac5972011fa8dc453d5824ad5279ac66"
+    },
+    {
+      "file": "DSC_2543.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12752746,
+      "sha256": "53de91e93b15c3941afcbb657736ea900a848663858fcc67eddb60d946256cf1",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2544 (2) 2.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12574870,
+      "sha256": "2dd5922c59eca2c804d79a4fdf9cda3e57fabedb064d1331537f4cbeda84b1c2",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2544 (2).JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12574870,
+      "sha256": "2dd5922c59eca2c804d79a4fdf9cda3e57fabedb064d1331537f4cbeda84b1c2",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "DSC_2545.JPEG",
+      "width": 4690,
+      "height": 3127,
+      "bytes": 2717694,
+      "sha256": "1c3860a887f8b5224fd100f3cfc0585f48ad922ab9a91ac4c5b79f1e93bf0c1b",
+      "selected": true,
+      "treatment": "Curated for website",
+      "output": "public/images/property/exterior.jpg",
+      "optimizedBytes": 563466,
+      "optimizedSha256": "8953100c5f3d858f1080562acae0e46e8bda1cc81ad4df1bc7d4c47c9679e732"
+    },
+    {
+      "file": "DSC_2547.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 12476055,
+      "sha256": "3bb832ae46113929aa33b007531fc562d41306839e01163826b09920f18cad8e",
+      "selected": true,
+      "treatment": "Curated for website",
+      "output": "public/images/property/exterior-portrait.jpg",
+      "optimizedBytes": 489642,
+      "optimizedSha256": "5d1ed2d14482f702917e957f210c77914d359693ccd40b3366429db1f5abab2a"
+    },
+    {
+      "file": "DSC_2548.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13228594,
+      "sha256": "743352da0452f3cf0f409479bd4eef56602609dbd1d80a8d7d8ef2a287bf0ca9",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "EXECUTIEVE ROOM.jpg",
+      "width": 825,
+      "height": 550,
+      "bytes": 67747,
+      "sha256": "3f33400342d22bd3384db5fcd6733e56ee2720e77ebdf1ced06a5a430cd1242a",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "EXECUTIVE ROOM.JPEG",
+      "width": 800,
+      "height": 533,
+      "bytes": 320920,
+      "sha256": "783e6385f169269be0781c8c01093c437494b5b34eb570d2bacdd45947eba5f2",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "SUNCITY HOTEL.JPEG",
+      "width": 243,
+      "height": 174,
+      "bytes": 24461,
+      "sha256": "7059a576e64a4d6905b1d9ac3dbf7054bc65bebfcea7a6092bb1bf57f34c0a04",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    },
+    {
+      "file": "SUPERIOR ROOM.JPEG",
+      "width": 6000,
+      "height": 4000,
+      "bytes": 13551092,
+      "sha256": "f0af9d1db2c7d22008e3f5f019cfaa059c1d4bb365ebf8e92f5c57a7fb63caca",
+      "selected": false,
+      "treatment": "Source retained in Downloads; alternate take or unselected label file"
+    }
+  ]
+}

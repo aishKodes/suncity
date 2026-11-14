@@ -18,6 +18,7 @@ async function walk(directory) {
 }
 const roots = [
   "public/images/originals",
+  "public/images/property",
   "public/images/latest",
   "public/images/enhanced",
   "assets",
@@ -51,13 +52,17 @@ for (const folder of roots) {
       sha256: createHash("sha256").update(bytes).digest("hex"),
       classification: relative.includes("recovered-unverified")
         ? "IDENTITY_UNCONFIRMED"
+        : relative.startsWith("public/images/property")
+          ? "OWNER_SUPPLIED_PHOTOGRAPHY"
         : relative.startsWith("public/images/originals")
           ? "ORIGINAL_HOTEL_SITE"
           : relative.includes("latest") || relative.startsWith("assets/")
             ? "GENERATED_OR_UNVERIFIED_CAMPAIGN"
             : "GENERATED_DERIVATIVE",
       category: categoryFor(relative),
-      use: relative.startsWith("public/images/originals")
+      use: relative.startsWith("public/images/property")
+        ? "Curated owner-supplied photograph; category attribution recorded in source audit"
+        : relative.startsWith("public/images/originals")
         ? "Eligible only when category/identity is established"
         : "Archived; not referenced by the redesigned pages",
     });

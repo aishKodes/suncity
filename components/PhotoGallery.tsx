@@ -11,11 +11,13 @@ export function PhotoGallery({
   label = "Hotel photographs",
   className = "",
   layout = "editorial",
+  visibleCount,
 }: {
   items: Photo[];
   label?: string;
   className?: string;
   layout?: "editorial" | "collage";
+  visibleCount?: number;
 }) {
   const photos = useMemo(
     () =>
@@ -32,7 +34,7 @@ export function PhotoGallery({
       className={`photo-gallery photo-gallery--${layout} ${className}`}
       aria-label={label}
     >
-      {photos.map((photo, index) => (
+      {photos.slice(0, visibleCount ?? photos.length).map((photo, index) => (
         <figure key={photo.id}>
           <PhotoButton
             reveal

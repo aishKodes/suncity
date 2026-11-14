@@ -6,7 +6,7 @@ import assert from "node:assert/strict";
 import { cinematicInteractions } from "./cinematic-interactions.mjs";
 
 const origin = process.env.QA_BASE_URL || "http://localhost:3001";
-const out = new URL("../artifacts/cinematic/", import.meta.url);
+const out = new URL(process.env.QA_ARTIFACT_DIR || "../artifacts/cinematic/", import.meta.url);
 await mkdir(new URL("screenshots/", out), { recursive: true });
 const report = {
   testedAt: new Date().toISOString(),
@@ -284,12 +284,13 @@ try {
   await page.goto(origin + "/gallery/", { waitUntil: "networkidle" });
   await test("Gallery category filter", async () => {
     await page.getByRole("button", { name: "Rooms", exact: true }).click();
-    assert.equal(await page.locator(".photo-gallery figure").count(), 5);
+    assert.equal(await page.locator(".photo-gallery figure").count(), 12);
+    await page.getByRole("button", { name: "Explore more photographs", exact: true }).click();
+    assert.equal(await page.locator(".photo-gallery figure").count(), 15);
   });
   await test("Gallery fullscreen, keyboard navigation, Escape and focus return", async () => {
     const button = page.getByRole("button", {
-      name: "View Double Executive Room full screen",
-      exact: true,
+      name: /^View Double Executive Room with a double bed/,
     });
     await button.click();
     const dialog = page.getByRole("dialog", { name: "Rooms gallery" });
@@ -299,14 +300,14 @@ try {
     await page.waitForTimeout(500);
     assert.match(
       await dialog.locator(".yarl__counter").textContent(),
-      /2\s*\/\s*5/,
+      /2\s*\/\s*15/,
       "Keyboard next photograph",
     );
     await page.keyboard.press("ArrowLeft");
     await page.waitForTimeout(500);
     assert.match(
       await dialog.locator(".yarl__counter").textContent(),
-      /1\s*\/\s*5/,
+      /1\s*\/\s*15/,
     );
     await page.keyboard.press("Escape");
     await dialog.waitFor({ state: "hidden" });

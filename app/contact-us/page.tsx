@@ -9,7 +9,7 @@ export const metadata = pageMetadata({
   description:
     "Call, email, message or get directions to Hotel The Suncity in Patrapada, Bhubaneswar.",
   path: "/contact-us/",
-  image: "/images/originals/reception/reception-wide.jpg",
+  image: "/images/property/reception-arrival.jpg",
 });
 
 export default function ContactPage() {
@@ -20,7 +20,7 @@ export default function ContactPage() {
         title="Let’s start with"
         italic="a conversation."
         description="For room bookings, events, dining and practical stay questions, contact the hotel directly."
-        image="/images/originals/reception/reception-wide.jpg"
+        image="/images/property/reception-arrival.jpg"
         compact
         cta={{ label: "Call the hotel", href: hotelFacts.phoneHref }}
       />

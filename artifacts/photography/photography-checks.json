@@ -1,0 +1,183 @@
+{
+  "checkedAt": "2026-11-14T13:08:29.365Z",
+  "assets": [
+    {
+      "file": "public/images/property/room-detail.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/room-portrait.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/room-swan.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/room-warmth.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/executive-perspective.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/bathroom-shoot.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/executive.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/executive-mobile.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/executive-portrait.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/executive-desk.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/stairwell.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/event-foyer.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/banquet.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/banquet-mobile.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/banquet-ceiling.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/banquet-seating.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/conference-perspective.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/conference.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/event-stage.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/banquet-table-detail.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/banquet-tables.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/event-stage-detail.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/corridor-portrait.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/corridor.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/reception-desk.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/reception-evening.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/reception-arrival.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/reception-arrival-mobile.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/lounge-wide.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/lounge.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/arrival-passage.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/exterior.jpg",
+      "passed": true
+    },
+    {
+      "file": "public/images/property/exterior-portrait.jpg",
+      "passed": true
+    }
+  ],
+  "responsive": [
+    {
+      "width": 1440,
+      "source": "http://localhost:3001/_next/image/?url=%2Fimages%2Fproperty%2Freception-arrival.jpg&w=3840&q=75",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "source": "http://localhost:3001/_next/image/?url=%2Fimages%2Fproperty%2Freception-arrival-mobile.jpg&w=828&q=75",
+      "passed": true
+    }
+  ],
+  "accessibility": [
+    {
+      "width": 1440,
+      "route": "/",
+      "violations": []
+    },
+    {
+      "width": 1440,
+      "route": "/gallery/",
+      "violations": []
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "violations": []
+    },
+    {
+      "width": 390,
+      "route": "/gallery/",
+      "violations": []
+    }
+  ],
+  "checks": [
+    {
+      "name": "Complete 37-photo collection expands in batches and focuses newly revealed content",
+      "passed": true
+    },
+    {
+      "name": "Unattributed room photos stay out of all four category pages",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "failures": 0
+}

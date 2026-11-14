@@ -29,17 +29,19 @@ export const rooms: Room[] = [
       "Warm timber, a double bed and a writing desk beside the window. A comfortable pause between days in the city.",
     introduction:
       "A window brings daylight across the timber headboard and warm-toned furnishings. There is a writing desk for the last email of the day and a double bed to return to afterwards. The original hotel photographs show the room and its bathroom, so you can take a closer look before you enquire.",
-    image: "/images/originals/rooms/double-executive-main.jpg",
+    image: "/images/property/executive.jpg",
     gallery: [
-      "/images/originals/rooms/double-executive-main.jpg",
-      "/images/originals/rooms/double-executive-alt.jpg",
+      "/images/property/executive.jpg",
+      "/images/property/executive-perspective.jpg",
+      "/images/property/executive-portrait.jpg",
+      "/images/property/executive-desk.jpg",
       "/images/originals/bathrooms/double-executive-bathroom.jpg",
     ],
     features: ["Double bed", "Writing desk", "Private bathroom", "Daylight"],
     climate: "Air-conditioned",
     bed: "Double bed pictured",
     photoNote:
-      "Executive room and bathroom photographs from the hotel’s own collection.",
+      "Explore the Executive room and its bathroom. Room layouts may vary; confirm your allocated room with reservations.",
   },
   {
     slug: "double-premium-rooms",
@@ -125,10 +127,10 @@ export const services: Service[] = [
       "A place for the ceremony, the family and everything the day means to you.",
     introduction:
       "Bring your wedding plans to the hotel’s events team. The Marriage Mandap is an established part of The Suncity’s offering, alongside banquet spaces and guest rooms. Share your rituals, dates and guest list to begin shaping the occasion together.",
-    image: "/images/originals/banquet/banquet-seating.jpg",
+    image: "/images/property/banquet-seating.jpg",
     gallery: [
-      "/images/originals/banquet/banquet-seating.jpg",
-      "/images/originals/banquet/banquet-wide.jpg",
+      "/images/property/banquet-seating.jpg",
+      "/images/property/banquet.jpg",
     ],
     highlights: ["Wedding ceremonies", "Family occasions", "Venue planning"],
     audience: "For ceremonies and the gatherings around them.",
@@ -144,11 +146,14 @@ export const services: Service[] = [
       "Receptions, milestones and evenings that bring everyone together.",
     introduction:
       "Timber-lined ceilings, patterned light and an open floor give the banquet hall its character. The hotel’s photographs show different seating arrangements. Discuss your guest list and the flow of the day with the events team to find the right configuration.",
-    image: "/images/originals/banquet/banquet-wide.jpg",
+    image: "/images/property/banquet.jpg",
     gallery: [
-      "/images/originals/banquet/banquet-wide.jpg",
-      "/images/originals/banquet/banquet-tables.jpg",
-      "/images/originals/banquet/banquet-seating.jpg",
+      "/images/property/banquet.jpg",
+      "/images/property/banquet-tables.jpg",
+      "/images/property/banquet-seating.jpg",
+      "/images/property/banquet-ceiling.jpg",
+      "/images/property/banquet-table-detail.jpg",
+      "/images/property/event-stage.jpg",
     ],
     highlights: [
       "Wedding receptions",
@@ -166,10 +171,11 @@ export const services: Service[] = [
       "Space for presentations, shared ideas and time together away from the everyday.",
     introduction:
       "The conference hall is one of the hotel’s established spaces for business gatherings. Start with the purpose of your event: a presentation, seminar, workshop or company meeting. The team can discuss a layout and quote around your requirements.",
-    image: "/images/originals/banquet/conference-hall.jpg",
+    image: "/images/property/conference.jpg",
     gallery: [
-      "/images/originals/banquet/conference-hall.jpg",
-      "/images/originals/banquet/banquet-tables.jpg",
+      "/images/property/conference.jpg",
+      "/images/property/conference-perspective.jpg",
+      "/images/property/event-stage.jpg",
     ],
     highlights: ["Conferences", "Seminars", "Company gatherings"],
     audience: "For professional groups planning a gathering in Bhubaneswar.",
@@ -183,13 +189,15 @@ export const services: Service[] = [
       "Birthdays, anniversaries and a good reason to bring your favourite people together.",
     introduction:
       "A dedicated party hall gives your occasion a place of its own. Share the date, approximate guest count and kind of gathering you have in mind. The hotel can talk through seating, timing and available arrangements.",
-    image: "/images/originals/banquet/party-hall.jpg",
+    image: "/images/property/banquet-tables.jpg",
     gallery: [
-      "/images/originals/banquet/party-hall.jpg",
-      "/images/originals/banquet/banquet-tables.jpg",
+      "/images/property/banquet-tables.jpg",
+      "/images/property/banquet-table-detail.jpg",
+      "/images/property/banquet-seating.jpg",
     ],
     highlights: ["Birthdays", "Anniversaries", "Family gatherings"],
     audience: "For personal milestones and private celebrations.",
+    imageNote: "The hotel’s event spaces, photographed with banquet arrangements. Confirm the specific hall and layout with the team.",
   },
   {
     slug: "meeting-rooms",
@@ -200,8 +208,8 @@ export const services: Service[] = [
       "For the conversations that call for a quieter setting and a smaller group.",
     introduction:
       "For a working session, interview or private discussion, ask the hotel about its meeting-room offering. Share your group size and any presentation needs so the team can recommend a suitable space and confirm equipment.",
-    image: "/images/originals/banquet/conference-hall.jpg",
-    gallery: ["/images/originals/banquet/conference-hall.jpg"],
+    image: "/images/property/conference.jpg",
+    gallery: ["/images/property/conference.jpg"],
     highlights: ["Working sessions", "Interviews", "Private discussions"],
     audience: "For small business groups and focused conversations.",
     imageNote:
@@ -289,7 +297,7 @@ export const localPages = {
     description:
       "A comfortable hotel option in Patrapada for patients, families, medical professionals and other visitors travelling to the AIIMS Bhubaneswar area.",
     intent: "AIIMS Bhubaneswar",
-    image: "/images/originals/reception/reception-wide.jpg",
+    image: "/images/property/reception-arrival.jpg",
   },
   "hotel-near-khandagiri-bhubaneswar": {
     title: "Hotel Near Khandagiri, Bhubaneswar",
@@ -297,7 +305,7 @@ export const localPages = {
     description:
       "Stay in Patrapada with straightforward access towards Khandagiri and the wider south Bhubaneswar area, whether the visit is for work, family or leisure.",
     intent: "Khandagiri",
-    image: "/images/originals/exterior/hotel-suncity-exterior.jpg",
+    image: "/images/property/exterior.jpg",
   },
   "hotel-near-near-near-wonderla-bhubaneswar": {
     title: "Hotel Near Wonderla Bhubaneswar",
@@ -305,7 +313,7 @@ export const localPages = {
     description:
       "Combine a comfortable hotel stay in Patrapada with a family visit towards Wonderla Bhubaneswar. Confirm current travel time with maps before setting out.",
     intent: "Wonderla Bhubaneswar",
-    image: "/images/originals/rooms/double-executive-main.jpg",
+    image: "/images/property/executive.jpg",
   },
   "hotel-near-near-soa-university-bhubaneswar": {
     title: "Hotel Near SOA University, Bhubaneswar",
@@ -313,7 +321,7 @@ export const localPages = {
     description:
       "A Patrapada hotel for families, guests and professionals travelling to the SOA University area and nearby parts of Bhubaneswar.",
     intent: "SOA University",
-    image: "/images/originals/reception/reception-wide.jpg",
+    image: "/images/property/reception-arrival.jpg",
   },
 } as const;
 
@@ -326,7 +334,7 @@ export const posts = [
     category: "Stay",
     excerpt:
       "What to consider when choosing a practical hotel base for visits to the AIIMS Bhubaneswar area.",
-    image: "/images/originals/reception/reception-wide.jpg",
+    image: "/images/property/reception-arrival.jpg",
   },
   {
     path: "/2024/07/10/experience-comfort-and-fun-at-hotel-the-suncity-bhubaneswar/",
@@ -336,7 +344,7 @@ export const posts = [
     category: "Bhubaneswar",
     excerpt:
       "Planning a family stay while exploring attractions in and around south Bhubaneswar.",
-    image: "/images/originals/rooms/double-executive-main.jpg",
+    image: "/images/property/executive.jpg",
   },
   {
     path: "/2024/05/03/facts-figures-outlined-under-boutique-hotels-in-bhubaneswar/",
@@ -346,7 +354,7 @@ export const posts = [
     category: "Meetings",
     excerpt:
       "A practical guide to matching a conference or meeting venue with the needs of your group.",
-    image: "/images/originals/banquet/conference-hall.jpg",
+    image: "/images/property/conference.jpg",
   },
   {
     path: "/2024/03/28/why-is-display-of-art-for-hotels-in-bhubaneswar-so-significant/",
@@ -356,7 +364,7 @@ export const posts = [
     category: "Design",
     excerpt:
       "How art, material and local references can give a hotel a more memorable sense of place.",
-    image: "/images/originals/architecture/corridor-wide.jpg",
+    image: "/images/property/corridor.jpg",
   },
   {
     path: "/2023/12/19/best-hotels-and-resorts-in-the-world/",

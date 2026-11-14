@@ -1,108 +1,85 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { ArrowDown } from "lucide-react";
+import { propertyPhotos } from "@/content/photography";
 import { PhotoGallery } from "./PhotoGallery";
 
 const categories = [
-  "All photographs",
-  "Rooms",
-  "Gatherings",
-  "The hotel",
+  { label: "All photographs", category: null },
+  { label: "Rooms", category: "Rooms" },
+  { label: "Gatherings", category: "Gatherings" },
+  { label: "The hotel", category: "Hotel" },
 ] as const;
-type Category = (typeof categories)[number];
-const items = [
-  {
-    src: "/images/originals/reception/reception-wide.jpg",
-    alt: "Reception and lounge at The Suncity",
-    category: "The hotel",
-  },
-  {
-    src: "/images/originals/rooms/double-executive-main.jpg",
-    alt: "Double Executive Room",
-    category: "Rooms",
-  },
-  {
-    src: "/images/originals/banquet/banquet-wide.jpg",
-    alt: "The banquet hall",
-    category: "Gatherings",
-  },
-  {
-    src: "/images/originals/branding/sun-emblem.jpg",
-    alt: "The sun emblem at reception",
-    category: "The hotel",
-  },
-  {
-    src: "/images/originals/rooms/double-superior-main.jpg",
-    alt: "Double Superior Room",
-    category: "Rooms",
-  },
-  {
-    src: "/images/originals/rooms/double-premium-main.jpg",
-    alt: "Double Premium Room",
-    category: "Rooms",
-  },
-  {
-    src: "/images/originals/banquet/conference-hall.jpg",
-    alt: "The conference space",
-    category: "Gatherings",
-  },
-  {
-    src: "/images/originals/architecture/corridor-wide.jpg",
-    alt: "Timber-lined interior corridor",
-    category: "The hotel",
-  },
-  {
-    src: "/images/originals/banquet/party-hall.jpg",
-    alt: "The party hall",
-    category: "Gatherings",
-  },
-  {
-    src: "/images/originals/rooms/non-ac-main.jpg",
-    alt: "The Non-AC room",
-    category: "Rooms",
-  },
-  {
-    src: "/images/originals/bathrooms/double-executive-bathroom.jpg",
-    alt: "The Executive room bathroom",
-    category: "Rooms",
-  },
-  {
-    src: "/images/originals/exterior/hotel-suncity-exterior.jpg",
-    alt: "The hotel exterior in Patrapada",
-    category: "The hotel",
-  },
-  {
-    src: "/images/originals/banquet/banquet-seating.jpg",
-    alt: "A banquet seating arrangement",
-    category: "Gatherings",
-  },
-];
 
 export function GalleryExplorer() {
-  const [category, setCategory] = useState<Category>("All photographs");
-  const filtered =
-    category === "All photographs"
-      ? items
-      : items.filter((item) => item.category === category);
+  const [selected, setSelected] = useState(0);
+  const [visible, setVisible] = useState(12);
+  const root = useRef<HTMLDivElement>(null);
+  const nextFocus = useRef<number | null>(null);
+  const category = categories[selected];
+  const filtered = propertyPhotos.filter(
+    (photo) => !category.category || photo.category === category.category,
+  );
+  useEffect(() => {
+    if (nextFocus.current === null) return;
+    root.current
+      ?.querySelectorAll<HTMLButtonElement>(".photo-gallery .photo-button")
+      [nextFocus.current]?.focus();
+    nextFocus.current = null;
+  }, [visible]);
   return (
-    <>
-      <div className="gallery-filters" aria-label="Filter photographs">
-        {categories.map((item) => (
+    <div ref={root}>
+      <div
+        className="gallery-filters"
+        role="group"
+        aria-label="Filter photographs"
+      >
+        {categories.map((item, index) => (
           <button
-            key={item}
+            key={item.label}
             type="button"
-            aria-pressed={category === item}
-            onClick={() => setCategory(item)}
+            aria-pressed={selected === index}
+            onClick={() => {
+              setSelected(index);
+              setVisible(12);
+            }}
           >
-            {item}
+            {item.label}
+            <span aria-hidden="true">
+              {String(
+                propertyPhotos.filter(
+                  (photo) => !item.category || photo.category === item.category,
+                ).length,
+              ).padStart(2, "0")}
+            </span>
           </button>
         ))}
       </div>
+      <p className="gallery-collection-count" aria-live="polite">
+        {filtered.length} photographs / {category.label}
+      </p>
       <PhotoGallery
-        key={category}
+        key={selected}
         items={filtered}
-        label={`${category} gallery`}
+        visibleCount={visible}
+        label={`${category.label} gallery`}
       />
-    </>
+      {visible < filtered.length && (
+        <div className="gallery-more">
+          <button
+            className="button button--dark"
+            type="button"
+            onClick={() => {
+              nextFocus.current = visible;
+              setVisible((count) => count + 12);
+            }}
+          >
+            Explore more photographs <ArrowDown aria-hidden="true" />
+          </button>
+          <p>{Math.min(visible, filtered.length)} of {filtered.length} photographs</p>
+        </div>
+      )}
+    </div>
   );
 }

@@ -2,6 +2,7 @@ import { webkit } from "@playwright/test";
 import assert from "node:assert/strict";
 import { writeFile } from "node:fs/promises";
 
+const artifactPath = process.env.QA_OUTPUT_PATH || "artifacts/cinematic";
 const origin = process.env.QA_BASE_URL || "http://localhost:3001";
 const browser = await webkit.launch();
 const report = {
@@ -32,7 +33,7 @@ try {
     const capture = async (name) => {
       const file = `screenshots/webkit-${name}-${width}.jpg`;
       await page.screenshot({
-        path: `artifacts/cinematic/${file}`,
+        path: `${artifactPath}/${file}`,
         type: "jpeg",
         quality: 85,
       });
@@ -97,7 +98,7 @@ try {
       await page.waitForTimeout(500);
       assert.match(
         await dialog.locator(".yarl__counter").textContent(),
-        /2\s*\/\s*3/,
+        /2\s*\/\s*5/,
       );
       for (let i = 0; i < 20; i++) {
         await page.keyboard.press("Tab");
@@ -139,7 +140,7 @@ try {
 } finally {
   await browser.close();
   await writeFile(
-    "artifacts/cinematic/webkit-report.json",
+    `${artifactPath}/webkit-report.json`,
     JSON.stringify(report, null, 2) + "\n",
   );
   console.log(report);

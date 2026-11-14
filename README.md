@@ -1,6 +1,8 @@
 # Hotel The Suncity — The Art of Arriving
 
-A cinematic local redesign for Hotel The Suncity, Patrapada, Bhubaneswar. The architecture remains Next.js App Router, React, TypeScript, Zod and CSS, with Embla and Yet Another React Lightbox for photographic interactions. This iteration has not been pushed or deployed.
+A cinematic website for Hotel The Suncity, Patrapada, Bhubaneswar. The architecture remains Next.js App Router, React, TypeScript, Zod and CSS, with Embla and Yet Another React Lightbox for photographic interactions. The existing GitHub/Vercel integration serves the [live review site](https://suncity-psi.vercel.app/); the hotel's domain and DNS remain unchanged.
+
+The November photography update curates 30 owner-supplied views from 137 source files, with three dedicated mobile hero crops and a 37-photo collection. Filename category labels are not trusted. See the [photography update and verification report](docs/cinematic/photography-update.md) and [offline visual review](artifacts/photography/review.html).
 
 ## Preview
 
@@ -42,6 +44,7 @@ npm run typecheck
 npm run build
 npm audit
 npm run audit:media
+npm run qa:photography
 npm run qa:cinematic
 npm run qa:webkit
 npm run qa:navigation
@@ -50,6 +53,8 @@ QA_BASE_URL=http://localhost:3001 npm run qa:legacy-media
 ```
 
 Run `qa:cinematic` while the local production server is running on port 3001, without a real enquiry webhook configured. It checks routes, SEO, legacy outcomes, internal links, five-width screenshots, accessibility, playback, touch gestures, zoom, focus, reduced motion and failure states. `QA_BASE_URL` can point it at another local server. The prior `qa:redesign` script is retained as historical coverage for the former native viewer.
+
+To keep a new run separate from historical captures, set `QA_ARTIFACT_DIR=../artifacts/photography/`. WebKit accepts `QA_OUTPUT_PATH=artifacts/photography`. Import only the explicit curated selection with `npm run import:photography -- /absolute/path/to/source`; originals remain untouched. Selection and category attribution live in `content/photography-selection.json`.
 
 Browser tests default to installed Google Chrome. For bundled Chromium, run `npx playwright install chromium`, then use `PLAYWRIGHT_CHANNEL=chromium`.
 

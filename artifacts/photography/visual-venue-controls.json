@@ -1,0 +1,108 @@
+{
+  "testedAt": "2026-11-14T13:12:44.255Z",
+  "scope": "Final curated arrival photograph, responsive picture source, expanded gallery and Executive thumbnail strip; refresh affected compositions",
+  "screenshots": [
+    {
+      "name": "home",
+      "path": "/",
+      "width": 1440,
+      "file": "screenshots/home-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0,
+      "clippedVenueControls": []
+    },
+    {
+      "name": "banquet",
+      "path": "/our-services/banquet-hall-bhubaneswar/",
+      "width": 1440,
+      "file": "screenshots/banquet-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0,
+      "clippedVenueControls": []
+    },
+    {
+      "name": "home",
+      "path": "/",
+      "width": 1920,
+      "file": "screenshots/home-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0,
+      "clippedVenueControls": []
+    },
+    {
+      "name": "banquet",
+      "path": "/our-services/banquet-hall-bhubaneswar/",
+      "width": 1920,
+      "file": "screenshots/banquet-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0,
+      "clippedVenueControls": []
+    },
+    {
+      "name": "home",
+      "path": "/",
+      "width": 768,
+      "file": "screenshots/home-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0,
+      "clippedVenueControls": []
+    },
+    {
+      "name": "banquet",
+      "path": "/our-services/banquet-hall-bhubaneswar/",
+      "width": 768,
+      "file": "screenshots/banquet-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0,
+      "clippedVenueControls": []
+    },
+    {
+      "name": "home",
+      "path": "/",
+      "width": 390,
+      "file": "screenshots/home-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0,
+      "clippedVenueControls": []
+    },
+    {
+      "name": "banquet",
+      "path": "/our-services/banquet-hall-bhubaneswar/",
+      "width": 390,
+      "file": "screenshots/banquet-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0,
+      "clippedVenueControls": []
+    },
+    {
+      "name": "home",
+      "path": "/",
+      "width": 375,
+      "file": "screenshots/home-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0,
+      "clippedVenueControls": []
+    },
+    {
+      "name": "banquet",
+      "path": "/our-services/banquet-hall-bhubaneswar/",
+      "width": 375,
+      "file": "screenshots/banquet-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0,
+      "clippedVenueControls": []
+    }
+  ],
+  "errors": [],
+  "failures": 0
+}

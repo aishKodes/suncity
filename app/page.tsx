@@ -45,7 +45,7 @@ export default function Home() {
             addressCountry: "IN",
           },
           image:
-            "https://hotelthesuncity.com/images/originals/reception/reception-wide.jpg",
+            "https://hotelthesuncity.com/images/property/reception-arrival.jpg",
           sameAs: [
             hotelFacts.social.facebook,
             hotelFacts.social.x,

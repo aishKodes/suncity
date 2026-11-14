@@ -18,7 +18,7 @@ const stories = [
     copy: "The sculptural sun at reception is a familiar detail of The Suncity. A little light, made into a welcome.",
   },
   {
-    photo: photoById("reception"),
+    photo: photoById("lounge"),
     label: "03 / The welcome",
     title: "Room to feel at ease.",
     copy: "A seat in the lounge, daylight through the glass and the first conversation of your stay. An arrival, made simple.",

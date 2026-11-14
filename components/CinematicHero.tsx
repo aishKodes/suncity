@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import Image, { getImageProps } from "next/image";
 import { IntentLink as Link } from "./IntentLink";
 import { ArrowDown, ArrowUpRight, Expand } from "lucide-react";
 import type { CSSProperties } from "react";
@@ -53,28 +53,36 @@ export function CinematicHero() {
                 style={
                   {
                     "--photo-focus": `${scene.photo.focal.x}% ${scene.photo.focal.y}%`,
-                    "--photo-mobile-focus": `${(scene.photo.mobileFocal || scene.photo.focal).x}% ${(scene.photo.mobileFocal || scene.photo.focal).y}%`,
+                    "--photo-mobile-focus": scene.photo.mobileSrc ? "50% 50%" : `${(scene.photo.mobileFocal || scene.photo.focal).x}% ${(scene.photo.mobileFocal || scene.photo.focal).y}%`,
                   } as CSSProperties
                 }
               >
-                <Image
-                  src={scene.photo.src}
-                  alt={scene.photo.alt}
-                  fill
-                  sizes="100vw"
-                  loading="eager"
-                  fetchPriority={index === 0 ? "high" : "low"}
-                  decoding={index === 0 ? "sync" : "async"}
-                  onLoad={(event) => {
-                    const image = event.currentTarget;
-                    void image
-                      .decode()
-                      .catch(() => {})
-                      .then(() => loaded(index));
-                  }}
-                  onError={failed}
-                  draggable={false}
-                />
+                <picture>
+                  {scene.photo.mobileSrc && (
+                    <source media="(max-width: 700px)" sizes="100vw" srcSet={getImageProps({
+                      src: scene.photo.mobileSrc, alt: scene.photo.alt,
+                      width: 1200, height: 1600, sizes: "100vw",
+                    }).props.srcSet} />
+                  )}
+                  <Image
+                    src={scene.photo.src}
+                    alt={scene.photo.alt}
+                    fill
+                    sizes="100vw"
+                    loading="eager"
+                    fetchPriority={index === 0 ? "high" : "low"}
+                    decoding={index === 0 ? "sync" : "async"}
+                    onLoad={(event) => {
+                      const image = event.currentTarget;
+                      void image
+                        .decode()
+                        .catch(() => {})
+                        .then(() => loaded(index));
+                    }}
+                    onError={failed}
+                    draggable={false}
+                  />
+                </picture>
               </figure>
             ),
         )}

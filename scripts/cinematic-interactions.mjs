@@ -182,7 +182,7 @@ export async function cinematicInteractions({
     await page.getByRole("dialog").waitFor();
     assert.match(
       await page.locator(".yarl__counter").textContent(),
-      /2\s*\/\s*3/,
+      /2\s*\/\s*5/,
     );
     const sources = await page
       .locator(".yarl__slide img")
@@ -241,14 +241,17 @@ export async function cinematicInteractions({
       })),
     });
     await dialog.getByRole("button", { name: "Zoom out", exact: true }).click();
+    // The thumbnail track virtualizes around the current slide. Select the
+    // first visible thumbnail before selecting the last across the loop edge.
+    await dialog.getByRole("button", { name: "1 of 5", exact: true }).first().click();
     await dialog
-      .getByRole("button", { name: "3 of 3", exact: true })
+      .getByRole("button", { name: "5 of 5", exact: true })
       .first()
       .click();
     await page.waitForTimeout(500);
     assert.match(
       await dialog.locator(".yarl__counter").textContent(),
-      /3\s*\/\s*3/,
+      /5\s*\/\s*5/,
     );
     await dialog
       .getByRole("button", { name: "Play photo slideshow", exact: true })
@@ -256,7 +259,7 @@ export async function cinematicInteractions({
     await page.waitForTimeout(6900);
     assert.match(
       await dialog.locator(".yarl__counter").textContent(),
-      /1\s*\/\s*3/,
+      /1\s*\/\s*5/,
     );
     await page.evaluate(() => {
       Object.defineProperty(document, "hidden", {
@@ -391,7 +394,7 @@ export async function cinematicInteractions({
     await swipe(330, 55, 400);
     assert.match(
       await phone.locator(".yarl__counter").textContent(),
-      /2\s*\/\s*3/,
+      /2\s*\/\s*5/,
     );
     const points = (d) => [
       { x: 195 - d, y: 380 },
@@ -434,8 +437,7 @@ export async function cinematicInteractions({
     await phone.getByRole("button", { name: "Rooms", exact: true }).click();
     await phone
       .getByRole("button", {
-        name: "View Double Executive Room full screen",
-        exact: true,
+        name: /^View Double Executive Room with a double bed/,
       })
       .click();
     await phone.getByRole("dialog").waitFor();
@@ -443,7 +445,7 @@ export async function cinematicInteractions({
     await swipe(330, 55, 400);
     assert.match(
       await phone.locator(".yarl__counter").textContent(),
-      /2\s*\/\s*5/,
+      /2\s*\/\s*15/,
     );
     await phone
       .getByRole("button", { name: "Close photo gallery", exact: true })

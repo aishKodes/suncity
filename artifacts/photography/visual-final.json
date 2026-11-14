@@ -1,0 +1,233 @@
+{
+  "testedAt": "2026-11-14T13:07:06.308Z",
+  "scope": "Final curated arrival photograph, responsive picture source, expanded gallery and Executive thumbnail strip; refresh affected compositions",
+  "screenshots": [
+    {
+      "name": "home",
+      "path": "/",
+      "width": 1440,
+      "file": "screenshots/home-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "executive",
+      "path": "/booking/suite-room/",
+      "width": 1440,
+      "file": "screenshots/executive-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gallery",
+      "path": "/gallery/",
+      "width": 1440,
+      "file": "screenshots/gallery-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "story",
+      "path": "/about-us/",
+      "width": 1440,
+      "file": "screenshots/story-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "contact",
+      "path": "/contact-us/",
+      "width": 1440,
+      "file": "screenshots/contact-1440.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "home",
+      "path": "/",
+      "width": 1920,
+      "file": "screenshots/home-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "executive",
+      "path": "/booking/suite-room/",
+      "width": 1920,
+      "file": "screenshots/executive-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gallery",
+      "path": "/gallery/",
+      "width": 1920,
+      "file": "screenshots/gallery-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "story",
+      "path": "/about-us/",
+      "width": 1920,
+      "file": "screenshots/story-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "contact",
+      "path": "/contact-us/",
+      "width": 1920,
+      "file": "screenshots/contact-1920.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "home",
+      "path": "/",
+      "width": 768,
+      "file": "screenshots/home-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "executive",
+      "path": "/booking/suite-room/",
+      "width": 768,
+      "file": "screenshots/executive-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gallery",
+      "path": "/gallery/",
+      "width": 768,
+      "file": "screenshots/gallery-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "story",
+      "path": "/about-us/",
+      "width": 768,
+      "file": "screenshots/story-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "contact",
+      "path": "/contact-us/",
+      "width": 768,
+      "file": "screenshots/contact-768.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "home",
+      "path": "/",
+      "width": 390,
+      "file": "screenshots/home-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "executive",
+      "path": "/booking/suite-room/",
+      "width": 390,
+      "file": "screenshots/executive-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gallery",
+      "path": "/gallery/",
+      "width": 390,
+      "file": "screenshots/gallery-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "story",
+      "path": "/about-us/",
+      "width": 390,
+      "file": "screenshots/story-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "contact",
+      "path": "/contact-us/",
+      "width": 390,
+      "file": "screenshots/contact-390.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "home",
+      "path": "/",
+      "width": 375,
+      "file": "screenshots/home-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "executive",
+      "path": "/booking/suite-room/",
+      "width": 375,
+      "file": "screenshots/executive-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "gallery",
+      "path": "/gallery/",
+      "width": 375,
+      "file": "screenshots/gallery-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "story",
+      "path": "/about-us/",
+      "width": 375,
+      "file": "screenshots/story-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    },
+    {
+      "name": "contact",
+      "path": "/contact-us/",
+      "width": 375,
+      "file": "screenshots/contact-375.jpg",
+      "overflow": false,
+      "brokenImages": [],
+      "pendingReveals": 0
+    }
+  ],
+  "errors": [],
+  "failures": 0
+}

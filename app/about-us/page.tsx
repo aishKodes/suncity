@@ -11,7 +11,7 @@ export const metadata = pageMetadata({
   description:
     "Discover Hotel The Suncity, a Patrapada hotel for comfortable stays, weddings, celebrations, business gatherings and dining.",
   path: "/about-us/",
-  image: "/images/originals/reception/reception-wide.jpg",
+  image: "/images/property/reception-arrival.jpg",
 });
 
 export default function AboutPage() {
@@ -22,7 +22,7 @@ export default function AboutPage() {
         title="A place to arrive."
         italic="A welcome to remember."
         description="Rooms, shared moments and a sense of belonging, in Patrapada, Bhubaneswar."
-        image="/images/originals/reception/reception-wide.jpg"
+        image="/images/property/reception-arrival.jpg"
         cta={{ label: "Explore the rooms", href: "/rooms/" }}
       />
       <section className="split-story section">
@@ -58,7 +58,7 @@ export default function AboutPage() {
           <PhotoGallery
             layout="collage"
             label="The Suncity’s architectural details"
-            items={[photoById("corridor"), photoById("emblem")]}
+            items={[photoById("corridor-portrait"), photoById("stairwell"), photoById("reception-desk"), photoById("exterior")]}
           />
           <div>
             <p className="kicker kicker--light">

@@ -18,6 +18,8 @@
     "qa:navigation": "node scripts/qa-navigation-lifecycle.mjs",
     "qa:enquiries": "node scripts/test-enquiries.mjs",
     "audit:media": "node scripts/audit-media.mjs",
+    "import:photography": "node scripts/import-hotel-photography.mjs",
+    "qa:photography": "node scripts/qa-photography.mjs",
     "qa:legacy-media": "node scripts/preserve-legacy-media.mjs"
   },
   "dependencies": {

@@ -8,7 +8,7 @@ export const metadata = pageMetadata({
   description:
     "Explore rooms, reception, hotel details, wedding settings, meeting spaces and dining at Hotel The Suncity, Bhubaneswar.",
   path: "/gallery/",
-  image: "/images/originals/architecture/corridor-wide.jpg",
+  image: "/images/property/corridor.jpg",
 });
 
 export default function GalleryPage() {
@@ -19,7 +19,7 @@ export default function GalleryPage() {
         title="The Suncity"
         italic="in pictures."
         description="Rooms, gatherings, shared tables and the warm details in between."
-        image="/images/originals/architecture/corridor-wide.jpg"
+        image="/images/property/corridor.jpg"
         compact
       />
       <section className="gallery-page section">

@@ -1,0 +1,101 @@
+{
+  "verifiedAt": "2026-11-14T13:14:43.556Z",
+  "initialVisualCases": 85,
+  "initialVisualFailures": 0,
+  "finalVisualRefinements": 25,
+  "finalVisualFailures": 0,
+  "venueControlCases": 10,
+  "venueControlFailures": 0,
+  "interactionChecks": 25,
+  "interactionFailures": 0,
+  "webkitChecks": 7,
+  "webkitFailures": 0,
+  "newPhotoChecks": [
+    {
+      "name": "Complete 37-photo collection expands in batches and focuses newly revealed content",
+      "passed": true
+    },
+    {
+      "name": "Unattributed room photos stay out of all four category pages",
+      "passed": true
+    }
+  ],
+  "deliveredPhotoAssets": 33,
+  "photoCheckFailures": 0,
+  "accessibilityViolations": 0,
+  "pages": 34,
+  "internalDestinations": 74,
+  "legacy": 101,
+  "legacyStatusCounts": {
+    "200": 30,
+    "308": 41,
+    "410": 30
+  },
+  "pageFailures": 0,
+  "linkFailures": 0,
+  "legacyFailures": 0,
+  "runtimeErrors": [],
+  "screenshots": 117,
+  "performance": {
+    "mobile": {
+      "tool": "13.5.0",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 93,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lcpMs": 3246.4289,
+      "fcpMs": 913.9526000000001,
+      "cls": 0,
+      "tbtMs": 7
+    },
+    "mobile-final": {
+      "tool": "13.5.0",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 94,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lcpMs": 3062.05015,
+      "fcpMs": 904.7001,
+      "cls": 0,
+      "tbtMs": 2.5
+    },
+    "desktop": {
+      "tool": "13.5.0",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lcpMs": 672.178625,
+      "fcpMs": 244.1429,
+      "cls": 0,
+      "tbtMs": 0
+    }
+  },
+  "mobileLcpTargetMet": false,
+  "limits": [
+    "Mobile lab LCP remains above 2.5 seconds: 3.06–3.25 seconds in two runs.",
+    "No physical iOS or Android hardware tested.",
+    "Some room identities, restaurant media and live enquiry delivery remain unconfirmed."
+  ],
+  "supersededTestHarnessFailures": [
+    {
+      "name": "Lightbox zoom, thumbnail selection and optional slideshow",
+      "passed": false,
+      "error": "locator.click: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('dialog').getByRole('button', { name: '5 of 5', exact: true }).first()\u001b[22m\n"
+    }
+  ],
+  "offlineReview": {
+    "tested": true,
+    "runtimeErrors": 0,
+    "curatedPhotos": 30
+  }
+}

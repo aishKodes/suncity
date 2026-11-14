@@ -7,7 +7,7 @@ const page: GrowthPage = {
   title: "Hotel in Patrapada, Bhubaneswar",
   description:
     "A warm Patrapada hotel for room stays, family occasions, business gatherings and dining under one roof.",
-  image: "/images/originals/exterior/hotel-suncity-exterior.jpg",
+  image: "/images/property/exterior.jpg",
   introTitle: (
     <>
       A useful address.

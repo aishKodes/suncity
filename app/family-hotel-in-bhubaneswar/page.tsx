@@ -6,7 +6,7 @@ const page: GrowthPage = {
   title: "Family Hotel in Bhubaneswar",
   description:
     "A Patrapada base for family stays, celebrations, shared meals and exploring Bhubaneswar at your own pace.",
-  image: "/images/originals/reception/reception-wide.jpg",
+  image: "/images/property/reception-arrival.jpg",
   introTitle: (
     <>
       Space for the visit.
