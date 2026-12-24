@@ -17,7 +17,7 @@ export default function CancellationPage() {
         {
           heading: "Room reservations",
           paragraphs: [
-            "Please refer to the cancellation, amendment, payment and no-show terms displayed by SwiftBook before confirming a room. The terms shown for your selected rate and included in your confirmation are the terms that apply.",
+            "Please refer to the cancellation, amendment, payment and no-show terms shown by our booking partner before confirming a room. The terms shown for your selected rate and included in your confirmation are the terms that apply.",
           ],
         },
         {

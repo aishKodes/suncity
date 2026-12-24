@@ -1,44 +1,40 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { BookingCTA } from "./BookingCTA";
 import { RoomShowcase } from "./RoomShowcase";
 import { StickyMobileCTA } from "./StickyMobileCTA";
-import { hotelFacts } from "@/content/hotel-facts";
+import { hotelFacts, whatsappLink } from "@/content/hotel-facts";
 import { rooms } from "@/content/site-content";
 
 export function RoomsIndex() {
   return (
     <main id="main-content" className="rooms-collection">
       <header className="collection-heading container">
-        <p className="kicker">The Suncity / Stay</p>
+        <p className="kicker">Hotel The Suncity</p>
         <div>
           <h1>
-            Your own
-            <br />
-            <em>little pause.</em>
+            Rooms &amp; <em>accommodation</em>
           </h1>
           <p>
-            Four room categories. One warm welcome.
-            <br />
-            Find your place in Bhubaneswar.
+            Compare three air-conditioned room categories and our fan-cooled
+            Standard room in Patrapada.
           </p>
         </div>
       </header>
       <RoomShowcase rooms={rooms} heading="h2" priority />
-      <section className="room-comparison section section--sand">
+      <section id="compare" className="room-comparison section section--sand">
         <div className="container">
           <div className="section-intro section-intro--spread">
             <div>
-              <p className="kicker">A thoughtful choice</p>
+              <p className="kicker">Room categories</p>
               <h2>
-                Find your
-                <br />
-                <em>kind of stay.</em>
+                Compare <em>rooms</em>
               </h2>
             </div>
             <p>
-              Tell us your dates, guest count and the details that matter to
-              you. Reservations can help you choose.
+              All four room types have a double bed. Compare the details and ask
+              for a rate for your dates.
             </p>
           </div>
           <div className="comparison-scroll">
@@ -47,21 +43,49 @@ export function RoomsIndex() {
               <thead>
                 <tr>
                   <th scope="col">Room category</th>
-                  <th scope="col">Bed</th>
+                  <th scope="col">In the room</th>
                   <th scope="col">Climate</th>
-                  <th scope="col">A closer look</th>
+                  <th scope="col">Room tariff</th>
+                  <th scope="col">Details</th>
                 </tr>
               </thead>
               <tbody>
                 {rooms.map((room) => (
                   <tr key={room.slug}>
                     <th scope="row">
-                      <Link href={room.href}>{room.name}</Link>
+                      <Link href={room.href}>
+                        <Image
+                          width={102}
+                          height={76}
+                          src={room.image}
+                          alt=""
+                        />
+                        {room.name}
+                      </Link>
                     </th>
-                    <td>{room.bed}</td>
+                    <td>{room.features.slice(0, 2).join(" · ")}</td>
                     <td>{room.climate}</td>
                     <td>
-                      <Link href={room.href}>
+                      <a
+                        aria-label={
+                          "Request rate for " + room.name + " on WhatsApp"
+                        }
+                        href={whatsappLink(
+                          "Hello Hotel The Suncity, please quote the nightly tariff for the " +
+                            room.name +
+                            ".",
+                        )}
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        Request rate <ArrowUpRight aria-hidden="true" />
+                      </a>
+                    </td>
+                    <td>
+                      <Link
+                        href={room.href}
+                        aria-label={room.name + " details"}
+                      >
                         Room details <ArrowUpRight aria-hidden="true" />
                       </Link>
                     </td>
@@ -71,8 +95,8 @@ export function RoomsIndex() {
             </table>
           </div>
           <p className="comparison-note">
-            Exact occupancy, room area, extra beds and meal inclusions are
-            confirmed by reservations for your dates.
+            Rate requests open WhatsApp. You can also call to check occupancy,
+            extra beds and meal options.
           </p>
           <a className="text-link" href={hotelFacts.phoneHref}>
             Speak with reservations <ArrowUpRight aria-hidden="true" />

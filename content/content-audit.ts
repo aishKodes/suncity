@@ -17,7 +17,7 @@ export const contentAudit: ContentFact[] = [
       "Hotel The Suncity, Patrapada, Bhubaneswar, Odisha 751019. The HDFC Bank / Sani Mandir landmarks recur on the hotel site.",
     sources: [`${hotel}/contact-us/`],
     publicTreatment:
-      "Publish the stable address; omit the conflicting highway number.",
+      "Use NH-5 and the Patrapada landmarks from the manager’s correction email.",
   },
   {
     topic: "Phone and email",
@@ -25,13 +25,14 @@ export const contentAudit: ContentFact[] = [
     finding:
       "The hotel publishes +91 9937829504, reservationhotelsuncity@gmail.com and ggmsuncity@gmail.com.",
     sources: [`${hotel}/contact-us/`, `${hotel}/`],
-    publicTreatment: "Direct call and email links.",
+    publicTreatment:
+      "Direct call and email links, including reception on +91 674 247 0355 and the alternate mobile +91 98232 59841 supplied by management.",
   },
   {
     topic: "Room category names",
     status: "VERIFIED",
     finding:
-      "Executive, Premium, Superior and Non-AC have distinct legacy pages. The Executive URL uses suite-room; no suite configuration is established.",
+      "Management confirmed Premium AC Room, Executive AC Room, Superior AC Room and Standard Non-AC Room. The Executive URL remains suite-room.",
     sources: [
       `${hotel}/rooms/`,
       `${hotel}/booking/suite-room/`,
@@ -42,9 +43,9 @@ export const contentAudit: ContentFact[] = [
   },
   {
     topic: "Category photography",
-    status: "VERIFIED",
+    status: "CONFLICTING",
     finding:
-      "Original photos recovered from matching Executive, Premium, Superior and Non-AC pages. The Premium original is only 450×300.",
+      "Three management files with conflicting AC labels are excluded. The two Premium views share the same headboard and wall art. The new Standard room photo follows the manager’s filename and needs final confirmation.",
     sources: [
       `${hotel}/booking/suite-room/`,
       `${hotel}/booking/double-premium-rooms/`,
@@ -52,7 +53,7 @@ export const contentAudit: ContentFact[] = [
       `${hotel}/booking/non-ac-rooms/`,
     ],
     publicTreatment:
-      "Separate category galleries. Modest framing for the low-resolution Premium photo. No borrowed room or bathroom photos.",
+      "Separate category galleries. General detail views without reliable attribution stay in the general album. Ask management to check each room before publishing.",
   },
   {
     topic: "Room dimensions and occupancy",
@@ -90,7 +91,7 @@ export const contentAudit: ContentFact[] = [
       `${hotel}/booking/double-premium-rooms/`,
     ],
     publicTreatment:
-      "Executive bathroom shown on Executive only. Ask the hotel for other category bathrooms.",
+      "The archived bathroom image was withdrawn. Confirm current photographs before adding a bathroom to a specific category.",
   },
   {
     topic: "Booking engine",
@@ -123,9 +124,10 @@ export const contentAudit: ContentFact[] = [
       "No capacity badges or package promises. Ask for guest count and event requirements.",
   },
   {
-    topic: "Brothers Dhaba",
-    status: "VERIFIED",
-    finding: "The hotel names Brothers Dhaba on its Restaurant page.",
+    topic: "Restaurant name",
+    status: "CONFLICTING",
+    finding:
+      "The old website names Brothers Dhaba. The current Goibibo hotel listing uses a different name. Confirm the restaurant name with management.",
     sources: [`${hotel}/our-services/restaurant/`],
     publicTreatment:
       "Dining page and telephone enquiry. No invented menu, cuisine claim, hours or food photographs.",
@@ -171,7 +173,7 @@ export const contentAudit: ContentFact[] = [
       "The phone is published; authorization/ownership as a WhatsApp contact is not established.",
     sources: [`${hotel}/contact-us/`],
     publicTreatment:
-      "No public WhatsApp CTA until hotelFacts.whatsapp.verified is confirmed.",
+      "The local review uses the published mobile. Confirm or replace NEXT_PUBLIC_HOTEL_WHATSAPP with the authorised number and test with the hotel before publishing.",
   },
   {
     topic: "Enquiry delivery",
@@ -185,7 +187,7 @@ export const contentAudit: ContentFact[] = [
     topic: "Rights and asset freshness",
     status: "MISSING",
     finding:
-      "Original photographs are recovered from the hotel’s public website; this establishes provenance, not a separately verified copyright license or current-condition guarantee.",
+      "The local preview uses existing management photography, including the available banquet shoot. The manager has promised updated property and banquet photographs.",
     sources: [`${hotel}/gallery/`],
     publicTreatment:
       "Retain sources and request owner clearance and a new property shoot before release.",

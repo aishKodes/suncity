@@ -1,4 +1,6 @@
+import managementSelection from "./management-photography.json";
 import suppliedPhotos from "./property-photography.json";
+import expandedPhotos from "./expanded-photography.json";
 
 export type HotelPhoto = {
   id: string;
@@ -50,8 +52,8 @@ const legacyPhotos: HotelPhoto[] = [
     {
       id: "executive",
       src: original + "rooms/double-executive-main.jpg",
-      alt: "Double Executive Room with a double bed, writing desk and window",
-      caption: "Double Executive Room / A little space to yourself",
+      alt: "Executive AC Room with a double bed, writing desk and window",
+      caption: "Executive AC Room / A little space to yourself",
       width: 1024,
       height: 683,
       category: "Rooms",
@@ -65,8 +67,8 @@ const legacyPhotos: HotelPhoto[] = [
     {
       id: "executive-alt",
       src: original + "rooms/double-executive-alt.jpg",
-      alt: "Alternative view of the Double Executive Room",
-      caption: "Double Executive Room / Another perspective",
+      alt: "Alternative view of the Executive AC Room",
+      caption: "Executive AC Room / Another perspective",
       width: 450,
       height: 300,
       category: "Rooms",
@@ -93,8 +95,8 @@ const legacyPhotos: HotelPhoto[] = [
     {
       id: "premium",
       src: original + "rooms/double-premium-main.jpg",
-      alt: "Double Premium Room with a timber headboard and double bed",
-      caption: "Double Premium Room / Original hotel photograph",
+      alt: "Premium AC Room with a timber headboard and double bed",
+      caption: "Premium AC Room / Original hotel photograph",
       width: 450,
       height: 300,
       category: "Rooms",
@@ -107,8 +109,8 @@ const legacyPhotos: HotelPhoto[] = [
     {
       id: "superior",
       src: original + "rooms/double-superior-main.jpg",
-      alt: "Double Superior Room with a double bed and wardrobe",
-      caption: "Double Superior Room / A quiet return",
+      alt: "Superior AC Room with a double bed and wardrobe",
+      caption: "Superior AC Room / A quiet return",
       width: 1600,
       height: 1066,
       category: "Rooms",
@@ -122,8 +124,8 @@ const legacyPhotos: HotelPhoto[] = [
     {
       id: "superior-alt",
       src: original + "rooms/double-superior-alt.jpg",
-      alt: "A second view of the Double Superior Room",
-      caption: "Double Superior Room / Another view",
+      alt: "A second view of the Superior AC Room",
+      caption: "Superior AC Room / Another view",
       width: 420,
       height: 280,
       category: "Rooms",
@@ -137,7 +139,7 @@ const legacyPhotos: HotelPhoto[] = [
       id: "non-ac",
       src: original + "rooms/non-ac-main.jpg",
       alt: "Bed and linen in the hotel’s Non-AC room category",
-      caption: "Non-AC Room / The essentials",
+      caption: "Standard Non-AC Room / The essentials",
       width: 1102,
       height: 582,
       category: "Rooms",
@@ -151,7 +153,7 @@ const legacyPhotos: HotelPhoto[] = [
       id: "non-ac-alt",
       src: original + "rooms/non-ac-alt.jpg",
       alt: "Alternative room view from the Non-AC category page",
-      caption: "Non-AC Room / Layouts may vary",
+      caption: "Standard Non-AC Room / Layouts may vary",
       width: 500,
       height: 360,
       category: "Rooms",
@@ -268,15 +270,93 @@ const legacyPhotos: HotelPhoto[] = [
   ),
 ];
 
-/** Curated owner-supplied shoot, supplemented where a category still needs its legacy source. */
-export const propertyPhotos: HotelPhoto[] = [
-  ...(suppliedPhotos as HotelPhoto[]),
-  ...legacyPhotos.filter((item) =>
-    [
-      "premium", "superior", "superior-alt", "non-ac", "non-ac-alt",
-      "executive-bathroom", "emblem",
-    ].includes(item.id),
+// Keep old files reachable at their indexed URLs. Only show the supplied shoot,
+// corroborated room originals and the manager's supplementary room views.
+const managementPhotos: HotelPhoto[] = [
+  photo(
+    {
+      id: "standard-non-ac",
+      category: "Rooms",
+      roomCategory: "non-ac-rooms",
+      src: "/images/rooms/standard-non-ac.webp",
+      width: 853,
+      height: 550,
+      source: "Hotel management / STANDARD NON AC.jpg",
+      alt: "Standard Non-AC Room with a ceiling fan, a TV and seating by the window",
+      caption: "Standard Non-AC Room / Window seating",
+    },
+    90,
   ),
+  photo(
+    {
+      id: "premium-bed",
+      category: "Rooms",
+      roomCategory: "double-premium-rooms",
+      src: "/images/rooms/premium-bed.webp",
+      width: 2560,
+      height: 1707,
+      source: "Hotel management / 2R7A5326.jpg",
+      alt: "Folded swan towels and bedside lighting in the Premium AC Room",
+      caption: "Premium AC Room / Bedside details",
+    },
+    91,
+  ),
+];
+
+const excluded = new Set([
+  "banquet",
+  "banquet-seating",
+  "banquet-tables",
+  "banquet-table-detail",
+  "banquet-ceiling",
+  "executive-perspective",
+  "exterior-daylight",
+  "banquet-evening",
+  "banquet-lighting",
+  "banquet-perspectives",
+  "event-hall-empty",
+  "banquet-evening-table",
+  "non-ac-restored",
+  "executive-bathroom-restored",
+  "room-writing-desk",
+  "room-portrait-legacy",
+  "reception-front-legacy",
+  "corridor-legacy-portrait",
+  "reception-legacy-daylight",
+  "emblem-restored",
+  "brand-wall",
+  "reception-daylight",
+  "stairwell-daylight",
+]);
+const currentPhotos = [
+  ...suppliedPhotos,
+  ...expandedPhotos,
+  ...managementSelection,
+  ...managementPhotos,
+].filter(({ id }) => !excluded.has(id)) as HotelPhoto[];
+const openingOrder = [
+  "executive",
+  "reception-window-seating",
+  "banquet-at-the-table",
+  "premium-restored",
+  "corridor-portrait",
+  "standard-non-ac",
+  "conference-last-row",
+  "superior-restored",
+  "staircase-mural",
+  "exterior-evening-front",
+  "premium-bed",
+  "banquet-hall-perspective",
+  "room-turned-down",
+  "banquet-arrival",
+  "lounge-windows",
+  "banquet-dividing-mirror",
+  "room-corner-portrait",
+  "banquet-by-window",
+];
+export const propertyPhotos: HotelPhoto[] = [
+  ...openingOrder.map((id) => currentPhotos.find((item) => item.id === id)!),
+  ...currentPhotos.filter((item) => !openingOrder.includes(item.id)),
 ];
 
 export function photoById(id: string): HotelPhoto {
@@ -302,42 +382,24 @@ export function photosFor(sources: readonly string[]) {
   return sources.map(photoFor);
 }
 
-export type HeroScene = {
-  photo: HotelPhoto;
-  label: string;
-  title: string;
-  italic: string;
-  description: string;
-  href: string;
-  action: string;
-};
-export const heroScenes: HeroScene[] = [
-  {
-    photo: photoById("reception"),
-    label: "01 / An invitation to arrive",
-    title: "The art of",
-    italic: "arriving.",
-    description: "A little warmth. A little pause. Your place in Bhubaneswar.",
-    href: "/rooms/",
-    action: "Find your room",
-  },
+export const heroScenes = [
   {
     photo: photoById("executive"),
-    label: "02 / A quieter rhythm",
-    title: "Slow down.",
-    italic: "Settle in.",
-    description: "Warm timber, soft light and a room to return to.",
-    href: "/booking/suite-room/",
-    action: "Explore the Executive",
+    label: "Executive AC Room",
+    href: "/rooms/",
+    action: "Explore rooms",
   },
   {
-    photo: photoById("banquet"),
-    label: "03 / A reason to come together",
-    title: "Your people.",
-    italic: "Your occasion.",
-    description: "A shared table. A celebration. A memory in the making.",
+    photo: photoById("reception"),
+    label: "Reception & lounge",
+    href: "/about-us/",
+    action: "Discover the hotel",
+  },
+  {
+    photo: photoById("banquet-at-the-table"),
+    label: "Banquet hall",
     href: "/our-services/banquet-hall-bhubaneswar/",
-    action: "Picture your occasion",
+    action: "Plan a celebration",
   },
 ];
 export const lookbookPhotos = [
@@ -349,9 +411,9 @@ export const lookbookPhotos = [
   "exterior",
 ].map(photoById);
 export const banquetPhotos = [
-  "banquet",
-  "banquet-seating",
-  "banquet-tables",
+  "banquet-hall-perspective",
+  "banquet-aisle",
+  "banquet-corner-tables",
 ].map(photoById);
 
 /** Valid Next.js optimizer widths; original files remain the maximum native source. */

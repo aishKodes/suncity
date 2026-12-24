@@ -8,10 +8,10 @@ export function ServicesIndex() {
     <main id="main-content">
       <PageHero
         eyebrow="More than a stay"
-        title="Bring everyone."
-        italic="Make a moment."
+        title="Weddings, events"
+        italic="& dining"
         description="Wedding and event spaces, focused meeting rooms, hotel dining and the everyday support that makes a stay feel easy."
-        image="/images/property/banquet.jpg"
+        image="/images/property-archive/banquet-hall-perspective.jpg"
         cta={{
           label: "Plan an occasion",
           href: "/our-services/banquet-hall-bhubaneswar/#enquire",
@@ -22,19 +22,15 @@ export function ServicesIndex() {
           <div>
             <p className="kicker">
               <span />
-              One welcoming address
+              Plan an event
             </p>
             <h2>
-              From the quiet moments
-              <br />
-              <em>to the grand ones.</em>
+              Find the <em>right space</em>
             </h2>
           </div>
           <div className="prose-block">
             <p>
-              Some days deserve a room full of people. Others call for a table,
-              a conversation or space to think. Explore the hotel’s event spaces
-              and dining, and let the team help you make a plan.
+              Choose a venue for your ceremony, party or business meeting. Share your dates and guest count with the team to discuss room layouts, meals and accommodation.
             </p>
           </div>
         </div>
@@ -51,7 +47,7 @@ export function ServicesIndex() {
           ))}
         </div>
       </section>
-      <section className="guest-services section">
+      <section className="guest-services section" id="guest-services">
         <div className="container">
           <div className="section-intro">
             <p className="kicker">

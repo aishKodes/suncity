@@ -2,13 +2,14 @@
 
 import { FormEvent, useEffect, useRef, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
+import { useEnquiryDelivery } from "./EnquiryDelivery";
 import { hotelFacts } from "@/content/hotel-facts";
 
 export function InquiryForm() {
   const startedAt = useRef<number | null>(null);
   const [message, setMessage] = useState("");
   const [sending, setSending] = useState(false);
-  const [emailFallback, setEmailFallback] = useState("");
+  const delivery = useEnquiryDelivery();
 
   useEffect(() => {
     startedAt.current = Date.now();
@@ -18,11 +19,17 @@ export function InquiryForm() {
     event.preventDefault();
     setSending(true);
     setMessage("");
-    setEmailFallback("");
+    delivery.clear();
     const form = event.currentTarget;
     const values = Object.fromEntries(new FormData(form));
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({ event: "contact_submit", subject: values.subject });
+    const body = `Name: ${values.name}\nPhone: ${values.phone}\nEmail: ${values.email}\n\n${values.message}`;
+    if (!delivery.online) {
+      setSending(false);
+      delivery.prepare(String(values.subject), body);
+      return;
+    }
     try {
       const response = await fetch("/api/enquiries/", {
         method: "POST",
@@ -50,17 +57,14 @@ export function InquiryForm() {
           ? error.message
           : "Please call or email the hotel instead.",
       );
-      const body = `Name: ${values.name}\nPhone: ${values.phone}\nEmail: ${values.email}\n\n${values.message}`;
-      setEmailFallback(
-        `mailto:${hotelFacts.emails[0].value}?subject=${encodeURIComponent(String(values.subject))}&body=${encodeURIComponent(body)}`,
-      );
+      delivery.prepare(String(values.subject), body);
     } finally {
       setSending(false);
     }
   }
 
   return (
-    <form className="inquiry-form" onSubmit={submit}>
+    <form className="inquiry-form" onSubmit={submit} onInput={delivery.clear}>
       <input
         className="honeypot"
         name="companyWebsite"
@@ -105,6 +109,9 @@ export function InquiryForm() {
             <option>Room booking</option>
             <option>Wedding or event</option>
             <option>Restaurant</option>
+            <option>Sightseeing &amp; tours</option>
+            <option>Business stays</option>
+            <option>Guest feedback</option>
             <option>General information</option>
           </select>
         </label>
@@ -114,7 +121,11 @@ export function InquiryForm() {
         <textarea name="message" rows={5} required maxLength={2000} />
       </label>
       <button className="button button--dark" disabled={sending}>
-        {sending ? "Sending…" : "Send enquiry"}
+        {sending
+          ? "Sending…"
+          : delivery.online
+            ? "Send enquiry"
+            : "Prepare enquiry"}
         <ArrowUpRight aria-hidden="true" />
       </button>
       {message && (
@@ -123,12 +134,7 @@ export function InquiryForm() {
           <a href={hotelFacts.phoneHref}>Call {hotelFacts.phone.value}</a>
         </p>
       )}
-      {emailFallback && (
-        <a className="text-link" href={emailFallback}>
-          Open this enquiry in your email app{" "}
-          <ArrowUpRight aria-hidden="true" />
-        </a>
-      )}
+      {delivery.choices}
     </form>
   );
 }

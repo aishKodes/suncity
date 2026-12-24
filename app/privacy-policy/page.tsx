@@ -29,7 +29,7 @@ export default function PrivacyPage() {
         {
           heading: "Booking and third-party services",
           paragraphs: [
-            "Online room booking opens the hotel’s SwiftBook page. Maps, social networks and other linked services apply their own privacy terms. Review those terms before sharing information with them.",
+            "Online room booking opens the hotel’s booking page. Maps, social networks and other linked services apply their own privacy terms. Review those terms before sharing information with them.",
           ],
         },
         {

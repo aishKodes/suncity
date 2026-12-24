@@ -57,6 +57,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
   const detail: MetadataRoute.Sitemap = [
+    "/sightseeing-tours/",
+    "/guest-reviews/",
     ...rooms.map((room) => room.href),
     ...services.map((service) => service.href),
     ...Object.keys(localPages).map((slug) => `/${slug}/`),

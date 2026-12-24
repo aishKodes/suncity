@@ -6,7 +6,7 @@ const page: GrowthPage = {
   title: "Wedding Venue in Bhubaneswar",
   description:
     "Plan the ceremony, reception, family gathering and guest stay at Hotel The Suncity in Patrapada, Bhubaneswar.",
-  image: "/images/property/banquet-seating.jpg",
+  image: "/images/property-archive/banquet-aisle.jpg",
   introTitle: (
     <>
       One celebration.

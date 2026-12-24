@@ -13,19 +13,22 @@
     "audit:old-site": "node scripts/audit-old-site.mjs",
     "typecheck": "tsc --noEmit",
     "qa:redesign": "node scripts/qa-redesign.mjs",
-    "qa:cinematic": "node scripts/qa-cinematic.mjs",
+    "qa:cinematic": "node scripts/qa-overhaul.mjs",
     "qa:webkit": "node scripts/qa-webkit.mjs",
     "qa:navigation": "node scripts/qa-navigation-lifecycle.mjs",
     "qa:enquiries": "node scripts/test-enquiries.mjs",
     "audit:media": "node scripts/audit-media.mjs",
     "import:photography": "node scripts/import-hotel-photography.mjs",
-    "qa:photography": "node scripts/qa-photography.mjs",
-    "qa:legacy-media": "node scripts/preserve-legacy-media.mjs"
+    "qa:photography": "node scripts/qa-overhaul.mjs",
+    "qa:legacy-media": "node scripts/preserve-legacy-media.mjs",
+    "review:manager": "node scripts/manager-preview.mjs",
+    "qa:manager": "node scripts/qa-manager-review.mjs",
+    "qa:overhaul": "node scripts/qa-overhaul.mjs"
   },
   "dependencies": {
     "embla-carousel-react": "8.6.0",
     "lucide-react": "^0.544.0",
-    "next": "16.4.3",
+    "next": "16.4.6",
     "react": "19.2.8",
     "react-dom": "19.2.8",
     "yet-another-react-lightbox": "3.32.2",
@@ -39,7 +42,7 @@
     "@types/react-dom": "^19.1.9",
     "cheerio": "^1.1.2",
     "eslint": "^9.35.0",
-    "eslint-config-next": "16.4.3",
+    "eslint-config-next": "16.4.6",
     "typescript": "6.0.3"
   }
 }

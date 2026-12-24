@@ -1,4 +1,7 @@
+import { PropertyAtlas } from "@/components/PropertyAtlas";
 import { BookingCTA } from "@/components/BookingCTA";
+import { PhotoRail } from "@/components/PhotoRail";
+import { photoById } from "@/content/photography";
 import { GalleryExplorer } from "@/components/GalleryExplorer";
 import { PageHero } from "@/components/PageHero";
 import { pageMetadata } from "@/content/metadata";
@@ -6,9 +9,9 @@ import { pageMetadata } from "@/content/metadata";
 export const metadata = pageMetadata({
   title: "Hotel Gallery",
   description:
-    "Explore rooms, reception, hotel details, wedding settings, meeting spaces and dining at Hotel The Suncity, Bhubaneswar.",
+    "Explore rooms, reception, hotel details, banquet halls and meeting spaces at Hotel The Suncity, Bhubaneswar.",
   path: "/gallery/",
-  image: "/images/property/corridor.jpg",
+  image: "/images/collection/room-turned-down.webp",
 });
 
 export default function GalleryPage() {
@@ -18,11 +21,39 @@ export default function GalleryPage() {
         eyebrow="A closer look"
         title="The Suncity"
         italic="in pictures."
-        description="Rooms, gatherings, shared tables and the warm details in between."
-        image="/images/property/corridor.jpg"
+        description="Explore our rooms, reception, banquet hall and meeting spaces."
+        image="/images/collection/room-turned-down.webp"
         compact
       />
-      <section className="gallery-page section">
+      <section className="gallery-exhibition section">
+        <div className="container chapter-heading">
+          <div>
+            <p className="kicker">Around the hotel</p>
+            <h2>
+              A closer look
+              <br />
+              <em>at the details.</em>
+            </h2>
+          </div>
+          <p>
+            Swipe through the collection.
+            <br />
+            Open a photograph to see it full screen.
+          </p>
+        </div>
+        <PhotoRail
+          items={[
+            "premium-restored",
+            "exterior-portrait",
+            "banquet-at-the-table",
+            "corridor-light",
+            "reception-window-seating",
+            "superior-restored",
+          ].map(photoById)}
+          depth
+        />
+      </section>
+      <section id="photographs" className="gallery-page section">
         <div className="container">
           <div className="gallery-page__intro">
             <p>
@@ -32,6 +63,14 @@ export default function GalleryPage() {
             </p>
           </div>
           <GalleryExplorer />
+        </div>
+      </section>
+      <section className="atlas-chapter section" id="atlas">
+        <div className="container">
+          <h2>
+            Hotel <em>photo atlas</em>
+          </h2>
+          <PropertyAtlas />
         </div>
       </section>
       <BookingCTA />

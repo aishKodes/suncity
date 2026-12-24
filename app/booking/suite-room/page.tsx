@@ -5,7 +5,7 @@ import { rooms } from "@/content/site-content";
 const room = rooms.find((item) => item.slug === "suite-room")!;
 
 export const metadata = pageMetadata({
-  title: "Double Executive Room in Bhubaneswar",
+  title: "Executive AC Room in Bhubaneswar",
   description: room.summary,
   path: room.href,
   image: room.image,

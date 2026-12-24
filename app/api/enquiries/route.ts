@@ -14,6 +14,13 @@ const enquirySchema = z.object({
   startedAt: z.coerce.number().finite().positive(),
 });
 
+export function GET() {
+  return NextResponse.json(
+    { online: Boolean(process.env.ENQUIRY_WEBHOOK_URL?.trim()) },
+    { headers: { "Cache-Control": "no-store" } },
+  );
+}
+
 export async function POST(request: Request) {
   let raw: unknown;
   try {

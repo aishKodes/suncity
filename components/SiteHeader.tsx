@@ -9,11 +9,31 @@ import { hotelFacts } from "@/content/hotel-facts";
 import { containDialogFocus } from "./dialog-focus";
 
 const links = [
-  { label: "Stay", href: "/rooms/" },
-  { label: "Gather", href: "/our-services/" },
-  { label: "Dine", href: "/our-services/restaurant/" },
-  { label: "Our story", href: "/about-us/" },
+  { label: "Rooms", href: "/rooms/" },
+  { label: "Weddings & events", href: "/our-services/" },
+  { label: "Dining", href: "/our-services/restaurant/" },
+  { label: "Tours", href: "/sightseeing-tours/" },
   { label: "Gallery", href: "/gallery/" },
+  { label: "About us", href: "/about-us/" },
+];
+const directory = [
+  ...links,
+  {
+    label: "Wedding celebrations",
+    href: "/our-services/marriage-mandap-bhubaneswar/",
+  },
+  { label: "Banquet hall", href: "/our-services/banquet-hall-bhubaneswar/" },
+  {
+    label: "Conference hall",
+    href: "/our-services/conference-hall-bhubaneswar/",
+  },
+  {
+    label: "Corporate & business stays",
+    href: "/business-hotel-in-bhubaneswar/",
+  },
+  { label: "Bhubaneswar guide", href: "/near-by-tourists-attractions/" },
+  { label: "Guest reviews", href: "/guest-reviews/" },
+  { label: "Contact us", href: "/contact-us/" },
 ];
 
 function subscribeScroll(callback: () => void) {
@@ -78,7 +98,7 @@ export function SiteHeader() {
             data-track="book_click"
             data-track-label="header"
           >
-            Reserve a stay <ArrowUpRight aria-hidden="true" />
+            Book now <ArrowUpRight aria-hidden="true" />
           </a>
           <button
             ref={menuButton}
@@ -123,18 +143,11 @@ export function SiteHeader() {
         </div>
         <div className="navigation-dialog__content">
           <div>
-            <p className="kicker">The art of arriving</p>
+            <p className="kicker">Hotel directory</p>
             <nav aria-label="Expanded navigation">
-              {[
-                ...links,
-                {
-                  label: "Discover the city",
-                  href: "/near-by-tourists-attractions/",
-                },
-                { label: "Contact", href: "/contact-us/" },
-              ].map((link, i) => (
+              {directory.map((link, i) => (
                 <Link key={link.href} href={link.href} onClick={close}>
-                  <small>0{i + 1}</small>
+                  <small>{String(i + 1).padStart(2, "0")}</small>
                   <span>{link.label}</span>
                   <ArrowUpRight aria-hidden="true" />
                 </Link>
@@ -143,11 +156,7 @@ export function SiteHeader() {
           </div>
           <div className="navigation-dialog__aside">
             <SunMark />
-            <p>
-              Stay a while.
-              <br />
-              <em>Feel the welcome.</em>
-            </p>
+            <p>Reservations</p>
             <a href={hotelFacts.phoneHref}>{hotelFacts.phone.value}</a>
             <span>
               Patrapada, Bhubaneswar
@@ -160,7 +169,7 @@ export function SiteHeader() {
               target="_blank"
               rel="noreferrer"
             >
-              Reserve your stay <ArrowUpRight aria-hidden="true" />
+              Book now <ArrowUpRight aria-hidden="true" />
             </a>
           </div>
         </div>

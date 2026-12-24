@@ -3,8 +3,10 @@ import { hotelFacts } from "@/content/hotel-facts";
 
 export function StickyMobileCTA({
   eventMode = false,
+  rateMode = false,
 }: {
   eventMode?: boolean;
+  rateMode?: boolean;
 }) {
   return (
     <nav className="mobile-cta" aria-label="Quick contact actions">
@@ -12,25 +14,32 @@ export function StickyMobileCTA({
         <Phone aria-hidden="true" />
         Call
       </a>
-      {hotelFacts.whatsapp.verified && (
-        <a
-          href={hotelFacts.whatsappHref}
-          target="_blank"
-          rel="noreferrer"
-          data-track="whatsapp_click"
-        >
-          <MessageCircle aria-hidden="true" />
-          WhatsApp
-        </a>
-      )}
+
       <a
-        href={eventMode ? "#enquire" : hotelFacts.booking.url}
-        target={eventMode ? undefined : "_blank"}
-        rel={eventMode ? undefined : "noreferrer"}
-        data-track={eventMode ? "venue_enquiry_start" : "book_click"}
+        href={hotelFacts.whatsappHref}
+        target="_blank"
+        rel="noreferrer"
+        data-track="whatsapp_click"
+      >
+        <MessageCircle aria-hidden="true" />
+        WhatsApp
+      </a>
+      <a
+        href={
+          eventMode ? "#enquire" : rateMode ? "#rates" : hotelFacts.booking.url
+        }
+        target={eventMode || rateMode ? undefined : "_blank"}
+        rel={eventMode || rateMode ? undefined : "noreferrer"}
+        data-track={
+          eventMode
+            ? "venue_enquiry_start"
+            : rateMode
+              ? "rate_request_start"
+              : "book_click"
+        }
       >
         <CalendarCheck aria-hidden="true" />
-        {eventMode ? "Plan your event" : "Reserve a stay"}
+        {eventMode ? "Enquire" : rateMode ? "Rates" : "Book now"}
       </a>
     </nav>
   );

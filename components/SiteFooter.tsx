@@ -10,6 +10,14 @@ export function SiteFooter() {
         <div className="site-footer__identity">
           <BrandMark />
           <p>{hotelFacts.address.value}</p>
+          <a href={hotelFacts.reception.href}>{hotelFacts.reception.value}</a>
+          <a href={hotelFacts.alternate.href}>{hotelFacts.alternate.value}</a>
+          <a href={hotelFacts.whatsappHref} target="_blank" rel="noreferrer">
+            WhatsApp enquiries
+          </a>
+          <a href={"mailto:" + hotelFacts.emails[1].value}>
+            {hotelFacts.emails[1].value}
+          </a>
           <div className="footer-socials">
             <a
               href={hotelFacts.social.facebook}
@@ -55,6 +63,10 @@ export function SiteFooter() {
           <p className="footer-title">Explore</p>
           <Link href="/about-us/">About the hotel</Link>
           <Link href="/gallery/">Gallery</Link>
+          <Link href="/guest-reviews/">Guest reviews</Link>
+          <Link href="/sightseeing-tours/">
+            Sightseeing &amp; tour packages
+          </Link>
           <Link href="/near-by-tourists-attractions/">Bhubaneswar guide</Link>
           <Link href="/hotels-in-patrapada-bhubaneswar/">
             Stay in Patrapada

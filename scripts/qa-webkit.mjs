@@ -1,8 +1,9 @@
 import { webkit } from "@playwright/test";
 import assert from "node:assert/strict";
-import { writeFile } from "node:fs/promises";
+import { mkdir, writeFile } from "node:fs/promises";
 
-const artifactPath = process.env.QA_OUTPUT_PATH || "artifacts/cinematic";
+const artifactPath = process.env.QA_OUTPUT_PATH || "artifacts/manager-review";
+await mkdir(artifactPath + "/screenshots", { recursive: true });
 const origin = process.env.QA_BASE_URL || "http://localhost:3001";
 const browser = await webkit.launch();
 const report = {
@@ -98,7 +99,7 @@ try {
       await page.waitForTimeout(500);
       assert.match(
         await dialog.locator(".yarl__counter").textContent(),
-        /2\s*\/\s*5/,
+        /2\s*\/\s*6/,
       );
       for (let i = 0; i < 20; i++) {
         await page.keyboard.press("Tab");
@@ -126,6 +127,7 @@ try {
           .getByRole("button", { name: "Open menu", exact: true })
           .click();
         await page.getByRole("dialog", { name: "Hotel navigation" }).waitFor();
+        await page.waitForTimeout(650);
         await capture("menu");
         await page.keyboard.press("Escape");
         assert.equal(

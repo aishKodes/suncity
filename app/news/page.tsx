@@ -12,7 +12,7 @@ export const metadata = pageMetadata({
   description:
     "Ideas for stays, gatherings and exploring Bhubaneswar from Hotel The Suncity in Patrapada.",
   path: "/news/",
-  image: "/images/originals/branding/sun-emblem.jpg",
+  image: "/images/property/reception-desk.jpg",
 });
 
 export default function NewsPage() {
@@ -23,7 +23,7 @@ export default function NewsPage() {
         title="City notes &"
         italic="hotel stories."
         description="Useful ideas for planning a stay, gathering well and spending time in Bhubaneswar."
-        image="/images/originals/branding/sun-emblem.jpg"
+        image="/images/property/reception-desk.jpg"
         compact
       />
       <section className="journal-page section">

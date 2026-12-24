@@ -8,3 +8,6 @@ out/
 playwright-report/
 test-results/
 *.tsbuildinfo
+.vercel/
+artifacts/manager-review/
+artifacts/overhaul/

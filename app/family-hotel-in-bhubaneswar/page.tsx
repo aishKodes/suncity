@@ -21,7 +21,7 @@ const page: GrowthPage = {
   points: [
     {
       title: "Rest",
-      text: "Compare the hotel’s four established room categories before checking live availability.",
+      text: "Compare the hotel’s four room categories before checking live availability.",
       href: "/rooms/",
     },
     {
@@ -49,7 +49,7 @@ const page: GrowthPage = {
     {
       question: "Is there hotel dining?",
       answer:
-        "The hotel’s existing website identifies Brothers Dhaba as its restaurant. Confirm current service times directly before visiting.",
+        "Yes. Call reception to check the current menu and arrange a table for your family.",
     },
   ],
 };

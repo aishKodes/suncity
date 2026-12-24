@@ -6,7 +6,7 @@ export const metadata = pageMetadata({
   description:
     "Explore Hotel The Suncity's banquet hall, marriage mandap, conference hall, party hall, meeting rooms, restaurant and guest services.",
   path: "/our-services/",
-  image: "/images/property/banquet.jpg",
+  image: "/images/property-archive/banquet-hall-perspective.jpg",
 });
 
 export default function ServicesPage() {

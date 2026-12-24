@@ -3,7 +3,7 @@ import { GrowthLanding, type GrowthPage } from "@/components/GrowthLanding";
 import { pageMetadata } from "@/content/metadata";
 const page: GrowthPage = {
   eyebrow: "Work, meet, reset",
-  title: "Business Hotel in Bhubaneswar",
+  title: "Corporate & Business Stays in Bhubaneswar",
   description:
     "Bring business stays, focused meetings, presentations and company gatherings together at Hotel The Suncity in Patrapada.",
   image: "/images/property/conference.jpg",
@@ -39,17 +39,17 @@ const page: GrowthPage = {
     {
       question: "Does the hotel have meeting rooms?",
       answer:
-        "Yes. Meeting rooms and a conference hall are both listed among the hotel’s established offerings.",
+        "Yes. Ask about a meeting room for a small group or our conference hall for a larger gathering.",
     },
     {
       question: "Are meeting capacities published?",
       answer:
-        "Not yet. Conflicting legacy information was removed, so the hotel confirms capacity against the room layout and event brief.",
+        "Capacity depends on the seating arrangement. Send the events team your group size and preferred layout for a recommendation.",
     },
     {
       question: "Can business guests book rooms directly?",
       answer:
-        "Yes. Live room availability is provided through the hotel’s existing SwiftBook booking page.",
+        "Yes. Choose Book now to see rates and availability for your dates, or contact reservations for several rooms.",
     },
   ],
 };

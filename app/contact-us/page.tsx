@@ -1,4 +1,4 @@
-import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
+import { ArrowUpRight, Mail, MapPin, Phone, MessageCircle } from "lucide-react";
 import { InquiryForm } from "@/components/InquiryForm";
 import { PageHero } from "@/components/PageHero";
 import { hotelFacts } from "@/content/hotel-facts";
@@ -17,9 +17,9 @@ export default function ContactPage() {
     <main id="main-content">
       <PageHero
         eyebrow="Here when you need us"
-        title="Let’s start with"
-        italic="a conversation."
-        description="For room bookings, events, dining and practical stay questions, contact the hotel directly."
+        title="Contact"
+        italic="the hotel"
+        description="For room rates, sightseeing, dining or an event, speak to our team in Patrapada."
         image="/images/property/reception-arrival.jpg"
         compact
         cta={{ label: "Call the hotel", href: hotelFacts.phoneHref }}
@@ -32,9 +32,7 @@ export default function ContactPage() {
               Contact The Suncity
             </p>
             <h2>
-              Everything you need
-              <br />
-              <em>to reach us.</em>
+              Get in <em>touch</em>
             </h2>
             <div className="contact-methods">
               <a href={hotelFacts.phoneHref} data-track="call_click">
@@ -44,10 +42,42 @@ export default function ContactPage() {
                   {hotelFacts.phone.value}
                 </span>
               </a>
+              <a href={hotelFacts.reception.href}>
+                <Phone aria-hidden="true" />
+                <span>
+                  <small>Reception</small>
+                  {hotelFacts.reception.value}
+                </span>
+              </a>
+              <a href={hotelFacts.alternate.href}>
+                <Phone aria-hidden="true" />
+                <span>
+                  <small>Alternate mobile</small>
+                  {hotelFacts.alternate.value}
+                </span>
+              </a>
+              <a
+                href={hotelFacts.whatsappHref}
+                target="_blank"
+                rel="noreferrer"
+                data-track="whatsapp_click"
+              >
+                <MessageCircle aria-hidden="true" />
+                <span>
+                  <small>Message the hotel</small>WhatsApp enquiries
+                </span>
+              </a>
+              <a href={"mailto:" + hotelFacts.emails[1].value}>
+                <Mail aria-hidden="true" />
+                <span>
+                  <small>Management &amp; guest feedback</small>
+                  {hotelFacts.emails[1].value}
+                </span>
+              </a>
               <a href={`mailto:${hotelFacts.emails[0].value}`}>
                 <Mail aria-hidden="true" />
                 <span>
-                  <small>Email</small>
+                  <small>Reservations</small>
                   {hotelFacts.emails[0].value}
                 </span>
               </a>
@@ -66,7 +96,7 @@ export default function ContactPage() {
               </a>
             </div>
           </div>
-          <div>
+          <div id="enquiry">
             <InquiryForm />
             <p className="form-fallback">
               For time-sensitive requests, please call or email the hotel
@@ -76,12 +106,35 @@ export default function ContactPage() {
         </div>
       </section>
       <section className="contact-map">
-        <iframe
-          src={hotelFacts.mapEmbedUrl}
-          title="Map showing Hotel The Suncity, Patrapada"
-          loading="lazy"
-          referrerPolicy="no-referrer-when-downgrade"
-        />
+        <div className="container">
+          <h2>
+            Getting <em>here</em>
+          </h2>
+          <p>
+            Look for the hotel beside HDFC Bank, opposite Sani Mandir in
+            Patrapada.
+          </p>
+          <a
+            className="text-link"
+            href={hotelFacts.directionsUrl}
+            target="_blank"
+            rel="noreferrer"
+          >
+            Get directions <ArrowUpRight aria-hidden="true" />
+          </a>
+          <details>
+            <summary>
+              <MapPin aria-hidden="true" />
+              View the hotel on a map
+            </summary>
+            <iframe
+              src={hotelFacts.mapEmbedUrl}
+              title="Map showing Hotel The Suncity, Patrapada"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+            />
+          </details>
+        </div>
       </section>
     </main>
   );

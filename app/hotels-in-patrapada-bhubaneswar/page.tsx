@@ -22,7 +22,7 @@ const page: GrowthPage = {
   points: [
     {
       title: "Stay",
-      text: "Four established categories with live availability through SwiftBook.",
+      text: "Compare the four room categories and check rates for your dates.",
       href: "/rooms/",
     },
     {
@@ -44,7 +44,7 @@ const page: GrowthPage = {
     {
       question: "What room categories are listed?",
       answer:
-        "Double Executive, Double Premium, Double Superior and Non-AC rooms are the four categories retained from the hotel’s existing website.",
+        "We offer a Premium AC Room, Executive AC Room, Superior AC Room and Standard Non-AC Room.",
     },
     {
       question: "Can I host an event here?",

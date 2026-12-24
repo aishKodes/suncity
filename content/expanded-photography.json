@@ -1,0 +1,864 @@
+[
+  {
+    "id": "premium-restored",
+    "src": "/images/property-archive/premium-restored.jpg",
+    "alt": "Premium AC Room with floral artwork and a double bed",
+    "caption": "Premium AC Room / The original, in detail",
+    "width": 2560,
+    "height": 1707,
+    "category": "Rooms",
+    "roomCategory": "double-premium-rooms",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 100,
+    "source": "Owner-supplied original / 2R7A5328.jpg"
+  },
+  {
+    "id": "superior-restored",
+    "src": "/images/property-archive/superior-restored.jpg",
+    "alt": "Superior AC Room with wardrobe, double bed and glass side table",
+    "caption": "Superior AC Room / A clearer perspective",
+    "width": 2560,
+    "height": 1707,
+    "category": "Rooms",
+    "roomCategory": "double-superior-rooms",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 101,
+    "source": "Owner-supplied original / 2R7A5249.jpg"
+  },
+  {
+    "id": "executive-bathroom-restored",
+    "src": "/images/property-archive/executive-bathroom-restored.jpg",
+    "alt": "The established Executive bathroom with basin, mirror and patterned wall tiles",
+    "caption": "Executive room / Bathroom details",
+    "width": 2560,
+    "height": 1707,
+    "category": "Rooms",
+    "roomCategory": "suite-room",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 102,
+    "source": "Owner-supplied original / 2R7A5280.jpg"
+  },
+  {
+    "id": "emblem-restored",
+    "src": "/images/property-archive/emblem-restored.jpg",
+    "alt": "The metal sun emblem at reception, framed by greenery",
+    "caption": "The Suncity / A signature in bronze",
+    "width": 2560,
+    "height": 1707,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 103,
+    "source": "Owner-supplied original / 2R7A5203.jpg"
+  },
+  {
+    "id": "exterior-daylight",
+    "src": "/images/property-archive/exterior-daylight.jpg",
+    "alt": "Daytime exterior of Hotel The Suncity and its street entrance",
+    "caption": "The Suncity / Your Patrapada address",
+    "width": 1707,
+    "height": 2560,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 104,
+    "source": "Owner-supplied original / 2R7A5584.jpg"
+  },
+  {
+    "id": "brand-wall",
+    "src": "/images/property-archive/brand-wall.jpg",
+    "alt": "The Sun City wordmark and sun emblem mounted on a brick wall",
+    "caption": "A familiar name / The Suncity",
+    "width": 2560,
+    "height": 1707,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 105,
+    "source": "Owner-supplied original / 2R7A5560.jpg"
+  },
+  {
+    "id": "reception-daylight",
+    "src": "/images/property-archive/reception-daylight.jpg",
+    "alt": "Daylight behind the reception desk and lounge",
+    "caption": "The first conversation / Reception",
+    "width": 2560,
+    "height": 1707,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 106,
+    "source": "Owner-supplied original / 2R7A5169.jpg"
+  },
+  {
+    "id": "stairwell-daylight",
+    "src": "/images/property-archive/stairwell-daylight.jpg",
+    "alt": "The illuminated Buddha mural viewed beside the stairs",
+    "caption": "Between floors / Art and architecture",
+    "width": 2560,
+    "height": 1707,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 107,
+    "source": "Owner-supplied original / 2R7A5454.jpg"
+  },
+  {
+    "id": "banquet-evening",
+    "src": "/images/property-archive/banquet-evening.jpg",
+    "alt": "The banquet hall set with chairs and coloured event lighting",
+    "caption": "After daylight / An event arrangement",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 108,
+    "source": "Owner-supplied original / 2R7A5486.jpg"
+  },
+  {
+    "id": "banquet-lighting",
+    "src": "/images/property-archive/banquet-lighting.jpg",
+    "alt": "A long view of the event hall with coloured lights and chair seating",
+    "caption": "The room, transformed / Event lighting",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 109,
+    "source": "Owner-supplied original / 2R7A5488.jpg"
+  },
+  {
+    "id": "banquet-perspectives",
+    "src": "/images/property-archive/banquet-perspectives.jpg",
+    "alt": "Banquet seating and a timber-lined central aisle",
+    "caption": "Ways to gather / An event hall perspective",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 110,
+    "source": "Owner-supplied original / 2R7A5499.jpg"
+  },
+  {
+    "id": "event-hall-empty",
+    "src": "/images/property-archive/event-hall-empty.jpg",
+    "alt": "An open event hall with stone flooring and timber wall panels",
+    "caption": "Before your occasion / The open space",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 111,
+    "source": "Owner-supplied original / 2R7A5529.jpg"
+  },
+  {
+    "id": "room-arrival-angle",
+    "src": "/images/property-archive/room-arrival-angle.jpg",
+    "alt": "A double bed with swan towels and timber headboard seen from an angle",
+    "caption": "The room collection / A warm arrival",
+    "width": 2560,
+    "height": 1707,
+    "category": "Rooms",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 112,
+    "source": "Owner-supplied original / DSC_2363.JPEG"
+  },
+  {
+    "id": "room-soft-light",
+    "src": "/images/property-archive/room-soft-light.jpg",
+    "alt": "Soft ceiling lighting and a hotel double bed in a vertical composition",
+    "caption": "The room collection / Soft light",
+    "width": 1707,
+    "height": 2560,
+    "category": "Rooms",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 113,
+    "source": "Owner-supplied original / DSC_2367.JPEG"
+  },
+  {
+    "id": "room-corner-portrait",
+    "src": "/images/property-archive/room-corner-portrait.jpg",
+    "alt": "A double-bed room and wardrobe photographed vertically",
+    "caption": "The room collection / Another view",
+    "width": 1707,
+    "height": 2560,
+    "category": "Rooms",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 114,
+    "source": "Owner-supplied original / DSC_2369.JPEG"
+  },
+  {
+    "id": "executive-seating",
+    "src": "/images/property-archive/executive-seating.jpg",
+    "alt": "A chair and glass table in the visually matched Executive room",
+    "caption": "Executive room / A corner to yourself",
+    "width": 2560,
+    "height": 1707,
+    "category": "Rooms",
+    "roomCategory": "suite-room",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 115,
+    "source": "Owner-supplied original / DSC_2388.JPEG"
+  },
+  {
+    "id": "executive-wide-view",
+    "src": "/images/property-archive/executive-wide-view.jpg",
+    "alt": "Executive room bed, wardrobe and seating seen together",
+    "caption": "Executive room / Space to settle",
+    "width": 2560,
+    "height": 1707,
+    "category": "Rooms",
+    "roomCategory": "suite-room",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 116,
+    "source": "Owner-supplied original / DSC_2382.JPEG"
+  },
+  {
+    "id": "bathroom-portrait",
+    "src": "/images/property-archive/bathroom-portrait.jpg",
+    "alt": "A hotel bathroom photographed vertically with patterned tiles and basin",
+    "caption": "The room collection / Bathroom portrait",
+    "width": 1707,
+    "height": 2560,
+    "category": "Rooms",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 117,
+    "source": "Owner-supplied original / DSC_2391.JPEG"
+  },
+  {
+    "id": "room-mirror-detail",
+    "src": "/images/property-archive/room-mirror-detail.jpg",
+    "alt": "A room mirror and flowers beside a passage to the door",
+    "caption": "The room collection / A reflective detail",
+    "width": 1707,
+    "height": 2560,
+    "category": "Rooms",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 118,
+    "source": "Owner-supplied original / DSC_2401.JPEG"
+  },
+  {
+    "id": "executive-portrait-wide",
+    "src": "/images/property-archive/executive-portrait-wide.jpg",
+    "alt": "The Executive double bed and illuminated ceiling in a vertical view",
+    "caption": "Executive room / Light and timber",
+    "width": 1707,
+    "height": 2560,
+    "category": "Rooms",
+    "roomCategory": "suite-room",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 119,
+    "source": "Owner-supplied original / DSC_2400.JPEG"
+  },
+  {
+    "id": "artwork-study",
+    "src": "/images/property-archive/artwork-study.jpg",
+    "alt": "Framed landscape artwork with a picture light on a hotel wall",
+    "caption": "An eye for detail / Art along the way",
+    "width": 2560,
+    "height": 1707,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 120,
+    "source": "Owner-supplied original / DSC_2406.JPEG"
+  },
+  {
+    "id": "passage-evening",
+    "src": "/images/property-archive/passage-evening.jpg",
+    "alt": "A long timber-lined guest corridor under warm evening light",
+    "caption": "An unhurried passage / Hotel interiors",
+    "width": 1707,
+    "height": 2560,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 121,
+    "source": "Owner-supplied original / DSC_2408.JPEG"
+  },
+  {
+    "id": "banquet-doors",
+    "src": "/images/property-archive/banquet-doors.jpg",
+    "alt": "The signed entrance doors to the hotel banquet hall",
+    "caption": "An occasion begins / Banquet entrance",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 122,
+    "source": "Owner-supplied original / DSC_2412.JPEG"
+  },
+  {
+    "id": "event-stair-foyer",
+    "src": "/images/property-archive/event-stair-foyer.jpg",
+    "alt": "The event foyer and stairwell beside the banquet doors",
+    "caption": "Before the gathering / The event foyer",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 123,
+    "source": "Owner-supplied original / DSC_2414.JPEG"
+  },
+  {
+    "id": "event-open-floor",
+    "src": "/images/property-archive/event-open-floor.jpg",
+    "alt": "The event hall open floor with striped wall panels",
+    "caption": "An open canvas / Event space",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 124,
+    "source": "Owner-supplied original / DSC_2416.JPEG"
+  },
+  {
+    "id": "event-corner-view",
+    "src": "/images/property-archive/event-corner-view.jpg",
+    "alt": "An empty event hall with recessed lights and stone floors",
+    "caption": "Space for your plans / Event interiors",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 125,
+    "source": "Owner-supplied original / DSC_2421.JPEG"
+  },
+  {
+    "id": "event-long-view",
+    "src": "/images/property-archive/event-long-view.jpg",
+    "alt": "A long perspective through the event hall before setup",
+    "caption": "A sense of scale / The open hall",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 126,
+    "source": "Owner-supplied original / DSC_2424.JPEG"
+  },
+  {
+    "id": "banquet-table-setting",
+    "src": "/images/property-archive/banquet-table-setting.jpg",
+    "alt": "A banquet table with burgundy cloth, white chairs and folded napkins",
+    "caption": "A place at the table / Banquet details",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 127,
+    "source": "Owner-supplied original / DSC_2429.JPEG"
+  },
+  {
+    "id": "banquet-corner-tables",
+    "src": "/images/property-archive/banquet-corner-tables.jpg",
+    "alt": "Round banquet tables and white chair covers under patterned lights",
+    "caption": "People together / A banquet arrangement",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 128,
+    "source": "Owner-supplied original / DSC_2432.JPEG"
+  },
+  {
+    "id": "banquet-aisle",
+    "src": "/images/property-archive/banquet-aisle.jpg",
+    "alt": "A clear aisle into the banquet hall with round tables beyond",
+    "caption": "Make an entrance / The banquet hall",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 129,
+    "source": "Owner-supplied original / DSC_2438.JPEG"
+  },
+  {
+    "id": "banquet-lectern-view",
+    "src": "/images/property-archive/banquet-lectern-view.jpg",
+    "alt": "The event hall seen from beside the lectern and stage",
+    "caption": "Words and occasions / A view from the stage",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 130,
+    "source": "Owner-supplied original / DSC_2441.JPEG"
+  },
+  {
+    "id": "conference-front-view",
+    "src": "/images/property-archive/conference-front-view.jpg",
+    "alt": "Theatre-style rows of white chairs with blue sashes",
+    "caption": "A shared focus / Conference arrangement",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 131,
+    "source": "Owner-supplied original / DSC_2450.JPEG"
+  },
+  {
+    "id": "conference-mixed-arrangement",
+    "src": "/images/property-archive/conference-mixed-arrangement.jpg",
+    "alt": "Theatre chairs and round banquet tables arranged in the event hall",
+    "caption": "Different ways to meet / Event layouts",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 132,
+    "source": "Owner-supplied original / DSC_2452.JPEG"
+  },
+  {
+    "id": "event-stage-ceiling",
+    "src": "/images/property-archive/event-stage-ceiling.jpg",
+    "alt": "Patterned ceiling panels above the event stage and lectern",
+    "caption": "Above the occasion / Light and pattern",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 133,
+    "source": "Owner-supplied original / DSC_2454.JPEG"
+  },
+  {
+    "id": "conference-side-arrangement",
+    "src": "/images/property-archive/conference-side-arrangement.jpg",
+    "alt": "Theatre seating viewed from the front corner of the hall",
+    "caption": "Space for ideas / Seated event layout",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 134,
+    "source": "Owner-supplied original / DSC_2457.JPEG"
+  },
+  {
+    "id": "banquet-table-florals",
+    "src": "/images/property-archive/banquet-table-florals.jpg",
+    "alt": "Burgundy banquet table with glasses, napkins and a floral centrepiece",
+    "caption": "The small details / A table, ready",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 135,
+    "source": "Owner-supplied original / DSC_2458.JPEG"
+  },
+  {
+    "id": "banquet-hall-perspective",
+    "src": "/images/property-archive/banquet-hall-perspective.jpg",
+    "alt": "A broad arrangement of round tables across the hotel banquet hall",
+    "caption": "Room for everyone / Banquet perspectives",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 136,
+    "source": "Owner-supplied original / DSC_2464.JPEG"
+  },
+  {
+    "id": "reception-desk-wide",
+    "src": "/images/property-archive/reception-desk-wide.jpg",
+    "alt": "The hotel reception desk and geometric timber wall details",
+    "caption": "A warm welcome / The reception desk",
+    "width": 2560,
+    "height": 1707,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 137,
+    "source": "Owner-supplied original / DSC_2492.JPEG"
+  },
+  {
+    "id": "reception-ceiling",
+    "src": "/images/property-archive/reception-ceiling.jpg",
+    "alt": "The reception ceiling and geometric timber desk",
+    "caption": "Light, line and welcome / Reception",
+    "width": 2560,
+    "height": 1707,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 138,
+    "source": "Owner-supplied original / DSC_2494.JPEG"
+  },
+  {
+    "id": "corridor-light",
+    "src": "/images/property-archive/corridor-light.jpg",
+    "alt": "A bright guest corridor with timber panels and inset ceiling lighting",
+    "caption": "Follow the light / Guest corridors",
+    "width": 1707,
+    "height": 2560,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 139,
+    "source": "Owner-supplied original / DSC_2517.JPEG"
+  },
+  {
+    "id": "corridor-lounge-threshold",
+    "src": "/images/property-archive/corridor-lounge-threshold.jpg",
+    "alt": "A view from the guest passage into the window-side lounge",
+    "caption": "The space between / Corridor and lounge",
+    "width": 2560,
+    "height": 1707,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 140,
+    "source": "Owner-supplied original / DSC_2520.JPEG"
+  },
+  {
+    "id": "lounge-windows",
+    "src": "/images/property-archive/lounge-windows.jpg",
+    "alt": "Window-side lounge chairs and sofas at reception",
+    "caption": "Take your time / The reception lounge",
+    "width": 2560,
+    "height": 1707,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 141,
+    "source": "Owner-supplied original / DSC_2523.JPEG"
+  },
+  {
+    "id": "reception-lounge-sweep",
+    "src": "/images/property-archive/reception-lounge-sweep.jpg",
+    "alt": "A wide low view across the reception lounge and sun emblem",
+    "caption": "A sense of arrival / Reception and lounge",
+    "width": 2560,
+    "height": 1707,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 142,
+    "source": "Owner-supplied original / DSC_2525.JPEG"
+  },
+  {
+    "id": "reception-passage-art",
+    "src": "/images/property-archive/reception-passage-art.jpg",
+    "alt": "A reception-side passage with artwork, timber panels and clocks",
+    "caption": "The familiar details / Reception interiors",
+    "width": 2560,
+    "height": 1707,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 143,
+    "source": "Owner-supplied original / DSC_2528.JPEG"
+  },
+  {
+    "id": "reception-desk-angle",
+    "src": "/images/property-archive/reception-desk-angle.jpg",
+    "alt": "A closer angled view of the reception desk and sun emblem",
+    "caption": "The first welcome / Another perspective",
+    "width": 2560,
+    "height": 1707,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 144,
+    "source": "Owner-supplied original / DSC_2531.JPEG"
+  },
+  {
+    "id": "lounge-close-view",
+    "src": "/images/property-archive/lounge-close-view.jpg",
+    "alt": "Reception sofas, glass side tables and window-side seating",
+    "caption": "A quiet moment / Lounge seating",
+    "width": 2560,
+    "height": 1707,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 145,
+    "source": "Owner-supplied original / DSC_2537.JPEG"
+  },
+  {
+    "id": "reception-evening-wide",
+    "src": "/images/property-archive/reception-evening-wide.jpg",
+    "alt": "Reception and lounge windows under warm ceiling lights",
+    "caption": "Evening arrives / The hotel lounge",
+    "width": 2560,
+    "height": 1707,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 146,
+    "source": "Owner-supplied original / DSC_2539.JPEG"
+  },
+  {
+    "id": "corridor-entry",
+    "src": "/images/property-archive/corridor-entry.jpg",
+    "alt": "The entrance to a guest corridor from reception",
+    "caption": "On the way to your room / Hotel passages",
+    "width": 2560,
+    "height": 1707,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 147,
+    "source": "Owner-supplied original / DSC_2543.JPEG"
+  },
+  {
+    "id": "exterior-evening-wide",
+    "src": "/images/property-archive/exterior-evening-wide.jpg",
+    "alt": "The hotel façade with illuminated Sun City sign at dusk",
+    "caption": "The Suncity after dark / The exterior",
+    "width": 2560,
+    "height": 1707,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 148,
+    "source": "Owner-supplied original / DSC_2544 (2).JPEG"
+  },
+  {
+    "id": "exterior-evening-front",
+    "src": "/images/property-archive/exterior-evening-front.jpg",
+    "alt": "A front view of the illuminated hotel façade in evening light",
+    "caption": "An evening address / Patrapada",
+    "width": 2560,
+    "height": 1707,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 149,
+    "source": "Owner-supplied original / DSC_2548.JPEG"
+  },
+  {
+    "id": "reception-front-legacy",
+    "src": "/images/property-archive/reception-front-legacy.jpg",
+    "alt": "The hotel reception desk beneath its sun emblem",
+    "caption": "Reception / A welcome, straight ahead",
+    "width": 1000,
+    "height": 831,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 150,
+    "source": "https://hotelthesuncity.com/wp-content/uploads/2024/04/service.jpg"
+  },
+  {
+    "id": "banquet-evening-table",
+    "src": "/images/property-archive/banquet-evening-table.jpg",
+    "alt": "A round banquet table under coloured event lighting",
+    "caption": "An evening arrangement / The banquet hall",
+    "width": 1000,
+    "height": 667,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 151,
+    "source": "https://hotelthesuncity.com/wp-content/uploads/2024/04/ggallery2-1.jpg"
+  },
+  {
+    "id": "room-writing-desk",
+    "src": "/images/property-archive/room-writing-desk.jpg",
+    "alt": "A room writing desk and television photographed by the hotel",
+    "caption": "The room collection / A place to write",
+    "width": 1000,
+    "height": 667,
+    "category": "Rooms",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 152,
+    "source": "https://hotelthesuncity.com/wp-content/uploads/2024/04/gallery10.jpg"
+  },
+  {
+    "id": "room-portrait-legacy",
+    "src": "/images/property-archive/room-portrait-legacy.jpg",
+    "alt": "A vertical view of a double-bed room beneath a timber ceiling",
+    "caption": "The room collection / Another perspective",
+    "width": 463,
+    "height": 695,
+    "category": "Rooms",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 153,
+    "source": "https://hotelthesuncity.com/wp-content/uploads/2024/04/03.jpg"
+  },
+  {
+    "id": "corridor-legacy-portrait",
+    "src": "/images/property-archive/corridor-legacy-portrait.jpg",
+    "alt": "A long guest corridor with a patterned stone floor",
+    "caption": "Hotel interiors / Lines and light",
+    "width": 467,
+    "height": 700,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 154,
+    "source": "https://hotelthesuncity.com/wp-content/uploads/2024/04/hotel-sun-city.jpg"
+  },
+  {
+    "id": "reception-legacy-daylight",
+    "src": "/images/property-archive/reception-legacy-daylight.jpg",
+    "alt": "The reception desk and lounge photographed in daylight",
+    "caption": "The reception lounge / Daylight and warmth",
+    "width": 1900,
+    "height": 1267,
+    "category": "Hotel",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 155,
+    "source": "https://hotelthesuncity.com/wp-content/uploads/2024/04/slider-one.jpg"
+  },
+  {
+    "id": "non-ac-restored",
+    "src": "/images/property-archive/non-ac-restored.jpg",
+    "alt": "The Non-AC room with its red wardrobe, television and bed",
+    "caption": "Standard Non-AC Room / The complete original view",
+    "width": 721,
+    "height": 1600,
+    "category": "Rooms",
+    "roomCategory": "non-ac-rooms",
+    "focal": {
+      "x": 50,
+      "y": 50
+    },
+    "order": 156,
+    "source": "https://hotelthesuncity.com/wp-content/uploads/2024/05/non-ac-room.jpg"
+  }
+]

@@ -68,12 +68,12 @@ export function LocalHotelPage({ page }: { page: LocalPage }) {
           {
             question: `How far is the hotel from ${page.intent}?`,
             answer:
-              "Travel distance and time can change with route and traffic. Use the live map link on this page for a current journey estimate rather than relying on an old fixed-time claim.",
+              "Travel distance and time can change with route and traffic. Use the map on this page for a current journey estimate.",
           },
           {
             question: "What room options are available?",
             answer:
-              "The hotel website lists Double Executive, Double Premium, Double Superior and Non-AC room categories. Current availability and configuration appear through SwiftBook.",
+              "Choose a Premium AC Room, Executive AC Room, Superior AC Room or Standard Non-AC Room. Check your dates online or contact reservations.",
           },
           {
             question: "Can I call before booking?",

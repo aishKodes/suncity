@@ -11,7 +11,7 @@ export const metadata = pageMetadata({
   description:
     "Discover Hotel The Suncity, a Patrapada hotel for comfortable stays, weddings, celebrations, business gatherings and dining.",
   path: "/about-us/",
-  image: "/images/property/reception-arrival.jpg",
+  image: "/images/collection/reception-window-seating.webp",
 });
 
 export default function AboutPage() {
@@ -19,10 +19,10 @@ export default function AboutPage() {
     <main id="main-content">
       <PageHero
         eyebrow="Our story"
-        title="A place to arrive."
-        italic="A welcome to remember."
-        description="Rooms, shared moments and a sense of belonging, in Patrapada, Bhubaneswar."
-        image="/images/property/reception-arrival.jpg"
+        title="About"
+        italic="Hotel The Suncity"
+        description="A hotel in Patrapada for city visits, weddings and business stays in Bhubaneswar."
+        image="/images/collection/reception-window-seating.webp"
         cta={{ label: "Explore the rooms", href: "/rooms/" }}
       />
       <section className="split-story section">
@@ -33,22 +33,20 @@ export default function AboutPage() {
               Our story
             </p>
             <h2>
-              A hotel with room
-              <br />
-              <em>for real life.</em>
+              Welcome to <em>Patrapada</em>
             </h2>
           </div>
           <div className="prose-block">
             <p>
-              Hotel The Suncity is a long-standing hospitality address in
-              Patrapada, Bhubaneswar. Guests come to rest between appointments
-              and city visits; families come together for weddings and
-              milestones; teams gather for meetings and events.
+              In Patrapada, the sun above our front desk marks the start of a
+              stay. Take a seat beside the lounge windows while you make plans
+              for a morning at the Khandagiri caves or a day in Bhubaneswar’s
+              Old Town.
             </p>
             <p>
-              The hotel’s character is warm and practical: timber-rich
-              interiors, recognisable sun motifs, welcoming shared spaces and a
-              team guests can contact directly.
+              The same address brings families together for weddings and gives
+              visiting teams a place to meet. Look for the amber-lit mural
+              beside the staircase at the banquet entrance.
             </p>
           </div>
         </div>
@@ -58,7 +56,12 @@ export default function AboutPage() {
           <PhotoGallery
             layout="collage"
             label="The Suncity’s architectural details"
-            items={[photoById("corridor-portrait"), photoById("stairwell"), photoById("reception-desk"), photoById("exterior")]}
+            items={[
+              photoById("corridor-portrait"),
+              photoById("staircase-mural"),
+              photoById("banquet-arrival"),
+              photoById("exterior"),
+            ]}
           />
           <div>
             <p className="kicker kicker--light">

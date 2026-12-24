@@ -1,6 +1,6 @@
 import { chromium, webkit } from "@playwright/test";
 import assert from "node:assert/strict";
-import { writeFile } from "node:fs/promises";
+import { mkdir, writeFile } from "node:fs/promises";
 
 const origin = process.env.QA_BASE_URL || "http://localhost:3001";
 const report = { testedAt: new Date().toISOString(), checks: [], errors: [] };
@@ -56,7 +56,7 @@ for (const [engine, launcher, options] of [
         .locator(".room-showcase__information a.text-link")
         .first()
         .click();
-      await page.waitForURL("**/booking/suite-room/");
+      await page.waitForURL("**/booking/double-premium-rooms/");
       await page.locator(".room-gallery__primary").click();
       await page.getByRole("dialog").waitFor();
       await page.waitForTimeout(350);
@@ -70,15 +70,16 @@ for (const [engine, launcher, options] of [
         "hidden",
       );
       await page.goForward();
-      await page.waitForURL("**/booking/suite-room/");
+      await page.waitForURL("**/booking/double-premium-rooms/");
       assert.equal(await page.locator(".suncity-lightbox").count(), 0);
     });
   } finally {
     await browser.close();
   }
 }
+await mkdir("artifacts/manager-review", { recursive: true });
 await writeFile(
-  "artifacts/cinematic/navigation-lifecycle-report.json",
+  "artifacts/manager-review/navigation-lifecycle-report.json",
   JSON.stringify(report, null, 2) + "\n",
 );
 console.log(report);

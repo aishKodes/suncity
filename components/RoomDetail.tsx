@@ -12,7 +12,7 @@ import { JsonLd } from "./JsonLd";
 import { RoomGallery } from "./RoomGallery";
 import { photosFor } from "@/content/photography";
 import { StickyMobileCTA } from "./StickyMobileCTA";
-import { hotelFacts } from "@/content/hotel-facts";
+import { hotelFacts, whatsappLink } from "@/content/hotel-facts";
 import { rooms, type Room } from "@/content/site-content";
 
 export function RoomDetail({ room }: { room: Room }) {
@@ -81,19 +81,7 @@ export function RoomDetail({ room }: { room: Room }) {
           <div>
             <p className="kicker">Settle into your stay</p>
             <h2>
-              {room.slug === "non-ac-rooms" ? (
-                <>
-                  Simple comforts.
-                  <br />
-                  <em>Your city base.</em>
-                </>
-              ) : (
-                <>
-                  A door closes.
-                  <br />
-                  <em>The day slows.</em>
-                </>
-              )}
+              Inside the <em>{room.eyebrow} room</em>
             </h2>
             <p className="room-information__intro">{room.introduction}</p>
             <dl className="room-specifications">
@@ -112,69 +100,57 @@ export function RoomDetail({ room }: { room: Room }) {
                 <dd>{room.climate}</dd>
               </div>
               <div>
-                <dt>Guests & dimensions</dt>
-                <dd>Confirmed by reservations for your stay</dd>
+                <dt>Room tariff</dt>
+                <dd>{room.tariff}</dd>
               </div>
             </dl>
           </div>
           <aside className="room-reservation">
-            <p className="kicker">Make it your room</p>
+            <p className="kicker">Rates &amp; availability</p>
             <h3>
-              Plan your
-              <br />
-              <em>arrival.</em>
+              Book your <em>stay</em>
             </h3>
             <p>
-              {room.bookingName ? (
-                <>
-                  On SwiftBook, choose <strong>{room.bookingName}</strong> for
-                  your dates. Review the room and rate plan before confirming.
-                </>
-              ) : (
-                "For the Non-AC category, contact reservations to confirm current availability and the room configuration."
-              )}
+              Share your dates and guest count for a quote including taxes and
+              meal options.
             </p>
+            {(room.bookingName ||
+              hotelFacts.booking.provider === "BookingGenie") && (
+              <a
+                className="button button--dark"
+                href={hotelFacts.booking.url}
+                target="_blank"
+                rel="noreferrer"
+                data-track="book_click"
+                data-track-label={room.slug}
+              >
+                Book now <ArrowUpRight aria-hidden="true" />
+              </a>
+            )}
             <a
-              className="button button--dark"
-              href={
-                room.bookingName ? hotelFacts.booking.url : hotelFacts.phoneHref
-              }
-              target={room.bookingName ? "_blank" : undefined}
-              rel={room.bookingName ? "noreferrer" : undefined}
-              data-track={room.bookingName ? "book_click" : "call_click"}
-              data-track-label={room.slug}
+              className="text-link rate-enquiry"
+              href={whatsappLink(
+                "Hello Hotel The Suncity, please share the tariff and availability for the " +
+                  room.name +
+                  ".",
+              )}
+              target="_blank"
+              rel="noreferrer"
+              data-track="whatsapp_click"
             >
-              {room.bookingName
-                ? "Check live availability"
-                : "Enquire about this room"}{" "}
-              <ArrowUpRight aria-hidden="true" />
+              Ask for this rate on WhatsApp <ArrowUpRight aria-hidden="true" />
             </a>
-            <small>
-              {room.bookingName
-                ? "Opens the hotel’s booking partner. Select your category there; a room is reserved only after confirmation."
-                : "The reservations team will confirm the available category, rate and booking terms directly."}
-            </small>
+            {room.bookingName &&
+              hotelFacts.booking.provider === "SwiftBook" && (
+                <small>
+                  On SwiftBook, select {room.bookingName} for this room.
+                </small>
+              )}
             <a className="room-reservation__call" href={hotelFacts.phoneHref}>
               <Phone aria-hidden="true" />
               {hotelFacts.phone.value}
             </a>
           </aside>
-        </div>
-      </section>
-      <section className="room-photo-note">
-        <div className="container">
-          <p>{room.photoNote}</p>
-          {room.panorama && (
-            <a
-              className="text-link"
-              href={room.panorama.url}
-              target="_blank"
-              rel="noreferrer"
-            >
-              {room.panorama.label}
-              <ArrowUpRight aria-hidden="true" />
-            </a>
-          )}
         </div>
       </section>
       <section className="room-essentials section">
@@ -221,9 +197,10 @@ export function RoomDetail({ room }: { room: Room }) {
         items={[
           {
             question: "How do I reserve this room?",
-            answer: room.bookingName
-              ? `Open Check live availability and look for ${room.bookingName} on the hotel’s SwiftBook page. If the category is not shown for your dates, contact reservations. This website does not preselect a room in the booking engine.`
-              : "Call reservations to check the Non-AC category for your dates. The hotel will confirm the room, rate and booking process before you reserve.",
+            answer:
+              room.bookingName || hotelFacts.booking.provider === "BookingGenie"
+                ? "Choose Book now, select your dates and room, then check the total and cancellation terms before confirming. If your dates are unavailable, our reservations team can help."
+                : "Call or message reservations with your dates and guest count. The hotel will confirm the Standard Non-AC rate and availability.",
           },
           {
             question: "How many people can stay?",

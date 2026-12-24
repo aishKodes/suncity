@@ -2,11 +2,11 @@
 
 import Image, { getImageProps } from "next/image";
 import { IntentLink as Link } from "./IntentLink";
-import { ArrowDown, ArrowUpRight, Expand } from "lucide-react";
+import { ArrowDown, ArrowUpRight, Images } from "lucide-react";
 import type { CSSProperties } from "react";
-import { hotelFacts } from "@/content/hotel-facts";
+
 import { heroScenes } from "@/content/photography";
-import { SunMark } from "./BrandMark";
+
 import { CinematicControls } from "./CinematicControls";
 import { useCinematicPlayer } from "./useCinematicPlayer";
 import { usePhotoViewer } from "./GalleryProvider";
@@ -27,6 +27,21 @@ export function CinematicHero() {
   } = useCinematicPlayer(heroScenes.length);
   const { openGallery, prepareGallery } = usePhotoViewer();
   const current = heroScenes[state.index];
+  const opening = heroScenes[0].photo;
+  const openingDesktop = getImageProps({
+    src: opening.src,
+    alt: opening.alt,
+    width: opening.width,
+    height: opening.height,
+    sizes: "100vw",
+  }).props;
+  const openingMobile = getImageProps({
+    src: opening.src,
+    alt: opening.alt,
+    width: opening.width,
+    height: opening.height,
+    sizes: "max(100vw, 135svh)",
+  }).props;
   return (
     <section
       ref={root}
@@ -42,6 +57,24 @@ export function CinematicHero() {
       aria-label="The Suncity, in moments"
       {...gestureProps}
     >
+      <link
+        rel="preload"
+        as="image"
+        href={openingMobile.src}
+        imageSrcSet={openingMobile.srcSet}
+        imageSizes={openingMobile.sizes}
+        media="(max-width: 700px)"
+        fetchPriority="high"
+      />
+      <link
+        rel="preload"
+        as="image"
+        href={openingDesktop.src}
+        imageSrcSet={openingDesktop.srcSet}
+        imageSizes="100vw"
+        media="(min-width: 701px)"
+        fetchPriority="high"
+      />
       <div className="cinema__photographs" aria-hidden="true">
         {heroScenes.map(
           (scene, index) =>
@@ -53,16 +86,35 @@ export function CinematicHero() {
                 style={
                   {
                     "--photo-focus": `${scene.photo.focal.x}% ${scene.photo.focal.y}%`,
-                    "--photo-mobile-focus": scene.photo.mobileSrc ? "50% 50%" : `${(scene.photo.mobileFocal || scene.photo.focal).x}% ${(scene.photo.mobileFocal || scene.photo.focal).y}%`,
+                    "--photo-mobile-focus": scene.photo.mobileSrc
+                      ? "50% 50%"
+                      : `${(scene.photo.mobileFocal || scene.photo.focal).x}% ${(scene.photo.mobileFocal || scene.photo.focal).y}%`,
                   } as CSSProperties
                 }
               >
                 <picture>
-                  {scene.photo.mobileSrc && (
-                    <source media="(max-width: 700px)" sizes="100vw" srcSet={getImageProps({
-                      src: scene.photo.mobileSrc, alt: scene.photo.alt,
-                      width: 1200, height: 1600, sizes: "100vw",
-                    }).props.srcSet} />
+                  {index === 0 ? (
+                    <source
+                      media="(max-width: 700px)"
+                      sizes={openingMobile.sizes}
+                      srcSet={openingMobile.srcSet}
+                    />
+                  ) : (
+                    scene.photo.mobileSrc && (
+                      <source
+                        media="(max-width: 700px)"
+                        sizes="100vw"
+                        srcSet={
+                          getImageProps({
+                            src: scene.photo.mobileSrc,
+                            alt: scene.photo.alt,
+                            width: 1200,
+                            height: 1600,
+                            sizes: "100vw",
+                          }).props.srcSet
+                        }
+                      />
+                    )
                   )}
                   <Image
                     src={scene.photo.src}
@@ -88,44 +140,26 @@ export function CinematicHero() {
         )}
       </div>
       <div className="cinematic-hero__shade" />
-      <div className="cinematic-hero__location">
-        <SunMark />
-        <span>
-          Patrapada, Bhubaneswar
-          <br />
-          Odisha, India
-        </span>
-      </div>
-      <div
-        className="cinematic-hero__caption container"
-        aria-live={running ? "off" : "polite"}
-      >
-        <div key={current.photo.id} className="cinematic-hero__words">
-          <p className="kicker kicker--light">{current.label}</p>
+      <div className="cinematic-hero__caption container">
+        <div className="cinematic-hero__words">
+          <p className="kicker kicker--light">Bhubaneswar, Odisha</p>
           <h1>
-            {current.title}
-            <br />
-            <em>{current.italic}</em>
+            Hotel <em>The</em> Suncity
           </h1>
-          <p className="cinematic-hero__description">{current.description}</p>
+          <p className="cinematic-hero__description">
+            Stay in Patrapada, close to AIIMS and the caves of Khandagiri.
+          </p>
           <div className="cinematic-hero__actions">
-            <a
-              className="button button--light"
-              href={hotelFacts.booking.url}
-              target="_blank"
-              rel="noreferrer"
-              data-track="book_click"
-              data-track-label="cinematic-hero"
-            >
-              Reserve a stay <ArrowUpRight aria-hidden="true" />
-            </a>
-            <Link className="text-link" href={current.href}>
+            <Link className="hero-explore" href={current.href}>
               {current.action} <ArrowUpRight aria-hidden="true" />
             </Link>
           </div>
         </div>
       </div>
       <div className="cinematic-hero__bottom container">
+        <a className="hero-scroll" href="#stay" aria-label="Scroll to rooms">
+          <ArrowDown aria-hidden="true" />
+        </a>
         <CinematicControls
           labels={heroScenes.map((scene) => scene.photo.alt)}
           index={state.index}
@@ -140,6 +174,7 @@ export function CinematicHero() {
         />
         <div className="cinematic-hero__aside">
           <button
+            aria-label={"View " + current.label + " photo full screen"}
             type="button"
             onPointerEnter={prepareGallery}
             onFocus={prepareGallery}
@@ -154,11 +189,8 @@ export function CinematicHero() {
               )
             }
           >
-            <Expand aria-hidden="true" />A closer look
+            <Images aria-hidden="true" /> <span>{current.label}</span>
           </button>
-          <a href="#arrival">
-            Step inside <ArrowDown aria-hidden="true" />
-          </a>
         </div>
       </div>
       {state.pending !== null && (

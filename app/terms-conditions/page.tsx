@@ -22,7 +22,7 @@ export default function TermsPage() {
         {
           heading: "Rates and reservations",
           paragraphs: [
-            "Room rates and live availability are provided through SwiftBook. A booking is governed by the information, payment terms and confirmation shown during that booking process.",
+            "Room rates and live availability are shown on the booking page. A booking is governed by the information, payment terms and confirmation shown during that booking process.",
           ],
         },
         {

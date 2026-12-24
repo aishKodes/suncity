@@ -10,7 +10,7 @@ export const metadata = pageMetadata({
   description:
     "A guide to heritage, museums, science and cultural attractions to explore while staying at Hotel The Suncity in Patrapada.",
   path: "/near-by-tourists-attractions/",
-  image: "/images/originals/branding/sun-emblem.jpg",
+  image: "/images/property/reception-desk.jpg",
 });
 
 export default function AttractionsPage() {
@@ -21,7 +21,8 @@ export default function AttractionsPage() {
         title="A city worth"
         italic="stepping into."
         description="Use The Suncity as your Patrapada base for Bhubaneswar’s heritage, museums, culture and living city life."
-        image="/images/originals/branding/sun-emblem.jpg"
+        image="/images/property/reception-desk.jpg"
+        cta={{label:"Sightseeing & tour packages",href:"/sightseeing-tours/"}}
         compact
       />
       <section className="attractions section">
@@ -37,20 +38,48 @@ export default function AttractionsPage() {
               <em>New discoveries.</em>
             </h2>
             <p>
-              These are well-known city attractions rather than claims about
-              exact distance. Check live maps, opening hours and official
+              Explore the city, plan a coastal excursion or continue further
+              into Odisha. Check live maps, current opening hours and official
               visitor guidance before setting out.
             </p>
           </div>
           <div className="attractions__list">
-            {attractions.map((item, index) => (
-              <article key={item.name}>
-                <span>{String(index + 1).padStart(2, "0")}</span>
-                <div>
-                  <h3>{item.name}</h3>
-                  <p>{item.text}</p>
-                </div>
-              </article>
+            {[
+              "In and around Bhubaneswar",
+              "Coastal excursions",
+              "Further into Odisha",
+            ].map((group) => (
+              <section className="destination-group" key={group}>
+                <h2>{group}</h2>
+                <p className="destination-group__note">
+                  {group === "In and around Bhubaneswar"
+                    ? "Build your own city itinerary."
+                    : group === "Coastal excursions"
+                      ? "Plan a separate excursion; these destinations are outside the city."
+                      : "Longer journeys that call for additional travel planning."}
+                </p>
+                {attractions
+                  .filter((item) => item.group === group)
+                  .map((item) => (
+                    <article key={item.name}>
+                      <span>
+                        {String(attractions.indexOf(item) + 1).padStart(2, "0")}
+                      </span>
+                      <div>
+                        <h3>{item.name}</h3>
+                        <p>{item.text}</p>
+                        <a
+                          className="destination-map"
+                          href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(item.name + ", Odisha")}`}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          View on map <ArrowUpRight aria-hidden="true" />
+                        </a>
+                      </div>
+                    </article>
+                  ))}
+              </section>
             ))}
           </div>
         </div>

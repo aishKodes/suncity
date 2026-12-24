@@ -2,6 +2,8 @@
 
 import { FormEvent, useEffect, useRef, useState } from "react";
 import { ArrowUpRight } from "lucide-react";
+import { useHotelDate } from "./useHotelDate";
+import { useEnquiryDelivery } from "./EnquiryDelivery";
 import { hotelFacts } from "@/content/hotel-facts";
 
 type FormState = "idle" | "sending" | "success" | "error";
@@ -10,15 +12,8 @@ export function VenueQuoteForm() {
   const [state, setState] = useState<FormState>("idle");
   const [message, setMessage] = useState("");
   const startedAt = useRef<number | null>(null);
-  const [emailFallback, setEmailFallback] = useState("");
-  const [minDate] = useState(() =>
-    new Intl.DateTimeFormat("en-CA", {
-      timeZone: "Asia/Kolkata",
-      year: "numeric",
-      month: "2-digit",
-      day: "2-digit",
-    }).format(new Date()),
-  );
+  const delivery = useEnquiryDelivery();
+  const minDate = useHotelDate();
 
   useEffect(() => {
     startedAt.current = Date.now();
@@ -28,11 +23,20 @@ export function VenueQuoteForm() {
     event.preventDefault();
     setState("sending");
     setMessage("");
-    setEmailFallback("");
+    delivery.clear();
     window.dataLayer = window.dataLayer || [];
     window.dataLayer.push({ event: "venue_enquiry_submit" });
     const form = event.currentTarget;
     const payload = Object.fromEntries(new FormData(form));
+    const body = `Name: ${payload.name}\nPhone: ${payload.phone}\nEmail: ${payload.email}\nEvent: ${payload.eventType}\nGuests: ${payload.expectedGuests}\nDate: ${payload.preferredDate}\n\n${payload.message}`;
+    if (!delivery.online) {
+      setState("idle");
+      delivery.prepare(
+        payload.eventType + " enquiry — " + payload.preferredDate,
+        body,
+      );
+      return;
+    }
     try {
       const response = await fetch("/api/enquiries/", {
         method: "POST",
@@ -52,15 +56,15 @@ export function VenueQuoteForm() {
           ? error.message
           : "We could not send your enquiry. Please call or email us instead.",
       );
-      const body = `Name: ${payload.name}\nPhone: ${payload.phone}\nEmail: ${payload.email}\nEvent: ${payload.eventType}\nGuests: ${payload.expectedGuests}\nDate: ${payload.preferredDate}\n\n${payload.message}`;
-      setEmailFallback(
-        `mailto:${hotelFacts.emails[0].value}?subject=${encodeURIComponent(`${payload.eventType} enquiry — ${payload.preferredDate}`)}&body=${encodeURIComponent(body)}`,
+      delivery.prepare(
+        payload.eventType + " enquiry — " + payload.preferredDate,
+        body,
       );
     }
   };
 
   return (
-    <form className="quote-form" onSubmit={submit}>
+    <form className="quote-form" onSubmit={submit} onInput={delivery.clear}>
       <input
         className="honeypot"
         name="companyWebsite"
@@ -143,7 +147,11 @@ export function VenueQuoteForm() {
         className="button button--dark quote-form__submit"
         disabled={state === "sending"}
       >
-        {state === "sending" ? "Sending enquiry…" : "Request venue quote"}
+        {state === "sending"
+          ? "Sending enquiry…"
+          : delivery.online
+            ? "Request venue quote"
+            : "Prepare quote request"}
         <ArrowUpRight aria-hidden="true" />
       </button>
       {message && (
@@ -151,12 +159,7 @@ export function VenueQuoteForm() {
           {message}
         </p>
       )}
-      {emailFallback && (
-        <a className="text-link" href={emailFallback}>
-          Open this enquiry in your email app{" "}
-          <ArrowUpRight aria-hidden="true" />
-        </a>
-      )}
+      {delivery.choices}
       <p className="quote-form__fallback">
         Prefer to speak now?{" "}
         <a href={hotelFacts.phoneHref}>Call {hotelFacts.phone.value}</a> or{" "}

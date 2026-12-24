@@ -1,0 +1,122 @@
+[
+  {
+    "id": "reception-window-seating",
+    "src": "/images/collection/reception-window-seating.webp",
+    "alt": "Reception counter and lounge seating beside the tall corner windows",
+    "caption": "Reception / Evening by the windows",
+    "width": 2400,
+    "height": 1600,
+    "category": "Hotel",
+    "focal": {
+      "x": 47,
+      "y": 55
+    },
+    "order": 92,
+    "source": "Hotel management / DSC_2532.JPEG"
+  },
+  {
+    "id": "room-turned-down",
+    "src": "/images/collection/room-turned-down.webp",
+    "alt": "Fan-folded towels on the bed, with a kettle and desk beyond",
+    "caption": "Guest rooms / Folded linen",
+    "width": 2400,
+    "height": 1600,
+    "category": "Rooms",
+    "focal": {
+      "x": 68,
+      "y": 54
+    },
+    "order": 93,
+    "source": "Hotel management / DSC_2405.JPEG"
+  },
+  {
+    "id": "banquet-at-the-table",
+    "src": "/images/collection/banquet-at-the-table.webp",
+    "alt": "White chairs with burgundy sashes and a table beneath the patterned ceiling",
+    "caption": "Banquet hall / A table for the evening",
+    "width": 2400,
+    "height": 1600,
+    "category": "Gatherings",
+    "focal": {
+      "x": 50,
+      "y": 52
+    },
+    "order": 94,
+    "source": "Hotel management / DSC_2433.JPEG"
+  },
+  {
+    "id": "staircase-mural",
+    "src": "/images/collection/staircase-mural.webp",
+    "alt": "Amber light around the mural along the hotel staircase",
+    "caption": "Staircase / In amber light",
+    "width": 2400,
+    "height": 1600,
+    "category": "Hotel",
+    "focal": {
+      "x": 47,
+      "y": 51
+    },
+    "order": 95,
+    "source": "Hotel management / DSC_2410.JPEG"
+  },
+  {
+    "id": "conference-last-row",
+    "src": "/images/collection/conference-last-row.webp",
+    "alt": "Rows of blue-sashed chairs facing the conference presentation area",
+    "caption": "Conference hall / From the back row",
+    "width": 2400,
+    "height": 1600,
+    "category": "Gatherings",
+    "focal": {
+      "x": 56,
+      "y": 51
+    },
+    "order": 96,
+    "source": "Hotel management / DSC_2448.JPEG"
+  },
+  {
+    "id": "banquet-arrival",
+    "src": "/images/collection/banquet-arrival.webp",
+    "alt": "The banquet doors beside the stairs and the illuminated wall mural",
+    "caption": "Banquet hall / At the entrance",
+    "width": 2400,
+    "height": 1600,
+    "category": "Gatherings",
+    "focal": {
+      "x": 38,
+      "y": 49
+    },
+    "order": 97,
+    "source": "Hotel management / DSC_2415.JPEG"
+  },
+  {
+    "id": "banquet-dividing-mirror",
+    "src": "/images/collection/banquet-dividing-mirror.webp",
+    "alt": "Conference chairs and dinner tables arranged side by side in the event space",
+    "caption": "Event spaces / Two seating arrangements",
+    "width": 2400,
+    "height": 1600,
+    "category": "Gatherings",
+    "focal": {
+      "x": 46,
+      "y": 52
+    },
+    "order": 98,
+    "source": "Hotel management / DSC_2445.JPEG"
+  },
+  {
+    "id": "banquet-by-window",
+    "src": "/images/collection/banquet-by-window.webp",
+    "alt": "Banquet tables with burgundy linen next to a window",
+    "caption": "Banquet hall / Window tables",
+    "width": 2400,
+    "height": 1600,
+    "category": "Gatherings",
+    "focal": {
+      "x": 57,
+      "y": 53
+    },
+    "order": 99,
+    "source": "Hotel management / DSC_2431.JPEG"
+  }
+]

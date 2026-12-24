@@ -30,7 +30,7 @@ export function GrowthLanding({ page }: { page: GrowthPage }) {
             ? "/our-services/banquet-hall-bhubaneswar/#enquire"
             : "/rooms/",
         }}
-        note="Travel and hotel details should be checked against current maps and booking information before arrival."
+
       />
       <section className="split-story section">
         <div className="container split-story__grid">

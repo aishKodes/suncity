@@ -1,7 +1,33 @@
+// Use the complete property URL issued by BookingGenie, including its property ID.
+// Never construct a vendor endpoint or send dates to an undocumented API.
+const bookingGenieUrl = process.env.NEXT_PUBLIC_BOOKINGGENIE_URL?.trim();
+if (bookingGenieUrl) {
+  const url = new URL(bookingGenieUrl);
+  if (
+    url.protocol !== "https:" ||
+    url.username ||
+    url.password ||
+    (url.pathname === "/" && !url.search && !url.hash)
+  ) {
+    throw new Error(
+      "Set NEXT_PUBLIC_BOOKINGGENIE_URL to the hotel’s secure property booking link.",
+    );
+  }
+}
+const whatsapp =
+  process.env.NEXT_PUBLIC_HOTEL_WHATSAPP?.replace(/[^0-9]/g, "") ||
+  "919937829504";
+if (!/^[1-9][0-9]{7,14}$/.test(whatsapp))
+  throw new Error("Use an international WhatsApp number with country code.");
+export function whatsappLink(message: string) {
+  return "https://wa.me/" + whatsapp + "?text=" + encodeURIComponent(message);
+}
+
 export type SourcedValue<T> = {
   value: T;
   verified: boolean;
-  source: "existing-site" | "existing-site-photo" | "derived";
+  source:
+    "existing-site" | "existing-site-photo" | "derived" | "hotel-management";
   note?: string;
 };
 
@@ -10,10 +36,9 @@ export const hotelFacts = {
   strapline: "The art of arriving.",
   address: {
     value:
-      "Besides HDFC Bank, in front of Sani Mandir, Patrapada, Bhubaneswar, Odisha 751019",
+      "Beside HDFC Bank, NH-5, opposite Sani Mandir, Patrapada, Bhubaneswar, Odisha 751019",
     verified: true,
-    source: "existing-site",
-    note: "Road designation omitted because the live contact page says NH-5 while the footer and map say NH-16.",
+    source: "hotel-management",
   } satisfies SourcedValue<string>,
   phone: {
     value: "+91 99378 29504",
@@ -21,13 +46,11 @@ export const hotelFacts = {
     source: "existing-site",
   } satisfies SourcedValue<string>,
   phoneHref: "tel:+919937829504",
-  whatsapp: {
-    value: "+91 99378 29504",
-    verified: false,
-    source: "derived",
-    note: "The live site exposes a WhatsApp action treatment but no durable wa.me URL was found. Confirm ownership before launch.",
-  } satisfies SourcedValue<string>,
-  whatsappHref: "https://wa.me/919937829504",
+  reception: { value: "+91 674 247 0355", href: "tel:+916742470355" },
+  alternate: { value: "+91 98232 59841", href: "tel:+919823259841" },
+  whatsappHref: whatsappLink(
+    "Hello Hotel The Suncity, I would like to make an enquiry.",
+  ),
   emails: [
     {
       value: "reservationhotelsuncity@gmail.com",
@@ -41,8 +64,10 @@ export const hotelFacts = {
     },
   ] satisfies SourcedValue<string>[],
   booking: {
-    provider: "SwiftBook",
-    url: "https://www.swiftbook.io/inst/#home?propertyId=542NTxZzw7UwD5UPzfqsH1n1KziMEpuaE0OTg=&JDRN=Y",
+    provider: bookingGenieUrl ? "BookingGenie" : "SwiftBook",
+    url:
+      bookingGenieUrl ||
+      "https://www.swiftbook.io/inst/#home?propertyId=542NTxZzw7UwD5UPzfqsH1n1KziMEpuaE0OTg=&JDRN=Y",
     parameterSupportVerified: false,
   },
   directionsUrl:
@@ -51,30 +76,30 @@ export const hotelFacts = {
     "https://maps.google.com/maps?q=Hotel%20The%20Suncity%20Patrapada%20Bhubaneswar%20Odisha%20751019&t=m&z=15&output=embed&iwloc=near",
   rooms: {
     executive: {
-      name: "Double Executive Room",
+      name: "Executive AC Room",
       legacyUrl: "/booking/suite-room/",
       size: null,
       occupancy: null,
       bed: "Double bed",
       verified: false,
-      note: "Room name comes from the live page; size and occupancy are deliberately withheld because legacy values conflict.",
+      note: "Management confirmed the category. Size and occupancy require confirmation.",
     },
     premium: {
-      name: "Double Premium Room",
+      name: "Premium AC Room",
       legacyUrl: "/booking/double-premium-rooms/",
       size: null,
       occupancy: null,
       verified: false,
     },
     superior: {
-      name: "Double Superior Room",
+      name: "Superior AC Room",
       legacyUrl: "/booking/double-superior-rooms/",
       size: null,
       occupancy: null,
       verified: false,
     },
     nonAc: {
-      name: "Non-AC Room",
+      name: "Standard Non-AC Room",
       legacyUrl: "/booking/non-ac-rooms/",
       size: null,
       occupancy: null,

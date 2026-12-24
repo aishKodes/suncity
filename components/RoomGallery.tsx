@@ -1,8 +1,9 @@
 "use client";
 
 import Image from "next/image";
-import { Expand } from "lucide-react";
-import { useState } from "react";
+import { ArrowLeft, ArrowRight, Expand } from "lucide-react";
+import useEmblaCarousel from "embla-carousel-react";
+import { useCarouselSelection } from "./useCarouselSelection";
 import type { HotelPhoto } from "@/content/photography";
 import { PhotoButton } from "./PhotoButton";
 import { usePhotoViewer } from "./GalleryProvider";
@@ -14,7 +15,12 @@ export function RoomGallery({
   items: HotelPhoto[];
   title: string;
 }) {
-  const [selected, setSelected] = useState(0);
+  const [viewport, api] = useEmblaCarousel({
+    loop: items.length > 1,
+    duration: 32,
+    breakpoints: { "(prefers-reduced-motion: reduce)": { duration: 0 } },
+  });
+  const selected = useCarouselSelection(api);
   const { openGallery, prepareGallery } = usePhotoViewer();
   const primary = items[selected];
   return (
@@ -23,17 +29,49 @@ export function RoomGallery({
       data-selected-photo={selected}
     >
       <div className="room-gallery__mosaic">
-        <PhotoButton
-          className="room-gallery__primary"
-          photo={primary}
-          items={items}
-          index={selected}
-          priority
-          sizes={
-            primary.width < 600 ? "600px" : "(max-width: 700px) 100vw, 70vw"
-          }
-          title={title}
-        />
+        <div
+          className="room-gallery__slider"
+          ref={viewport}
+          role="region"
+          aria-label={`${title} photo previews`}
+          aria-roledescription="carousel"
+          tabIndex={0}
+          onKeyDown={(event) => {
+            if (event.target !== event.currentTarget) return;
+            if (event.key === "ArrowRight") {
+              event.preventDefault();
+              api?.scrollNext();
+            }
+            if (event.key === "ArrowLeft") {
+              event.preventDefault();
+              api?.scrollPrev();
+            }
+          }}
+        >
+          <div className="room-gallery__track">
+            {items.map((photo, index) => (
+              <div
+                className="room-gallery__slide"
+                key={photo.id}
+                inert={index !== selected}
+              >
+                <PhotoButton
+                  className={
+                    index === selected
+                      ? "room-gallery__primary"
+                      : "room-gallery__slide-photo"
+                  }
+                  photo={photo}
+                  items={items}
+                  index={index}
+                  priority={index === 0}
+                  sizes="(max-width: 700px) 100vw, 70vw"
+                  title={title}
+                />
+              </div>
+            ))}
+          </div>
+        </div>
         {items
           .filter((_, index) => index !== selected)
           .slice(0, 2)
@@ -49,6 +87,29 @@ export function RoomGallery({
             />
           ))}
       </div>
+      {items.length > 1 && (
+        <div className="room-gallery__inline-controls container">
+          <span>Drag or swipe for another perspective</span>
+          <div>
+            <button
+              className="circle-control"
+              type="button"
+              aria-label="Previous room photograph"
+              onClick={() => api?.scrollPrev()}
+            >
+              <ArrowLeft aria-hidden="true" />
+            </button>
+            <button
+              className="circle-control"
+              type="button"
+              aria-label="Next room photograph"
+              onClick={() => api?.scrollNext()}
+            >
+              <ArrowRight aria-hidden="true" />
+            </button>
+          </div>
+        </div>
+      )}
       <div className="room-gallery__bar container">
         <div
           className="room-gallery__thumbnails"
@@ -61,7 +122,7 @@ export function RoomGallery({
               type="button"
               aria-label={`Preview ${photo.alt}`}
               aria-pressed={selected === index}
-              onClick={() => setSelected(index)}
+              onClick={() => api?.scrollTo(index)}
             >
               <Image
                 src={photo.src}
@@ -91,7 +152,7 @@ export function RoomGallery({
           }
         >
           <Expand aria-hidden="true" />
-          View all photographs
+          {items.length === 1 ? "View full screen" : "View all photographs"}
         </button>
       </div>
     </div>

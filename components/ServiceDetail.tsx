@@ -55,15 +55,12 @@ export function ServiceDetail({ service }: { service: Service }) {
               <div className="dining-opening__copy">
                 <p className="kicker">The Suncity / Dining</p>
                 <h1>
-                  A table.
-                  <br />A conversation.
-                  <br />
-                  <em>A little time.</em>
+                  Dining at<br /><em>The Suncity</em>
                 </h1>
                 <p>
-                  Brothers Dhaba Restaurant
+                  Restaurant at Hotel The Suncity
                   <br />
-                  The pleasure of eating together, at The Suncity.
+                  Call for today’s menu, mealtimes and group reservations.
                 </p>
                 <a className="button button--dark" href={hotelFacts.phoneHref}>
                   Enquire about dining <ArrowUpRight aria-hidden="true" />
@@ -72,7 +69,7 @@ export function ServiceDetail({ service }: { service: Service }) {
               <div className="dining-chapter__art" aria-hidden="true">
                 <div className="dining-chapter__plate">
                   <SunMark />
-                  <span>BROTHERS DHABA</span>
+                  <span>THE SUNCITY</span>
                 </div>
                 <span className="dining-chapter__art-caption">
                   GATHER AROUND THE TABLE
@@ -91,7 +88,7 @@ export function ServiceDetail({ service }: { service: Service }) {
                 </h2>
               </div>
               <div>
-                <h3>Brothers Dhaba.</h3>
+                <h3>Dining at the hotel.</h3>
                 <p>{service.introduction}</p>
                 <div className="dining-details__rows">
                   <div>

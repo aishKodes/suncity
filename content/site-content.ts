@@ -10,96 +10,97 @@ export type Room = {
   features: string[];
   climate: string;
   bed: string;
-  photoNote: string;
+  tariff: string;
   bookingName?: string;
   imageNote?: string;
   panorama?: { url: string; label: string };
 };
 
-// Category photographs are taken from the matching legacy page, never borrowed
-// from another category. Unknown numerical specifications remain null in hotel-facts.
+// Preserve established URLs while displaying management's four room categories.
 export const rooms: Room[] = [
   {
-    slug: "suite-room",
-    bookingName: "Executive Double Room",
-    name: "Double Executive Room",
-    href: "/booking/suite-room/",
-    eyebrow: "Space to settle in",
+    slug: "double-premium-rooms",
+    name: "Premium AC Room",
+    bookingName: "Premium Double Room",
+    href: "/booking/double-premium-rooms/",
+    eyebrow: "Premium",
     summary:
-      "Warm timber, a double bed and a writing desk beside the window. A comfortable pause between days in the city.",
+      "A double bed, reading lights on either side and a timber headboard give the room a cosy feel after a day in the city.",
     introduction:
-      "A window brings daylight across the timber headboard and warm-toned furnishings. There is a writing desk for the last email of the day and a double bed to return to afterwards. The original hotel photographs show the room and its bathroom, so you can take a closer look before you enquire.",
+      "Settle into a cool room after exploring Bhubaneswar. Twin bedside lights let one guest read while the other rests, and a broad headboard frames the double bed.",
+    image: "/images/property-archive/premium-restored.jpg",
+    gallery: [
+      "/images/property-archive/premium-restored.jpg",
+      "/images/rooms/premium-bed.webp",
+    ],
+    features: [
+      "Bedside lighting",
+      "Guest Wi-Fi",
+      "Housekeeping",
+      "Room service",
+    ],
+    climate: "Air-conditioned",
+    bed: "Double bed",
+    tariff: "Select your dates for the nightly Premium rate and meal options.",
+  },
+  {
+    slug: "suite-room",
+    name: "Executive AC Room",
+    bookingName: "Executive Double Room",
+    href: "/booking/suite-room/",
+    eyebrow: "Executive",
+    summary:
+      "Work by the window, put your bags away in the wardrobe and unwind in a room with a double bed and a private bathroom.",
+    introduction:
+      "A writing desk by the window gives you space to work between appointments. The wardrobe and separate seating area come in handy on longer visits to Patrapada.",
     image: "/images/property/executive.jpg",
     gallery: [
       "/images/property/executive.jpg",
-      "/images/property/executive-perspective.jpg",
+      "/images/property-archive/executive-wide-view.jpg",
       "/images/property/executive-portrait.jpg",
       "/images/property/executive-desk.jpg",
-      "/images/originals/bathrooms/double-executive-bathroom.jpg",
+      "/images/property-archive/executive-seating.jpg",
+      "/images/property-archive/executive-portrait-wide.jpg",
     ],
-    features: ["Double bed", "Writing desk", "Private bathroom", "Daylight"],
+    features: ["Writing desk", "Wardrobe", "Guest Wi-Fi", "Private bathroom"],
     climate: "Air-conditioned",
-    bed: "Double bed pictured",
-    photoNote:
-      "Explore the Executive room and its bathroom. Room layouts may vary; confirm your allocated room with reservations.",
-  },
-  {
-    slug: "double-premium-rooms",
-    bookingName: "Premium Double Room",
-    name: "Double Premium Room",
-    href: "/booking/double-premium-rooms/",
-    eyebrow: "Rest, in warm tones",
-    summary:
-      "A double bed framed by timber and soft bedside light. An established category for your Bhubaneswar stay.",
-    introduction:
-      "The Premium room photograph shows a double bed, a timber headboard and bedside lighting, with the hotel’s familiar cream and walnut palette. Ask the reservations team to match the current configuration to your stay, whether you are travelling alone or together.",
-    image: "/images/originals/rooms/double-premium-main.jpg",
-    gallery: ["/images/originals/rooms/double-premium-main.jpg"],
-    features: ["Double bed", "Bedside lighting", "Timber furnishings"],
-    climate: "Confirm with reservations",
-    bed: "Double bed pictured",
-    photoNote:
-      "Original photograph from the hotel’s Double Premium page. Further views are available on request.",
+    bed: "Double bed",
+    tariff: "Check the Executive rate for your dates and number of guests.",
   },
   {
     slug: "double-superior-rooms",
+    name: "Superior AC Room",
     bookingName: "Superior Double Room",
-    name: "Double Superior Room",
     href: "/booking/double-superior-rooms/",
-    eyebrow: "A quiet return",
+    eyebrow: "Superior",
     summary:
-      "A double bed, warm finishes and a place for your belongings. A straightforward base in Patrapada.",
+      "A compact air-conditioned room with a double bed, a wardrobe and a spot to sit down with a cup of tea.",
     introduction:
-      "The Superior room pairs a double bed with a wardrobe and a compact writing surface. Its original photographs show the layout from two angles. Air conditioning is visible in the room; ask reservations about the current rate, guest allowance and inclusions for your dates.",
-    image: "/images/originals/rooms/double-superior-main.jpg",
-    gallery: [
-      "/images/originals/rooms/double-superior-main.jpg",
-      "/images/originals/rooms/double-superior-alt.jpg",
-    ],
-    features: ["Double bed", "Wardrobe", "Writing surface", "Air conditioning"],
+      "Unpack in the tall wardrobe and make yourself at home. A chair and side table sit beside the bed, with reading lights within easy reach at night.",
+    image: "/images/property-archive/superior-restored.jpg",
+    gallery: ["/images/property-archive/superior-restored.jpg"],
+    features: ["Wardrobe", "Side table", "Guest Wi-Fi", "Housekeeping"],
     climate: "Air-conditioned",
-    bed: "Double bed pictured",
-    photoNote: "Superior room photographs from the matching hotel room page.",
+    bed: "Double bed",
+    tariff:
+      "Choose your dates to see the Superior tariff and available rate plans.",
   },
   {
     slug: "non-ac-rooms",
-    name: "Non-AC Room",
+    name: "Standard Non-AC Room",
     href: "/booking/non-ac-rooms/",
-    eyebrow: "Keep things simple",
+    eyebrow: "Standard",
     summary:
-      "The essentials of a private stay, without air conditioning. Speak with the hotel about the room that suits you.",
+      "A private room with a ceiling fan, a double bed and a small seating area by the window.",
     introduction:
-      "The hotel’s Non-AC category offers a simple alternative for guests who do not require air conditioning. The photographs come from the hotel’s dedicated Non-AC page. Speak with the team about bedding, bathroom arrangements and suitability for your visit before reserving.",
-    image: "/images/originals/rooms/non-ac-main.jpg",
-    gallery: [
-      "/images/originals/rooms/non-ac-main.jpg",
-      "/images/originals/rooms/non-ac-alt.jpg",
-    ],
-    features: ["Private room", "Bed and linen", "No air conditioning"],
+      "For guests who prefer a fan to air conditioning, the Standard room has a ceiling fan, a wall-mounted TV and a pair of chairs by the window. Ask reservations about availability for your travel dates.",
+    image: "/images/rooms/standard-non-ac.webp",
+    gallery: ["/images/rooms/standard-non-ac.webp"],
+    features: ["Ceiling fan", "Television", "Seating area", "Housekeeping"],
     climate: "Non-air-conditioned",
-    bed: "Confirm bed configuration",
-    photoNote:
-      "Original Non-AC photographs. Room layouts may vary; confirm the allocated room with the hotel.",
+    bed: "Double bed",
+    tariff:
+      "Request the Standard Non-AC nightly rate directly from reservations.",
   },
 ];
 
@@ -126,11 +127,13 @@ export const services: Service[] = [
     summary:
       "A place for the ceremony, the family and everything the day means to you.",
     introduction:
-      "Bring your wedding plans to the hotel’s events team. The Marriage Mandap is an established part of The Suncity’s offering, alongside banquet spaces and guest rooms. Share your rituals, dates and guest list to begin shaping the occasion together.",
-    image: "/images/property/banquet-seating.jpg",
+      "Bring your wedding plans to the hotel’s events team. Plan the ceremony, reception and accommodation together at one address. Share your rituals, dates and guest list to begin shaping the occasion together.",
+    image: "/images/property-archive/banquet-aisle.jpg",
     gallery: [
-      "/images/property/banquet-seating.jpg",
-      "/images/property/banquet.jpg",
+      "/images/property-archive/banquet-aisle.jpg",
+      "/images/collection/banquet-at-the-table.webp",
+      "/images/collection/banquet-arrival.webp",
+      "/images/property-archive/banquet-hall-perspective.jpg",
     ],
     highlights: ["Wedding ceremonies", "Family occasions", "Venue planning"],
     audience: "For ceremonies and the gatherings around them.",
@@ -146,13 +149,15 @@ export const services: Service[] = [
       "Receptions, milestones and evenings that bring everyone together.",
     introduction:
       "Timber-lined ceilings, patterned light and an open floor give the banquet hall its character. The hotel’s photographs show different seating arrangements. Discuss your guest list and the flow of the day with the events team to find the right configuration.",
-    image: "/images/property/banquet.jpg",
+    image: "/images/property-archive/banquet-hall-perspective.jpg",
     gallery: [
-      "/images/property/banquet.jpg",
-      "/images/property/banquet-tables.jpg",
-      "/images/property/banquet-seating.jpg",
-      "/images/property/banquet-ceiling.jpg",
-      "/images/property/banquet-table-detail.jpg",
+      "/images/property-archive/banquet-hall-perspective.jpg",
+      "/images/property-archive/banquet-corner-tables.jpg",
+      "/images/property-archive/banquet-aisle.jpg",
+      "/images/property-archive/banquet-lectern-view.jpg",
+      "/images/collection/banquet-dividing-mirror.webp",
+      "/images/collection/banquet-arrival.webp",
+      "/images/property-archive/banquet-table-florals.jpg",
       "/images/property/event-stage.jpg",
     ],
     highlights: [
@@ -170,11 +175,12 @@ export const services: Service[] = [
     summary:
       "Space for presentations, shared ideas and time together away from the everyday.",
     introduction:
-      "The conference hall is one of the hotel’s established spaces for business gatherings. Start with the purpose of your event: a presentation, seminar, workshop or company meeting. The team can discuss a layout and quote around your requirements.",
+      "Plan a presentation, seminar, workshop or company meeting in the conference hall. The team can discuss a layout and quote around your requirements.",
     image: "/images/property/conference.jpg",
     gallery: [
       "/images/property/conference.jpg",
       "/images/property/conference-perspective.jpg",
+      "/images/collection/conference-last-row.webp",
       "/images/property/event-stage.jpg",
     ],
     highlights: ["Conferences", "Seminars", "Company gatherings"],
@@ -189,15 +195,17 @@ export const services: Service[] = [
       "Birthdays, anniversaries and a good reason to bring your favourite people together.",
     introduction:
       "A dedicated party hall gives your occasion a place of its own. Share the date, approximate guest count and kind of gathering you have in mind. The hotel can talk through seating, timing and available arrangements.",
-    image: "/images/property/banquet-tables.jpg",
+    image: "/images/property-archive/banquet-corner-tables.jpg",
     gallery: [
-      "/images/property/banquet-tables.jpg",
-      "/images/property/banquet-table-detail.jpg",
-      "/images/property/banquet-seating.jpg",
+      "/images/property-archive/banquet-corner-tables.jpg",
+      "/images/property-archive/banquet-table-florals.jpg",
+      "/images/collection/banquet-by-window.webp",
+      "/images/property-archive/banquet-aisle.jpg",
     ],
     highlights: ["Birthdays", "Anniversaries", "Family gatherings"],
     audience: "For personal milestones and private celebrations.",
-    imageNote: "The hotel’s event spaces, photographed with banquet arrangements. Confirm the specific hall and layout with the team.",
+    imageNote:
+      "The hotel’s event spaces, photographed with banquet arrangements. Confirm the specific hall and layout with the team.",
   },
   {
     slug: "meeting-rooms",
@@ -217,14 +225,14 @@ export const services: Service[] = [
   },
   {
     slug: "restaurant",
-    name: "Brothers Dhaba Restaurant",
+    name: "Restaurant",
     href: "/our-services/restaurant/",
     eyebrow: "The pleasure of a shared table",
     summary:
       "A meal, a conversation, a little time together. Dining at The Suncity.",
     introduction:
-      "Brothers Dhaba is the restaurant named by the hotel. Whether you are staying with us or planning a meal with family, contact the team for the current menu, service times and table availability.",
-    image: "/images/originals/branding/sun-emblem.jpg",
+      "Visit the restaurant at Hotel The Suncity. Whether you are staying with us or planning a meal with family, contact the team for the current menu, service times and table availability.",
+    image: "/images/property/reception-desk.jpg",
     gallery: [],
     highlights: [
       "Restaurant enquiries",
@@ -238,6 +246,22 @@ export const services: Service[] = [
 
 export const guestServices = [
   {
+    title: "Guest Wi-Fi",
+    text: "Ask reception for the guest Wi-Fi network and access details.",
+  },
+  {
+    title: "Airport transfers",
+    text: "Enquire in advance about paid airport pickup and drop-off. Share your flight details to confirm arrangements and charges.",
+  },
+  {
+    title: "Newspapers",
+    text: "Ask reception about newspaper availability during your stay.",
+  },
+  {
+    title: "Safe-deposit assistance",
+    text: "Ask the team about current safe-deposit facilities and arrangements for valuables.",
+  },
+  {
     title: "Room service",
     text: "Ask the hotel team about current in-room dining hours and availability.",
   },
@@ -247,7 +271,7 @@ export const guestServices = [
   },
   {
     title: "Guest security",
-    text: "The existing hotel website lists on-site security support.",
+    text: "Speak to reception for security assistance during your stay.",
   },
   {
     title: "Parking",
@@ -255,7 +279,7 @@ export const guestServices = [
   },
   {
     title: "Laundry assistance",
-    text: "Laundry is listed by the hotel; timings and charges should be confirmed.",
+    text: "Contact reception for laundry collection times, turnaround and charges.",
   },
   {
     title: "Local assistance",
@@ -266,27 +290,103 @@ export const guestServices = [
 export const attractions = [
   {
     name: "Khandagiri & Udayagiri Caves",
-    text: "Historic rock-cut caves that form one of Bhubaneswar’s best-known heritage visits.",
+    text: "Rock-cut caves and a distinctive heritage landscape on the Bhubaneswar trail.",
+    group: "In and around Bhubaneswar",
   },
   {
     name: "Odisha State Museum",
-    text: "Collections spanning archaeology, art, manuscripts and the cultural history of Odisha.",
+    text: "Archaeology, manuscripts, art and collections that introduce the history of Odisha.",
+    group: "In and around Bhubaneswar",
   },
   {
     name: "Museum of Tribal Arts & Artefacts",
-    text: "An introduction to the material culture and traditions of Odisha’s tribal communities.",
+    text: "Explore objects, craft and material culture associated with Odisha’s tribal communities.",
+    group: "In and around Bhubaneswar",
   },
   {
     name: "Pathani Samanta Planetarium",
-    text: "A city institution centred on astronomy and public science education.",
+    text: "A stop for astronomy and public science education in the city.",
+    group: "In and around Bhubaneswar",
+  },
+  {
+    name: "Odisha Modern Art Gallery",
+    text: "A place to explore contemporary art. Confirm current exhibitions before visiting.",
+    group: "In and around Bhubaneswar",
+  },
+  {
+    name: "Ekamra Haat",
+    text: "Browse crafts, handlooms and local artistic traditions in Bhubaneswar.",
+    group: "In and around Bhubaneswar",
   },
   {
     name: "Dhauli Shanti Stupa",
-    text: "A peaceful landmark connected with the history of Kalinga and Emperor Ashoka.",
+    text: "A peaceful landmark on a heritage journey through the Bhubaneswar area.",
+    group: "In and around Bhubaneswar",
   },
   {
-    name: "Bhubaneswar’s temple district",
-    text: "Explore the architectural legacy that gives the capital its Temple City identity.",
+    name: "Lingaraj Temple",
+    text: "A major living temple in Bhubaneswar’s Old Town. Check visitor access rules before arrival.",
+    group: "In and around Bhubaneswar",
+  },
+  {
+    name: "Mukteswar Temple",
+    text: "A finely detailed temple on the city’s architectural heritage trail.",
+    group: "In and around Bhubaneswar",
+  },
+  {
+    name: "Rajarani Temple",
+    text: "An atmospheric stop for Odisha’s temple architecture and stone craftsmanship.",
+    group: "In and around Bhubaneswar",
+  },
+  {
+    name: "Nandankanan Zoological Park",
+    text: "A separate outing for wildlife and nature. Check current tickets, opening days and visitor guidance.",
+    group: "In and around Bhubaneswar",
+  },
+  {
+    name: "Jagannath Temple, Puri",
+    text: "A major pilgrimage destination in Puri. Plan travel separately and check temple access requirements.",
+    group: "Coastal excursions",
+  },
+  {
+    name: "Puri Beach",
+    text: "Make time for the coast and the seaside atmosphere of Puri. Check local conditions before travelling.",
+    group: "Coastal excursions",
+  },
+  {
+    name: "Konark Sun Temple",
+    text: "An architectural destination on Odisha’s coastal heritage route. Allow time for a separate excursion.",
+    group: "Coastal excursions",
+  },
+  {
+    name: "Chilika Lake, Satapada",
+    text: "Explore the lagoon landscape from Satapada. Arrange any boating with an authorised operator.",
+    group: "Coastal excursions",
+  },
+  {
+    name: "Gundicha Temple, Puri",
+    text: "Follow the Rath Yatra route along Grand Road. Check access before your visit.",
+    group: "Coastal excursions",
+  },
+  {
+    name: "Chandrabhaga Beach",
+    text: "Take a break on the Bay of Bengal coast near Konark Sun Temple.",
+    group: "Coastal excursions",
+  },
+  {
+    name: "Gopalpur-on-Sea",
+    text: "A longer coastal journey towards the seaside setting of Gopalpur.",
+    group: "Further into Odisha",
+  },
+  {
+    name: "Similipal",
+    text: "A forest and wildlife destination requiring separate travel planning and current entry guidance.",
+    group: "Further into Odisha",
+  },
+  {
+    name: "Bhitarkanika",
+    text: "Mangrove landscapes and wildlife experiences. Check seasonal access and official booking requirements.",
+    group: "Further into Odisha",
   },
 ];
 
@@ -374,6 +474,6 @@ export const posts = [
     category: "City guide",
     excerpt:
       "A short introduction to the heritage, living culture and architectural identity of Odisha’s capital.",
-    image: "/images/originals/branding/sun-emblem.jpg",
+    image: "/images/property/reception-desk.jpg",
   },
 ] as const;

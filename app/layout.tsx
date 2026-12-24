@@ -7,6 +7,8 @@ import { GalleryProvider } from "@/components/GalleryProvider";
 import { MotionCoordinator } from "@/components/MotionCoordinator";
 import "./globals.css";
 import "./cinematic.css";
+import "./overhaul.css";
+import "./suncity.css";
 
 const displayFont = Bodoni_Moda({
   variable: "--font-display",
