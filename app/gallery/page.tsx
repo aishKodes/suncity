@@ -57,9 +57,8 @@ export default function GalleryPage() {
         <div className="container">
           <div className="gallery-page__intro">
             <p>
-              A collection of original hotel photographs. Explore the rooms,
-              gathering spaces and small details, then open any photograph for a
-              closer look.
+              Explore our rooms, gathering spaces and guest album. Open any
+              photograph for a closer look.
             </p>
           </div>
           <GalleryExplorer />

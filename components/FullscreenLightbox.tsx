@@ -51,13 +51,16 @@ export default function FullscreenLightbox({
         width: item.width,
         height: item.height,
         title: item.caption,
-        description: "Hotel The Suncity · Original property photography",
+        description:
+          item.category === "Guests"
+            ? "Hotel The Suncity · Guest album"
+            : "Hotel The Suncity · Original property photography",
         thumbnail: thumbnailUrl(item),
         srcSet: [
           ...[384, 640, 750, 828, 1080, 1200, 1920]
             .filter((width) => width < item.width)
             .map((width) => ({
-              src: `/_next/image/?url=${encodeURIComponent(item.src)}&w=${width}&q=75`,
+              src: `/_next/image/?url=${encodeURIComponent(item.src)}&w=${width}&q=${item.category === "Guests" ? 85 : 75}`,
               width,
               height: Math.round((width * item.height) / item.width),
             })),

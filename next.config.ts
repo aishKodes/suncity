@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
   },
   images: {
     formats: ["image/avif", "image/webp"],
+    qualities: [75, 85],
   },
   // Keep review subdomains out of search while retaining the hotel's canonicals.
   async headers() {

@@ -20,6 +20,7 @@ const report = {
   errors: [],
 };
 const photos = [
+  ...JSON.parse(await readFile("content/guest-photography.json")),
   ...JSON.parse(await readFile("content/management-photography.json")),
   ...JSON.parse(await readFile("content/property-photography.json")),
   ...JSON.parse(await readFile("content/expanded-photography.json")),
@@ -35,7 +36,7 @@ const registry = [
   },
   { src: "/images/originals/rooms/non-ac-main.jpg", width: 1102, height: 582 },
 ];
-assert.equal(new Set(registry.map((x) => x.src)).size, 99);
+assert.equal(new Set(registry.map((x) => x.src)).size, 107);
 for (const photo of registry) {
   const r = await fetch(origin + photo.src);
   const bytes = Buffer.from(await r.arrayBuffer());
@@ -469,12 +470,12 @@ try {
       );
       await p.keyboard.press("Escape");
       await dialog.waitFor({ state: "hidden" });
-      const link = highlights.getByRole("link", { name: "All 74 photographs" });
+      const link = highlights.getByRole("link", { name: "All 82 photographs" });
       await link.click();
       await p.waitForURL("**/gallery/#photographs");
       assert.ok(await p.locator("#photographs .gallery-filters").isVisible());
     });
-    await test("Complete 74-photo gallery, filters, batch focus and fullscreen album", async () => {
+    await test("Complete 82-photo gallery, filters, batch focus and fullscreen album", async () => {
       await p.goto(origin + "/gallery/", { waitUntil: "networkidle" });
       assert.equal(await p.locator(".photo-gallery figure").count(), 12);
       while (
@@ -499,7 +500,7 @@ try {
             .evaluate((el) => el === document.activeElement),
         );
       }
-      assert.equal(await p.locator(".photo-gallery figure").count(), 74);
+      assert.equal(await p.locator(".photo-gallery figure").count(), 82);
       const livePhotos = await p
         .locator(".photo-gallery figure img")
         .evaluateAll((imgs) =>
@@ -509,13 +510,16 @@ try {
               new URL(img.src).pathname,
           ),
         );
-      assert.equal(new Set(livePhotos).size, 74);
+      assert.equal(new Set(livePhotos).size, 82);
       for (const src of livePhotos)
         assert.ok(
           registry.some((item) => item.src === src),
           src,
         );
       report.gallery = livePhotos;
+      await p.getByRole("button", { name: "Guests", exact: true }).click();
+      assert.equal(await p.locator(".photo-gallery figure").count(), 8);
+      assert.equal(await p.locator('.photo-gallery img[src*="guests"]').count(), 8);
       await p.getByRole("button", { name: "Rooms", exact: true }).click();
       assert.match(
         await p.locator(".gallery-collection-count").textContent(),

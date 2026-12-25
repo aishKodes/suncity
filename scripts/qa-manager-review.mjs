@@ -179,6 +179,31 @@ for (const [engine, width] of [
         }
       }
     });
+    await test("Guest album opens from home and keeps photos separate from quotes", async () => {
+      await goto("/");
+      const album = page.locator("#guest-photos");
+      assert.equal(await album.locator(".photo-button").count(), 3);
+      await album.getByRole("link", { name: "All 8 guest photos" }).click();
+      await page.waitForURL("**/guest-reviews/#guest-photos");
+      const portraits = album.locator(".photo-button");
+      assert.equal(await portraits.count(), 8);
+      assert.equal(
+        await page.locator("#reviews img, #guest-photos blockquote").count(),
+        0,
+      );
+      await portraits.nth(2).click();
+      const viewer = page.getByRole("dialog", { name: "The guest album" });
+      await viewer.waitFor();
+      const counter = viewer.locator(".yarl__counter");
+      assert.match(await counter.textContent(), /3\s*\/\s*8/);
+      await page.keyboard.press("ArrowRight");
+      await counter.filter({ hasText: /4\s*\/\s*8/ }).waitFor();
+      await page.keyboard.press("Escape");
+      await viewer.waitFor({ state: "hidden" });
+      assert.ok(
+        await portraits.nth(2).evaluate((el) => el === document.activeElement),
+      );
+    });
     await test("Guest review sources, feedback and manager contact", async () => {
       await goto("/guest-reviews/");
       assert.equal(

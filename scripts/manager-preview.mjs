@@ -20,7 +20,7 @@ const pages = {
   "tour-request": "Tour enquiry",
   destination: "Destination guide",
   gallery: "Gallery",
-  reviews: "Guest reviews",
+  reviews: "Guest reviews & photo album",
   about: "About the hotel",
   contact: "Contact & enquiries",
   policies: "Cancellation policy",

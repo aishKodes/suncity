@@ -10,6 +10,7 @@ const categories = [
   { label: "Rooms", category: "Rooms" },
   { label: "Gatherings", category: "Gatherings" },
   { label: "The hotel", category: "Hotel" },
+  { label: "Guests", category: "Guests" },
 ] as const;
 
 export function GalleryExplorer() {

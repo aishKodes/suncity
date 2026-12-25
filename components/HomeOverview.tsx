@@ -17,7 +17,7 @@ import { RoomShowcase } from "./RoomShowcase";
 import { PhotoButton } from "./PhotoButton";
 import { EventDiscovery } from "./EventDiscovery";
 import { FAQSection } from "./FAQSection";
-import { GuestReviews } from "./GuestReviews";
+import { GuestAlbum, GuestReviews } from "./GuestReviews";
 import { hotelFacts } from "@/content/hotel-facts";
 import { rooms } from "@/content/site-content";
 import { photoById, propertyPhotos } from "@/content/photography";
@@ -160,6 +160,7 @@ export function HomeOverview() {
         </Link>
       </section>
       <GuestReviews />
+      <GuestAlbum />
       <section className="location-editorial section" id="location">
         <div className="container location-editorial__grid">
           <div className="location-editorial__image">

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { hotelFacts } from "@/content/hotel-facts";
+import { guestPhotos } from "@/content/photography";
+import { PhotoButton } from "./PhotoButton";
 
 const source =
   "https://www.makemytrip.com/hotels/hi/the_suncity-details-bhubaneshwar.html";
@@ -52,6 +54,52 @@ export function GuestReviews({ full = false }: { full?: boolean }) {
             More reviews &amp; feedback <ArrowUpRight aria-hidden="true" />
           </Link>
         )}
+      </div>
+    </section>
+  );
+}
+
+export function GuestAlbum({ full = false }: { full?: boolean }) {
+  const selection = full ? guestPhotos : guestPhotos.slice(0, 3);
+  return (
+    <section
+      id="guest-photos"
+      className="guest-album section"
+      aria-labelledby="guest-album-title"
+    >
+      <div className="container">
+        <div className="guest-album__heading">
+          <h2 id="guest-album-title">
+            The guest <em>album</em>
+          </h2>
+          <Link
+            className="text-link"
+            href={
+              full ? "/gallery/#photographs" : "/guest-reviews/#guest-photos"
+            }
+          >
+            {full
+              ? "Explore the hotel gallery"
+              : `All ${guestPhotos.length} guest photos`}
+            <ArrowUpRight aria-hidden="true" />
+          </Link>
+        </div>
+        <div className="guest-album__grid">
+          {selection.map((photo, index) => (
+            <PhotoButton
+              key={photo.id}
+              photo={photo}
+              items={guestPhotos}
+              index={index}
+              sizes={
+                photo.width < photo.height
+                  ? "(max-width: 700px) 27vw, 23vw"
+                  : "(max-width: 700px) 90vw, 58vw"
+              }
+              title="The guest album"
+            />
+          ))}
+        </div>
       </div>
     </section>
   );

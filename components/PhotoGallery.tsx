@@ -35,7 +35,16 @@ export function PhotoGallery({
       aria-label={label}
     >
       {photos.slice(0, visibleCount ?? photos.length).map((photo, index) => (
-        <figure key={photo.id}>
+        <figure
+          key={photo.id}
+          data-guest-frame={
+            photo.category === "Guests"
+              ? photo.height > photo.width
+                ? "portrait"
+                : "landscape"
+              : undefined
+          }
+        >
           <PhotoButton
             reveal
             photo={photo}

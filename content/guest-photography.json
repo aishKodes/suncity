@@ -1,0 +1,122 @@
+[
+  {
+    "id": "guests-lobby",
+    "src": "/images/guests/lobby.webp",
+    "alt": "Three guests posing at the entrance to the hotel corridor",
+    "caption": "A moment in the lobby",
+    "width": 1920,
+    "height": 1080,
+    "category": "Guests",
+    "focal": {
+      "x": 50,
+      "y": 38
+    },
+    "order": 1,
+    "source": "Hotel The Suncity · Guest album"
+  },
+  {
+    "id": "guests-reception",
+    "src": "/images/guests/reception.webp",
+    "alt": "Two guests beside the clocks and sun emblem at reception",
+    "caption": "By the reception desk",
+    "width": 957,
+    "height": 1280,
+    "category": "Guests",
+    "focal": {
+      "x": 50,
+      "y": 39
+    },
+    "order": 2,
+    "source": "Hotel The Suncity · Guest album"
+  },
+  {
+    "id": "guests-evening",
+    "src": "/images/guests/evening.webp",
+    "alt": "Four guests seated around the glass coffee table in the hotel lounge",
+    "caption": "An evening in the lounge",
+    "width": 1920,
+    "height": 1080,
+    "category": "Guests",
+    "focal": {
+      "x": 50,
+      "y": 46
+    },
+    "order": 3,
+    "source": "Hotel The Suncity · Guest album"
+  },
+  {
+    "id": "guests-hall",
+    "src": "/images/guests/hall.webp",
+    "alt": "Two guests standing together by the entrance to the hallway",
+    "caption": "A pause in the hall",
+    "width": 1080,
+    "height": 1920,
+    "category": "Guests",
+    "focal": {
+      "x": 50,
+      "y": 33
+    },
+    "order": 4,
+    "source": "Hotel The Suncity · Guest album"
+  },
+  {
+    "id": "guests-group",
+    "src": "/images/guests/group.webp",
+    "alt": "A large group gathered beneath the sun emblem in the hotel lobby",
+    "caption": "Everyone together",
+    "width": 1280,
+    "height": 957,
+    "category": "Guests",
+    "focal": {
+      "x": 50,
+      "y": 48
+    },
+    "order": 5,
+    "source": "Hotel The Suncity · Guest album"
+  },
+  {
+    "id": "guests-entrance",
+    "src": "/images/guests/entrance.webp",
+    "alt": "Two visitors smiling by the glass doors of the hotel",
+    "caption": "At the front doors",
+    "width": 576,
+    "height": 1280,
+    "category": "Guests",
+    "focal": {
+      "x": 50,
+      "y": 19
+    },
+    "order": 6,
+    "source": "Hotel The Suncity · Guest album"
+  },
+  {
+    "id": "guests-windows",
+    "src": "/images/guests/windows.webp",
+    "alt": "Four guests posing in daylight by the lounge windows",
+    "caption": "By the lounge windows",
+    "width": 1280,
+    "height": 957,
+    "category": "Guests",
+    "focal": {
+      "x": 46,
+      "y": 30
+    },
+    "order": 7,
+    "source": "Hotel The Suncity · Guest album"
+  },
+  {
+    "id": "guests-travellers",
+    "src": "/images/guests/travellers.webp",
+    "alt": "Four travellers with their arms around one another beside the lounge sofas",
+    "caption": "Travelling together",
+    "width": 1032,
+    "height": 581,
+    "category": "Guests",
+    "focal": {
+      "x": 40,
+      "y": 0
+    },
+    "order": 8,
+    "source": "Hotel The Suncity · Guest album"
+  }
+]

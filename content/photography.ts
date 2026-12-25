@@ -1,6 +1,7 @@
 import managementSelection from "./management-photography.json";
 import suppliedPhotos from "./property-photography.json";
 import expandedPhotos from "./expanded-photography.json";
+import guestSelection from "./guest-photography.json";
 
 export type HotelPhoto = {
   id: string;
@@ -9,7 +10,7 @@ export type HotelPhoto = {
   caption: string;
   width: number;
   height: number;
-  category: "Hotel" | "Rooms" | "Gatherings";
+  category: "Hotel" | "Rooms" | "Gatherings" | "Guests";
   roomCategory?: string;
   focal: { x: number; y: number };
   mobileFocal?: { x: number; y: number };
@@ -354,9 +355,11 @@ const openingOrder = [
   "room-corner-portrait",
   "banquet-by-window",
 ];
+export const guestPhotos = guestSelection as HotelPhoto[];
 export const propertyPhotos: HotelPhoto[] = [
   ...openingOrder.map((id) => currentPhotos.find((item) => item.id === id)!),
   ...currentPhotos.filter((item) => !openingOrder.includes(item.id)),
+  ...guestPhotos,
 ];
 
 export function photoById(id: string): HotelPhoto {
