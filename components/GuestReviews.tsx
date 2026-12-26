@@ -179,9 +179,8 @@ export function GuestFeedback() {
       </div>
       <div>
         <p>
-          Tell the manager what worked well or what we could improve. Include
-          your stay dates so the team can follow up. If you’re still at the
-          hotel, call the hotel for help now.
+          Share your feedback with our Group General Manager. Include your stay
+          dates so we can follow up. For help during your stay, call the hotel.
         </p>
         <div className="action-pair">
           <a
@@ -192,7 +191,7 @@ export function GuestFeedback() {
               "?subject=Feedback%20on%20my%20stay"
             }
           >
-            Email the manager <ArrowUpRight aria-hidden="true" />
+            Email the Group General Manager <ArrowUpRight aria-hidden="true" />
           </a>
           <a className="text-link" href={hotelFacts.phoneHref}>
             Call the hotel <ArrowUpRight aria-hidden="true" />

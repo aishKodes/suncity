@@ -1,3 +1,5 @@
+import { banquetPhotos, photoById } from "./photography";
+
 export type Room = {
   slug: string;
   name: string;
@@ -118,6 +120,13 @@ export type Service = {
   imageNote?: string;
 };
 
+function venueImages(...ids: string[]) {
+  const gallery = (ids.length ? ids.map(photoById) : banquetPhotos).map(
+    (photo) => photo.src,
+  );
+  return { image: gallery[0], gallery };
+}
+
 export const services: Service[] = [
   {
     slug: "marriage-mandap-bhubaneswar",
@@ -128,13 +137,12 @@ export const services: Service[] = [
       "A place for the ceremony, the family and everything the day means to you.",
     introduction:
       "Bring your wedding plans to the hotel’s events team. Plan the ceremony, reception and accommodation together at one address. Share your rituals, dates and guest list to begin shaping the occasion together.",
-    image: "/images/property-archive/banquet-aisle.jpg",
-    gallery: [
-      "/images/property-archive/banquet-aisle.jpg",
-      "/images/collection/banquet-at-the-table.webp",
-      "/images/collection/banquet-arrival.webp",
-      "/images/property-archive/banquet-hall-perspective.jpg",
-    ],
+    ...venueImages(
+      "hall-layout",
+      "foyer-doorway",
+      "hall-seating",
+      "hall-tables",
+    ),
     highlights: ["Wedding ceremonies", "Family occasions", "Venue planning"],
     audience: "For ceremonies and the gatherings around them.",
     imageNote:
@@ -148,18 +156,8 @@ export const services: Service[] = [
     summary:
       "Receptions, milestones and evenings that bring everyone together.",
     introduction:
-      "Timber-lined ceilings, patterned light and an open floor give the banquet hall its character. The hotel’s photographs show different seating arrangements. Discuss your guest list and the flow of the day with the events team to find the right configuration.",
-    image: "/images/property-archive/banquet-hall-perspective.jpg",
-    gallery: [
-      "/images/property-archive/banquet-hall-perspective.jpg",
-      "/images/property-archive/banquet-corner-tables.jpg",
-      "/images/property-archive/banquet-aisle.jpg",
-      "/images/property-archive/banquet-lectern-view.jpg",
-      "/images/collection/banquet-dividing-mirror.webp",
-      "/images/collection/banquet-arrival.webp",
-      "/images/property-archive/banquet-table-florals.jpg",
-      "/images/property/event-stage.jpg",
-    ],
+      "A wide foyer leads into the banquet hall, where patterned ceiling panels light the central aisle. Compare rows of chairs for a ceremony with tables for dinner, then ask our events team about seating, lighting and guest numbers for your date.",
+    ...venueImages(),
     highlights: [
       "Wedding receptions",
       "Social occasions",
@@ -176,13 +174,14 @@ export const services: Service[] = [
       "Space for presentations, shared ideas and time together away from the everyday.",
     introduction:
       "Plan a presentation, seminar, workshop or company meeting in the conference hall. The team can discuss a layout and quote around your requirements.",
-    image: "/images/property/conference.jpg",
-    gallery: [
-      "/images/property/conference.jpg",
-      "/images/property/conference-perspective.jpg",
-      "/images/collection/conference-last-row.webp",
-      "/images/property/event-stage.jpg",
-    ],
+    ...venueImages(
+      "hall-seating",
+      "foyer-ceiling",
+      "foyer-floor",
+      "hall-layout",
+    ),
+    imageNote:
+      "These photographs show the hotel’s banquet hall and foyer. Ask our team about conference seating and presentation equipment.",
     highlights: ["Conferences", "Seminars", "Company gatherings"],
     audience: "For professional groups planning a gathering in Bhubaneswar.",
   },
@@ -195,13 +194,7 @@ export const services: Service[] = [
       "Birthdays, anniversaries and a good reason to bring your favourite people together.",
     introduction:
       "A dedicated party hall gives your occasion a place of its own. Share the date, approximate guest count and kind of gathering you have in mind. The hotel can talk through seating, timing and available arrangements.",
-    image: "/images/property-archive/banquet-corner-tables.jpg",
-    gallery: [
-      "/images/property-archive/banquet-corner-tables.jpg",
-      "/images/property-archive/banquet-table-florals.jpg",
-      "/images/collection/banquet-by-window.webp",
-      "/images/property-archive/banquet-aisle.jpg",
-    ],
+    ...venueImages("hall-tables", "foyer-entry", "hall-layout", "hall-seating"),
     highlights: ["Birthdays", "Anniversaries", "Family gatherings"],
     audience: "For personal milestones and private celebrations.",
     imageNote:
@@ -216,12 +209,11 @@ export const services: Service[] = [
       "For the conversations that call for a quieter setting and a smaller group.",
     introduction:
       "For a working session, interview or private discussion, ask the hotel about its meeting-room offering. Share your group size and any presentation needs so the team can recommend a suitable space and confirm equipment.",
-    image: "/images/property/conference.jpg",
-    gallery: ["/images/property/conference.jpg"],
+    ...venueImages("foyer-floor", "foyer-panel", "hall-seating"),
     highlights: ["Working sessions", "Interviews", "Private discussions"],
     audience: "For small business groups and focused conversations.",
     imageNote:
-      "Conference-space photograph. The hotel will confirm the specific meeting room and layout.",
+      "The photographs show the banquet hall and foyer. Ask the team to confirm the room and layout for smaller meetings.",
   },
   {
     slug: "restaurant",
@@ -454,7 +446,7 @@ export const posts = [
     category: "Meetings",
     excerpt:
       "A practical guide to matching a conference or meeting venue with the needs of your group.",
-    image: "/images/property/conference.jpg",
+    image: "/images/venues/hall-seating.webp",
   },
   {
     path: "/2024/03/28/why-is-display-of-art-for-hotels-in-bhubaneswar-so-significant/",

@@ -10,8 +10,10 @@ The [Vercel review site](https://suncity-psi.vercel.app/) is interactive. The of
 - [ ] Supply current tariffs for all four rooms, occupancy and extra-bed rules, meal plans, taxes and validity dates. The preview accepts rate enquiries until these details are available.
 - [x] The 24×7 contact numbers are +91 99378 29504 for mobile and WhatsApp and 0674 2470355 for the landline. All call actions use the mobile.
 - [ ] Confirm receipt of a test enquiry with Reservations and check the two review destinations on a signed-in device.
-- [ ] Check each room photograph below. Supply the promised current hotel and banquet photographs, plus any approved dining images. Confirm the restaurant name, menu and service hours.
-- [ ] Approve the proposed sightseeing routes, transport arrangements and pricing by enquiry. Review the guest excerpts, service details, check-in and cancellation terms.
+- [ ] Check each room photograph below. Confirm the restaurant name, menu and service hours, and share approved dining images.
+- [x] Retain the tours and packages as reviewed by the Group General Manager.
+- [x] Replace all earlier event photographs with the ten new views and update the management title throughout the site.
+- [ ] Review the guest excerpts, service details, check-in and cancellation terms.
 - [ ] Approve the final revised preview before publishing.
 
 ## Room review
@@ -23,9 +25,9 @@ The [Vercel review site](https://suncity-psi.vercel.app/) is interactive. The of
 | Superior AC Room | /booking/double-superior-rooms/ | 1 | Confirm the category and provide a second angle if available. |
 | Standard Non-AC Room | /booking/non-ac-rooms/ | 1 | Confirm the room shown in the file labelled STANDARD NON AC.jpg. |
 
-The dedicated room galleries share no image files. Eight additional WebP images from the September property shoot appear across the homepage, events, gallery and About pages. Three supplied AC files had conflicting labels and were left out. The earlier film and outdated property views were removed from the visitor experience. Current banquet pictures come from the available hotel shoot and remain provisional. The restaurant page uses an illustrated place setting while its name and photography are being confirmed. The old site and the [hotel listing](https://www.goibibo.com/hotels/the-suncity-hotel-in-bhubaneswar-8350256507382536257/) differ on the name.
+The dedicated room galleries share no image files. Three supplied AC files had conflicting labels and were left out. The earlier film and outdated property views were removed from the visitor experience. The [banquet page](https://suncity-psi.vercel.app/our-services/banquet-hall-bhubaneswar/) shows five selected photographs and offers all ten in the slideshow and full-screen viewer. The restaurant page uses an illustrated place setting while its name and photography are being confirmed. The old site and the [hotel listing](https://www.goibibo.com/hotels/the-suncity-hotel-in-bhubaneswar-8350256507382536257/) differ on the name.
 
-The [gallery](https://suncity-psi.vercel.app/gallery/#photographs) includes 74 property images and eight approved guest photographs. The [guest album](https://suncity-psi.vercel.app/guest-reviews/#guest-photos) shows the selected lobby and lounge portraits separately from the reviews. The homepage features three of these photos. Seven repetitive or incidental shots, including a view of the reception screen, were omitted. The site adjusts light, colour and framing at display time. The original files remain unchanged.
+The [gallery](https://suncity-psi.vercel.app/gallery/#photographs) includes 59 property images and eight approved guest photographs. The [guest album](https://suncity-psi.vercel.app/guest-reviews/#guest-photos) shows the selected lobby and lounge portraits separately from the reviews. The homepage features three of these photos. Seven repetitive or incidental shots, including a view of the reception screen, were omitted. The site adjusts light, colour and framing at display time. The original files remain unchanged.
 
 ## What guests can do
 

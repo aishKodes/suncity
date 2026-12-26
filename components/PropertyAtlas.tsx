@@ -19,7 +19,7 @@ const chapters = [
     title: "Gather",
     subtitle: "Occasions & shared tables",
     category: "Gatherings",
-    photo: "banquet-hall-perspective",
+    photo: "hall-seating",
     href: "/our-services/",
     action: "Explore the spaces",
   },

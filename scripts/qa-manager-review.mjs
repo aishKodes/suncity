@@ -253,6 +253,20 @@ for (const [engine, width] of [
         await portraits.nth(2).evaluate((el) => el === document.activeElement),
       );
     });
+    await test("Banquet page shows five views and opens all ten new photographs", async () => {
+      await goto("/our-services/banquet-hall-bhubaneswar/");
+      const photos = page.locator(".photo-gallery .photo-button");
+      assert.equal(await photos.count(), 5);
+      await photos.last().click();
+      const dialog = page.getByRole("dialog", { name: "Banquet Hall gallery" });
+      await dialog.waitFor();
+      const counter = dialog.locator(".yarl__counter");
+      assert.match(await counter.textContent(), /5\s*\/\s*10/);
+      await page.keyboard.press("ArrowRight");
+      await counter.filter({ hasText: /6\s*\/\s*10/ }).waitFor();
+      await page.keyboard.press("Escape");
+      await dialog.waitFor({ state: "hidden" });
+    });
     await test("Guest review sources, feedback and manager contact", async () => {
       await goto("/guest-reviews/");
       assert.equal(
@@ -270,6 +284,29 @@ for (const [engine, width] of [
           )
           .count(),
         1,
+      );
+      // Test actual logo clicks without requiring a signed-in Google account.
+      for (const link of await page.locator(".review-sources a").all()) {
+        const href = await link.getAttribute("href");
+        const intercept = (route) =>
+          route.fulfill({ contentType: "text/html", body: "<p>Review</p>" });
+        await page.context().route(href, intercept);
+        try {
+          const [popup] = await Promise.all([
+            page.waitForEvent("popup"),
+            link.locator("img").click(),
+          ]);
+          await popup.waitForURL(href);
+          await popup.close();
+        } finally {
+          await page.context().unroute(href, intercept);
+        }
+      }
+      assert.match(
+        await page
+          .locator('.feedback-invite a[href^="mailto:ggmsuncity"]')
+          .innerText(),
+        /Group General Manager/i,
       );
       assert.equal(
         await page

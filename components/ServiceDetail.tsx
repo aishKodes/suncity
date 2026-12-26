@@ -14,6 +14,7 @@ import { services, type Service } from "@/content/site-content";
 
 export function ServiceDetail({ service }: { service: Service }) {
   const isRestaurant = service.slug === "restaurant";
+  const isBanquet = service.slug === "banquet-hall-bhubaneswar";
   return (
     <main id="main-content">
       <JsonLd
@@ -55,7 +56,9 @@ export function ServiceDetail({ service }: { service: Service }) {
               <div className="dining-opening__copy">
                 <p className="kicker">The Suncity / Dining</p>
                 <h1>
-                  Dining at<br /><em>The Suncity</em>
+                  Dining at
+                  <br />
+                  <em>The Suncity</em>
                 </h1>
                 <p>
                   Restaurant at Hotel The Suncity
@@ -213,16 +216,16 @@ export function ServiceDetail({ service }: { service: Service }) {
                   </h2>
                 </div>
                 <p>
-                  Explore original photographs of the hotel’s event spaces. Your
-                  seating, décor and layout are agreed with the team.
+                  {isBanquet
+                    ? `Open any photo to explore all ${service.gallery.length} views of the hall and its entrance.`
+                    : "Explore original photographs of the hotel’s event spaces."}{" "}
+                  Our team can help you plan the seating, décor and layout.
                 </p>
               </div>
               <PhotoGallery
                 label={`${service.name} gallery`}
-                items={service.gallery.map((src, i) => ({
-                  src,
-                  alt: `Hotel event space — ${service.name} collection, view ${i + 1}`,
-                }))}
+                items={photosFor(service.gallery)}
+                visibleCount={isBanquet ? 5 : undefined}
               />
             </div>
           </section>

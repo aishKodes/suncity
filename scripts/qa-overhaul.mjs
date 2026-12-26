@@ -19,13 +19,25 @@ const report = {
   interactions: [],
   errors: [],
 };
+const venuePhotos = JSON.parse(
+  await readFile("content/venue-photography.json"),
+);
 const photos = [
   ...JSON.parse(await readFile("content/guest-photography.json")),
   ...JSON.parse(await readFile("content/management-photography.json")),
   ...JSON.parse(await readFile("content/property-photography.json")),
   ...JSON.parse(await readFile("content/expanded-photography.json")),
 ];
+const retiredVenues = [
+  "/images/originals/banquet/",
+  "/images/enhanced/banquet/",
+  ...photos
+    .filter((photo) => photo.category === "Gatherings")
+    .flatMap((photo) => [photo.src, photo.mobileSrc].filter(Boolean)),
+];
+assert.equal(venuePhotos.length, 10);
 const registry = [
+  ...venuePhotos,
   ...photos,
   { src: "/images/rooms/premium-bed.webp", width: 2560, height: 1707 },
   { src: "/images/rooms/standard-non-ac.webp", width: 853, height: 550 },
@@ -36,7 +48,10 @@ const registry = [
   },
   { src: "/images/originals/rooms/non-ac-main.jpg", width: 1102, height: 582 },
 ];
-assert.equal(new Set(registry.map((x) => x.src)).size, 107);
+assert.equal(
+  new Set(registry.map((x) => x.src)).size,
+  107 + venuePhotos.length,
+);
 for (const photo of registry) {
   const r = await fetch(origin + photo.src);
   const bytes = Buffer.from(await r.arrayBuffer());
@@ -59,13 +74,21 @@ const documents = new Map(),
   links = new Set();
 for (const path of paths) {
   const r = await fetch(origin + path);
-  const $ = load(await r.text());
+  const html = await r.text();
+  for (const src of retiredVenues)
+    assert.ok(
+      !html.includes(src) && !html.includes(encodeURIComponent(src)),
+      path + " includes an old event photo " + src,
+    );
+  const $ = load(html);
+  assert.doesNotMatch($("body").text(), /(?<!Group )General Manager/i, path);
   documents.set(path, $);
   const footer = $("footer");
   for (const text of [
     "0674 2470355",
     "+91 99378 29504",
     "reservationhotelsuncity@gmail.com",
+    "Group General Manager",
     "ggmsuncity@gmail.com",
   ])
     assert.ok(footer.text().includes(text), path + " missing " + text);
@@ -465,7 +488,7 @@ try {
       await p.getByRole("dialog").waitFor();
       assert.match(
         await p.locator(".yarl__counter").textContent(),
-        /1\s*\/\s*25/,
+        /1\s*\/\s*10/,
       );
       await p.keyboard.press("Escape");
     });
@@ -492,12 +515,12 @@ try {
       );
       await p.keyboard.press("Escape");
       await dialog.waitFor({ state: "hidden" });
-      const link = highlights.getByRole("link", { name: "All 82 photographs" });
+      const link = highlights.getByRole("link", { name: "All 67 photographs" });
       await link.click();
       await p.waitForURL("**/gallery/#photographs");
       assert.ok(await p.locator("#photographs .gallery-filters").isVisible());
     });
-    await test("Complete 82-photo gallery, filters, batch focus and fullscreen album", async () => {
+    await test("Complete 67-photo gallery, filters, batch focus and fullscreen album", async () => {
       await p.goto(origin + "/gallery/", { waitUntil: "networkidle" });
       assert.equal(await p.locator(".photo-gallery figure").count(), 12);
       while (
@@ -522,7 +545,7 @@ try {
             .evaluate((el) => el === document.activeElement),
         );
       }
-      assert.equal(await p.locator(".photo-gallery figure").count(), 82);
+      assert.equal(await p.locator(".photo-gallery figure").count(), 67);
       const livePhotos = await p
         .locator(".photo-gallery figure img")
         .evaluateAll((imgs) =>
@@ -532,13 +555,26 @@ try {
               new URL(img.src).pathname,
           ),
         );
-      assert.equal(new Set(livePhotos).size, 82);
+      assert.equal(new Set(livePhotos).size, 67);
       for (const src of livePhotos)
         assert.ok(
           registry.some((item) => item.src === src),
           src,
         );
       report.gallery = livePhotos;
+      await p.getByRole("button", { name: "Gatherings", exact: true }).click();
+      const gatheringImages = await p
+        .locator(".photo-gallery figure img")
+        .evaluateAll((imgs) =>
+          imgs.map((img) => {
+            const url = new URL(img.src);
+            return url.searchParams.get("url") || url.pathname;
+          }),
+        );
+      assert.deepEqual(
+        gatheringImages.sort(),
+        venuePhotos.map((photo) => photo.src).sort(),
+      );
       await p.getByRole("button", { name: "Guests", exact: true }).click();
       assert.equal(await p.locator(".photo-gallery figure").count(), 8);
       assert.equal(

@@ -11,12 +11,7 @@ const occasions = [
     title: "Weddings &\ncelebrations",
     description:
       "Plan a ceremony in the marriage mandap, a reception in the banquet hall and rooms for out-of-town guests.",
-    photos: [
-      "banquet-hall-perspective",
-      "banquet-at-the-table",
-      "banquet-aisle",
-      "banquet-table-florals",
-    ],
+    photos: ["hall-layout", "hall-seating", "hall-tables", "foyer-doorway"],
     links: [
       {
         label: "Marriage mandap",
@@ -33,12 +28,7 @@ const occasions = [
     title: "Conferences &\nmeetings",
     description:
       "Choose a meeting room for a smaller team or a conference hall for presentations. Tell us how you want the room arranged.",
-    photos: [
-      "conference",
-      "conference-last-row",
-      "event-stage",
-      "event-foyer",
-    ],
+    photos: ["hall-seating", "foyer-ceiling", "foyer-entry", "foyer-floor"],
     links: [
       {
         label: "Conference hall",
@@ -52,12 +42,7 @@ const occasions = [
     title: "Birthdays &\nanniversaries",
     description:
       "Choose a date, tell us how many people are coming and talk to the team about seating, food and timings.",
-    photos: [
-      "banquet-by-window",
-      "banquet-table-florals",
-      "banquet-hall-perspective",
-      "banquet-dividing-mirror",
-    ],
+    photos: ["hall-tables", "hall-layout", "foyer-entry", "hall-seating"],
     links: [
       { label: "Party hall", href: "/our-services/party-hall/" },
       { label: "Dining enquiries", href: "/our-services/restaurant/" },
@@ -113,7 +98,7 @@ export function EventDiscovery() {
           </div>
           <Link
             className="button button--light"
-            href={occasion.links[0].href+"#enquire"}
+            href={occasion.links[0].href + "#enquire"}
           >
             Plan your occasion
             <ArrowUpRight aria-hidden="true" />

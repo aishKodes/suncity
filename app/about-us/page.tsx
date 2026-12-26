@@ -59,7 +59,7 @@ export default function AboutPage() {
             items={[
               photoById("corridor-portrait"),
               photoById("staircase-mural"),
-              photoById("banquet-arrival"),
+              photoById("foyer-entry"),
               photoById("exterior"),
             ]}
           />

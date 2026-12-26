@@ -56,6 +56,7 @@ export function BanquetShowcase({
                     alt={photo.alt}
                     fill
                     sizes="100vw"
+                    quality={85}
                     loading={priority || index > 0 ? "eager" : "lazy"}
                     fetchPriority={priority && index === 0 ? "high" : undefined}
                     onLoad={(event) => {

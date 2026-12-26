@@ -1538,8 +1538,8 @@
   ) {
     filter: saturate(0.8) contrast(1.045) brightness(1.015);
   }
-  img:is([src*="banquet-"], [src*="conference-"], [src*="conference.jpg"]) {
-    filter: saturate(0.86) brightness(1.09) contrast(1.025);
+  img:is([src*="hall-seating.webp"], [src*="hall-tables.webp"], [src*="hall-layout.webp"]) {
+    filter: saturate(.88) brightness(1.09) contrast(.97);
   }
   img:is(
     [src*="reception-window-seating"],

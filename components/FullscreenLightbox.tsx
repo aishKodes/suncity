@@ -60,7 +60,7 @@ export default function FullscreenLightbox({
           ...[384, 640, 750, 828, 1080, 1200, 1920]
             .filter((width) => width < item.width)
             .map((width) => ({
-              src: `/_next/image/?url=${encodeURIComponent(item.src)}&w=${width}&q=${item.category === "Guests" ? 85 : 75}`,
+              src: `/_next/image/?url=${encodeURIComponent(item.src)}&w=${width}&q=${item.category === "Guests" || item.category === "Gatherings" ? 85 : 75}`,
               width,
               height: Math.round((width * item.height) / item.width),
             })),

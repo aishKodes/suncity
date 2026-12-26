@@ -11,7 +11,7 @@ export function ServicesIndex() {
         title="Weddings, events"
         italic="& dining"
         description="Wedding and event spaces, focused meeting rooms, hotel dining and the everyday support that makes a stay feel easy."
-        image="/images/property-archive/banquet-hall-perspective.jpg"
+        image="/images/venues/hall-tables.webp"
         cta={{
           label: "Plan an occasion",
           href: "/our-services/banquet-hall-bhubaneswar/#enquire",

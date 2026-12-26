@@ -45,7 +45,7 @@ export default function GalleryPage() {
           items={[
             "premium-restored",
             "exterior-portrait",
-            "banquet-at-the-table",
+            "hall-layout",
             "corridor-light",
             "reception-window-seating",
             "superior-restored",

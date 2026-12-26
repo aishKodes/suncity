@@ -20,7 +20,7 @@ export function SiteFooter() {
           {hotelFacts.emails.map((email, i) => (
             <a key={email.value} href={"mailto:" + email.value}>
               <span className="footer-contact-label">
-                {i === 0 ? "Reservations" : "General manager"}
+                {i === 0 ? "Reservations" : "Group General Manager"}
               </span>
               {email.value}
             </a>

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "hall-seating",
+    "src": "/images/venues/hall-seating.webp",
+    "alt": "Rows of white chairs with peach sashes beneath a patterned ceiling and warm uplighting",
+    "caption": "The banquet hall set for guests",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 52,
+      "y": 55
+    },
+    "order": 1,
+    "source": "Hotel management / 2R7A5486.jpg"
+  },
+  {
+    "id": "foyer-entry",
+    "src": "/images/venues/foyer-entry.webp",
+    "alt": "Warm recessed lighting and timber panelling along the approach to the banquet hall",
+    "caption": "The approach to the hall",
+    "width": 2160,
+    "height": 1440,
+    "category": "Gatherings",
+    "focal": {
+      "x": 57,
+      "y": 50
+    },
+    "order": 2,
+    "source": "Hotel management / DSC_2426.JPG"
+  },
+  {
+    "id": "hall-tables",
+    "src": "/images/venues/hall-tables.webp",
+    "alt": "Draped tables beside a polished aisle with blue and green lighting in the banquet hall",
+    "caption": "Dinner tables by the aisle",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 55,
+      "y": 48
+    },
+    "order": 3,
+    "source": "Hotel management / 2R7A5488.jpg"
+  },
+  {
+    "id": "foyer-floor",
+    "src": "/images/venues/foyer-floor.webp",
+    "alt": "Wide view across the stone floor of the foyer towards the open hall doors",
+    "caption": "The open foyer",
+    "width": 2160,
+    "height": 1440,
+    "category": "Gatherings",
+    "focal": {
+      "x": 62,
+      "y": 53
+    },
+    "order": 4,
+    "source": "Hotel management / DSC_2420.JPG"
+  },
+  {
+    "id": "hall-layout",
+    "src": "/images/venues/hall-layout.webp",
+    "alt": "Wide view of banquet seating and tables on either side of the central pillar",
+    "caption": "The full width of the hall",
+    "width": 2560,
+    "height": 1707,
+    "category": "Gatherings",
+    "focal": {
+      "x": 65,
+      "y": 53
+    },
+    "order": 5,
+    "source": "Hotel management / 2R7A5499.jpg"
+  },
+  {
+    "id": "foyer-doorway",
+    "src": "/images/venues/foyer-doorway.webp",
+    "alt": "Doorway from the foyer into the hall with stone inlay leading inside",
+    "caption": "At the hall entrance",
+    "width": 2160,
+    "height": 1440,
+    "category": "Gatherings",
+    "focal": {
+      "x": 65,
+      "y": 55
+    },
+    "order": 6,
+    "source": "Hotel management / DSC_2418.JPEG"
+  },
+  {
+    "id": "foyer-ceiling",
+    "src": "/images/venues/foyer-ceiling.webp",
+    "alt": "Recessed ceiling with dark timber trim and gold lighting above the foyer",
+    "caption": "Light above the foyer",
+    "width": 2160,
+    "height": 1440,
+    "category": "Gatherings",
+    "focal": {
+      "x": 53,
+      "y": 42
+    },
+    "order": 7,
+    "source": "Hotel management / DSC_2422.JPEG"
+  },
+  {
+    "id": "foyer-panel",
+    "src": "/images/venues/foyer-panel.webp",
+    "alt": "Panelled wall opposite a framed artwork in the approach to the hall",
+    "caption": "Detail of the approach",
+    "width": 2160,
+    "height": 1440,
+    "category": "Gatherings",
+    "focal": {
+      "x": 57,
+      "y": 53
+    },
+    "order": 8,
+    "source": "Hotel management / DSC_2423.JPG"
+  },
+  {
+    "id": "foyer-gallery",
+    "src": "/images/venues/foyer-gallery.webp",
+    "alt": "A framed picture and striped stone flooring outside the open banquet doors",
+    "caption": "Across the entrance",
+    "width": 2160,
+    "height": 1440,
+    "category": "Gatherings",
+    "focal": {
+      "x": 48,
+      "y": 54
+    },
+    "order": 9,
+    "source": "Hotel management / DSC_2419.JPG"
+  },
+  {
+    "id": "foyer-passage",
+    "src": "/images/venues/foyer-passage.webp",
+    "alt": "View through the entrance from the foyer towards the banquet seating",
+    "caption": "Looking into the hall",
+    "width": 2160,
+    "height": 1440,
+    "category": "Gatherings",
+    "focal": {
+      "x": 54,
+      "y": 52
+    },
+    "order": 10,
+    "source": "Hotel management / DSC_2424.JPG"
+  }
+]

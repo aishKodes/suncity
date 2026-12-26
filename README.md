@@ -35,7 +35,7 @@ npm start -- --port 3001
 - Tailored events, dining and gallery pages, plus redesigned story, contact, local, policy and journal layouts.
 - A layered CSS solar sculpture with restrained motion, mouse response and static reduced-motion/touch behavior.
 - Native dialog navigation, accessible gallery controls, deliberately composed mobile layouts and sticky booking access.
-- The gallery has 74 property photos and eight approved guest portraits. The guest album also appears on the homepage and guest reviews page, separate from review excerpts. The tour pages have 11 credited Odisha images, 11 dedicated itineraries and route-specific enquiries.
+- The gallery has 59 property photos (including ten current venue photographs) and eight approved guest portraits. The guest album also appears on the homepage and guest reviews page, separate from review excerpts. The tour pages have 11 credited Odisha images, 11 dedicated itineraries and route-specific enquiries.
 - Transparent SwiftBook handoffs with verified provider category labels. Non-AC availability goes to reservations.
 - Contact and event enquiries support a delivery webhook or guest-sent drafts. Room and sightseeing requests prepare a personalised message for email or WhatsApp.
 - Patched Next.js 16.4.6 and compatible dependency security updates.

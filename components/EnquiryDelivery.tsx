@@ -46,7 +46,7 @@ export function useEnquiryDelivery() {
             encodeURIComponent(draft.body)
           }
         >
-          {manager ? "Email the manager" : "Open email"}{" "}
+          {manager ? "Email the Group General Manager" : "Open email"}{" "}
           <ArrowUpRight aria-hidden="true" />
         </a>
         {!manager && (

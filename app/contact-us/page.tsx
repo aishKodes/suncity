@@ -63,7 +63,7 @@ export default function ContactPage() {
               <a href={"mailto:" + hotelFacts.emails[1].value}>
                 <Mail aria-hidden="true" />
                 <span>
-                  <small>Management &amp; guest feedback</small>
+                  <small>Group General Manager</small>
                   {hotelFacts.emails[1].value}
                 </span>
               </a>

@@ -53,7 +53,11 @@ export function PhotoButton({
         alt={photo.alt}
         fill
         sizes={sizes}
-        quality={photo.category === "Guests" ? 85 : 75}
+        quality={
+          photo.category === "Guests" || photo.category === "Gatherings"
+            ? 85
+            : 75
+        }
         loading={priority ? "eager" : "lazy"}
         fetchPriority={priority ? "high" : undefined}
         draggable={false}

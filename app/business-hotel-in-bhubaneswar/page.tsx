@@ -6,7 +6,7 @@ const page: GrowthPage = {
   title: "Corporate & Business Stays in Bhubaneswar",
   description:
     "Bring business stays, focused meetings, presentations and company gatherings together at Hotel The Suncity in Patrapada.",
-  image: "/images/property/conference.jpg",
+  image: "/images/venues/hall-seating.webp",
   introTitle: (
     <>
       A clearer setting

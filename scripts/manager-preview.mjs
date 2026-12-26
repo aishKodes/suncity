@@ -59,10 +59,10 @@ summary{cursor:pointer;text-align:center;color:#694821}li{margin-bottom:8px}
 <div><button data-size="1440">Desktop</button> <button data-size="768">Tablet</button> <button data-size="390">Mobile</button></div></nav></header>
 <details class="note"><summary>For management review · Details to confirm before launch</summary><ul>
 <li>Confirm each room photograph, the current tariff card and which options guests can book online.</li>
-<li>Please supply the latest property and banquet photographs. These screens use the most recent available hotel collection. Confirm the restaurant name and any current menu or dining images.</li>
+<li>Please review the updated banquet photographs. Confirm the restaurant name and any current menu or dining images.</li>
 <li>Book now currently opens SwiftBook. Please supply the BookingGenie property ID, booking address and integration instructions.</li>
 <li>Check the guest enquiry process with the reservation team.</li>
-<li>Review the suggested tour routes, transport arrangements and guest feedback excerpts. The team will quote tour prices on request.</li>
+<li>The tours and packages are unchanged. Please check the Google and Tripadvisor links on the live preview.</li>
 </ul></details>
 <figure><figcaption id="count" aria-live="polite"></figcaption><img id="screen" alt="Hotel website"></figure>
 <script>

@@ -1,3 +1,4 @@
+import venueSelection from "./venue-photography.json";
 import managementSelection from "./management-photography.json";
 import suppliedPhotos from "./property-photography.json";
 import expandedPhotos from "./expanded-photography.json";
@@ -165,71 +166,6 @@ const legacyPhotos: HotelPhoto[] = [
   ),
   photo(
     {
-      id: "banquet",
-      src: original + "banquet/banquet-wide.jpg",
-      alt: "The Suncity banquet hall with timber ceilings and event seating",
-      caption: "The banquet hall / Room for an occasion",
-      width: 1000,
-      height: 667,
-      category: "Gatherings",
-      focal: { x: 50, y: 55 },
-      source: hotelSite + "our-services/banquet-hall-bhubaneswar/",
-    },
-    10,
-  ),
-  photo(
-    {
-      id: "banquet-tables",
-      src: original + "banquet/banquet-tables.jpg",
-      alt: "A table arrangement photographed in the hotel’s event spaces",
-      caption: "An event arrangement / Tables and gathering space",
-      width: 720,
-      height: 480,
-      category: "Gatherings",
-    },
-    11,
-  ),
-  photo(
-    {
-      id: "banquet-seating",
-      src: original + "banquet/banquet-seating.jpg",
-      alt: "Seated event arrangement at Hotel The Suncity",
-      caption: "A gathering, arranged / Original hotel photograph",
-      width: 1000,
-      height: 667,
-      category: "Gatherings",
-      source: hotelSite + "our-services/banquet-hall-bhubaneswar/",
-    },
-    12,
-  ),
-  photo(
-    {
-      id: "conference",
-      src: original + "banquet/conference-hall.jpg",
-      alt: "The hotel’s photographed conference and gathering space",
-      caption: "Conference space / A place for ideas",
-      width: 920,
-      height: 613,
-      category: "Gatherings",
-      source: hotelSite + "our-services/conference-hall-bhubaneswar/",
-    },
-    13,
-  ),
-  photo(
-    {
-      id: "party",
-      src: original + "banquet/party-hall.jpg",
-      alt: "Party hall space photographed at Hotel The Suncity",
-      caption: "The party hall / A reason to come together",
-      width: 920,
-      height: 613,
-      category: "Gatherings",
-      source: hotelSite + "our-services/party-hall/",
-    },
-    14,
-  ),
-  photo(
-    {
       id: "corridor",
       src: original + "architecture/corridor-wide.jpg",
       alt: "Timber and cream tones along an interior corridor",
@@ -305,18 +241,8 @@ const managementPhotos: HotelPhoto[] = [
 ];
 
 const excluded = new Set([
-  "banquet",
-  "banquet-seating",
-  "banquet-tables",
-  "banquet-table-detail",
-  "banquet-ceiling",
   "executive-perspective",
   "exterior-daylight",
-  "banquet-evening",
-  "banquet-lighting",
-  "banquet-perspectives",
-  "event-hall-empty",
-  "banquet-evening-table",
   "non-ac-restored",
   "executive-bathroom-restored",
   "room-writing-desk",
@@ -329,31 +255,38 @@ const excluded = new Set([
   "reception-daylight",
   "stairwell-daylight",
 ]);
+// Keep earlier venue files addressable for legacy links, outside the active collection.
+export const banquetPhotos = venueSelection as HotelPhoto[];
 const currentPhotos = [
-  ...suppliedPhotos,
-  ...expandedPhotos,
-  ...managementSelection,
-  ...managementPhotos,
-].filter(({ id }) => !excluded.has(id)) as HotelPhoto[];
+  ...banquetPhotos,
+  ...[
+    ...suppliedPhotos,
+    ...expandedPhotos,
+    ...managementSelection,
+    ...managementPhotos,
+  ].filter(
+    ({ id, category }) => category !== "Gatherings" && !excluded.has(id),
+  ),
+] as HotelPhoto[];
 const openingOrder = [
   "executive",
   "reception-window-seating",
-  "banquet-at-the-table",
+  "hall-seating",
   "premium-restored",
   "corridor-portrait",
   "standard-non-ac",
-  "conference-last-row",
+  "foyer-entry",
   "superior-restored",
   "staircase-mural",
   "exterior-evening-front",
   "premium-bed",
-  "banquet-hall-perspective",
+  "hall-tables",
   "room-turned-down",
-  "banquet-arrival",
+  "foyer-doorway",
   "lounge-windows",
-  "banquet-dividing-mirror",
+  "hall-layout",
   "room-corner-portrait",
-  "banquet-by-window",
+  "foyer-ceiling",
 ];
 export const guestPhotos = guestSelection as HotelPhoto[];
 export const propertyPhotos: HotelPhoto[] = [
@@ -399,7 +332,7 @@ export const heroScenes = [
     action: "Discover the hotel",
   },
   {
-    photo: photoById("banquet-at-the-table"),
+    photo: photoById("hall-seating"),
     label: "Banquet hall",
     href: "/our-services/banquet-hall-bhubaneswar/",
     action: "Plan a celebration",
@@ -412,11 +345,6 @@ export const lookbookPhotos = [
   "stairwell",
   "arrival-passage",
   "exterior",
-].map(photoById);
-export const banquetPhotos = [
-  "banquet-hall-perspective",
-  "banquet-aisle",
-  "banquet-corner-tables",
 ].map(photoById);
 
 /** Valid Next.js optimizer widths; original files remain the maximum native source. */

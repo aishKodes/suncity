@@ -187,9 +187,9 @@ export const contentAudit: ContentFact[] = [
     topic: "Rights and asset freshness",
     status: "MISSING",
     finding:
-      "The local preview uses existing management photography, including the available banquet shoot. The manager has promised updated property and banquet photographs.",
+      "Management supplied ten distinct views of the banquet hall and entrance. The gallery uses these in place of all previous event photographs.",
     sources: [`${hotel}/gallery/`],
     publicTreatment:
-      "The eight guest portraits are approved. Confirm room assignments and replace provisional venue photos as new ones arrive.",
+      "The eight guest portraits are approved. Confirm room assignments and the remaining dining details before launch.",
   },
 ];

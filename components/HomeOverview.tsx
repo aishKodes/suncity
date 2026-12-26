@@ -39,11 +39,11 @@ const highlights = [
   "room-turned-down",
   "corridor-portrait",
   "staircase-mural",
-  "banquet-at-the-table",
-  "conference-last-row",
-  "banquet-by-window",
-  "banquet-arrival",
-  "banquet-dividing-mirror",
+  "hall-tables",
+  "hall-seating",
+  "foyer-entry",
+  "foyer-doorway",
+  "hall-layout",
   "exterior-evening-front",
 ].map(photoById);
 
