@@ -1,3 +1,4 @@
+import { tourPath, tours } from "@/content/tours";
 import type { MetadataRoute } from "next";
 import { localPages, posts, rooms, services } from "@/content/site-content";
 
@@ -58,6 +59,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
   const detail: MetadataRoute.Sitemap = [
     "/sightseeing-tours/",
+    ...tours.map((t) => tourPath(t.id)),
     "/guest-reviews/",
     ...rooms.map((room) => room.href),
     ...services.map((service) => service.href),

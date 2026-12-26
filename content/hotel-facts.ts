@@ -14,11 +14,7 @@ if (bookingGenieUrl) {
     );
   }
 }
-const whatsapp =
-  process.env.NEXT_PUBLIC_HOTEL_WHATSAPP?.replace(/[^0-9]/g, "") ||
-  "919937829504";
-if (!/^[1-9][0-9]{7,14}$/.test(whatsapp))
-  throw new Error("Use an international WhatsApp number with country code.");
+const whatsapp = "919937829504";
 export function whatsappLink(message: string) {
   return "https://wa.me/" + whatsapp + "?text=" + encodeURIComponent(message);
 }
@@ -43,11 +39,10 @@ export const hotelFacts = {
   phone: {
     value: "+91 99378 29504",
     verified: true,
-    source: "existing-site",
+    source: "hotel-management",
   } satisfies SourcedValue<string>,
-  phoneHref: "tel:+919937829504",
-  reception: { value: "+91 674 247 0355", href: "tel:+916742470355" },
-  alternate: { value: "+91 98232 59841", href: "tel:+919823259841" },
+  phoneHref: "tel:+" + whatsapp,
+  reception: { value: "0674 2470355" },
   whatsappHref: whatsappLink(
     "Hello Hotel The Suncity, I would like to make an enquiry.",
   ),
@@ -55,12 +50,12 @@ export const hotelFacts = {
     {
       value: "reservationhotelsuncity@gmail.com",
       verified: true,
-      source: "existing-site",
+      source: "hotel-management",
     },
     {
       value: "ggmsuncity@gmail.com",
       verified: true,
-      source: "existing-site",
+      source: "hotel-management",
     },
   ] satisfies SourcedValue<string>[],
   booking: {
@@ -71,7 +66,11 @@ export const hotelFacts = {
     parameterSupportVerified: false,
   },
   directionsUrl:
-    "https://www.google.com/maps/search/?api=1&query=Hotel%20The%20Suncity%20Patrapada%20Bhubaneswar%20751019",
+    "https://www.google.com/maps/search/?api=1&query=Suncity%20Hotel%20Patrapada%20Bhubaneswar&query_place_id=ChIJ_____8unGToRbcDplPsJIAM",
+  googleReview:
+    "https://search.google.com/local/writereview?placeid=ChIJ_____8unGToRbcDplPsJIAM",
+  tripadvisor:
+    "https://www.tripadvisor.in/Hotel_Review-g297661-d12952894-Reviews-Hotel_the_Suncity-Bhubaneswar_Khurda_District_Odisha.html",
   mapEmbedUrl:
     "https://maps.google.com/maps?q=Hotel%20The%20Suncity%20Patrapada%20Bhubaneswar%20Odisha%20751019&t=m&z=15&output=embed&iwloc=near",
   rooms: {

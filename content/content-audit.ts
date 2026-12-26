@@ -26,7 +26,7 @@ export const contentAudit: ContentFact[] = [
       "The hotel publishes +91 9937829504, reservationhotelsuncity@gmail.com and ggmsuncity@gmail.com.",
     sources: [`${hotel}/contact-us/`, `${hotel}/`],
     publicTreatment:
-      "Direct call and email links, including reception on +91 674 247 0355 and the alternate mobile +91 98232 59841 supplied by management.",
+      "Management confirmed 24×7 mobile and WhatsApp on +91 99378 29504 and the landline 0674 2470355.",
   },
   {
     topic: "Room category names",
@@ -168,12 +168,12 @@ export const contentAudit: ContentFact[] = [
   },
   {
     topic: "WhatsApp",
-    status: "MISSING",
+    status: "VERIFIED",
     finding:
-      "The phone is published; authorization/ownership as a WhatsApp contact is not established.",
+      "Management confirmed the reservations mobile for 24×7 calls and WhatsApp on 26 December 2026.",
     sources: [`${hotel}/contact-us/`],
     publicTreatment:
-      "The local review uses the published mobile. Confirm or replace NEXT_PUBLIC_HOTEL_WHATSAPP with the authorised number and test with the hotel before publishing.",
+      "All WhatsApp enquiries use the official reservations number confirmed by management.",
   },
   {
     topic: "Enquiry delivery",
@@ -190,6 +190,6 @@ export const contentAudit: ContentFact[] = [
       "The local preview uses existing management photography, including the available banquet shoot. The manager has promised updated property and banquet photographs.",
     sources: [`${hotel}/gallery/`],
     publicTreatment:
-      "Retain sources and request owner clearance and a new property shoot before release.",
+      "The eight guest portraits are approved. Confirm room assignments and replace provisional venue photos as new ones arrive.",
   },
 ];

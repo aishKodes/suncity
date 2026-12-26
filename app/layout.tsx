@@ -9,6 +9,7 @@ import "./globals.css";
 import "./cinematic.css";
 import "./overhaul.css";
 import "./suncity.css";
+import "./hospitality.css";
 
 const displayFont = Bodoni_Moda({
   variable: "--font-display",

@@ -129,26 +129,72 @@ for (const [engine, width] of [
         assert.ok(await page.locator(".rate-enquiry").isVisible());
       }
     });
-    await test("All four itineraries have relevant stops and working quote options", async () => {
+    await test("All eleven tour pages, stops, enquiry links and trip details", async () => {
       await goto("/sightseeing-tours/");
-      const routes = page.locator(".tour-spread");
-      assert.equal(await routes.count(), 4);
-      for (const [i, route] of (await routes.all()).entries()) {
-        await route.locator(".route-details summary").click();
+      const links = await page
+        .locator(".journey-card .journey-actions")
+        .evaluateAll((rows) =>
+          rows.map((row) =>
+            Array.from(row.querySelectorAll("a"), (link) =>
+              link.getAttribute("href"),
+            ),
+          ),
+        );
+      assert.equal(new Set(links.map((pair) => pair[0])).size, 11);
+      for (const [i, [path, enquire]] of links.entries()) {
+        assert.equal(enquire, path + "#enquire");
+        await goto(enquire);
+        const route = page.locator(".route-page");
         const stops = await route.locator("ol").innerText();
         for (const place of [
-          ["Lingaraj", "Khandagiri", "Dhauli", "Nandankanan", "Mukteswar"],
+          [
+            "Lingaraj",
+            "Khandagiri",
+            "Dhauli",
+            "Parashurameswar",
+            "Rajarani",
+            "Mukteswar",
+          ],
           ["Jagannath", "Puri Beach", "Gundicha"],
           ["Konark Sun Temple", "Chandrabhaga", "Ramachandi"],
+          ["Nandankanan", "Botanical Garden"],
+          ["Satapada", "Chilika Lake", "regulations"],
+          ["Bhubaneswar", "Puri", "Konark"],
+          ["Dhauli", "Puri"],
+          ["Satapada", "Puri"],
+          ["Rajarani", "Konark"],
+          ["Nandankanan", "Puri"],
           ["Chilika Lake"],
         ][i])
-          assert.ok(stops.includes(place));
-        await route.locator(".tour-request summary").click();
+          assert.ok(stops.includes(place), path + " " + place);
+        assert.equal(await route.locator(".route-overview dd").count(), 3);
+        assert.equal(
+          await route
+            .locator('.tour-request a[href^="https://wa.me/919937829504?"]')
+            .count(),
+          1,
+        );
+        assert.equal(
+          await route
+            .locator(
+              '.tour-request a[href^="mailto:reservationhotelsuncity@gmail.com?"]',
+            )
+            .count(),
+          1,
+        );
+        assert.equal(
+          await route
+            .locator('.tour-request a[href="tel:+919937829504"]')
+            .count(),
+          1,
+        );
         await route.getByLabel("Travellers").selectOption("4");
         await route.locator("textarea").fill("Hotel pickup & return");
-        await route.locator("input").fill(daysFromNow(21));
+        await route.locator('input[type="date"]').fill(daysFromNow(21));
+        await route.getByLabel("Include a room quote").check();
         const duration = route.getByLabel("Duration");
-        if (i === 3) await duration.selectOption({ label: "Custom duration" });
+        if (path.endsWith("/custom/"))
+          await duration.selectOption({ label: "Custom duration" });
         for (const link of await route
           .locator('.tour-request a:not([href^="tel:"])')
           .all()) {
@@ -156,11 +202,12 @@ for (const [engine, width] of [
           const message =
             url.searchParams.get("text") || url.searchParams.get("body");
           for (const expected of [
-            await route.locator("h2").innerText(),
+            await route.locator("h1").innerText(),
             "Travellers: 4",
             daysFromNow(21),
             await duration.inputValue(),
             "Hotel pickup & return",
+            "Please also quote for rooms",
           ])
             assert.ok(message.includes(expected), expected);
         }
@@ -188,7 +235,9 @@ for (const [engine, width] of [
       const portraits = album.locator(".photo-button");
       assert.equal(await portraits.count(), 8);
       assert.equal(
-        await page.locator("#reviews img, #guest-photos blockquote").count(),
+        await page
+          .locator("#reviews img[src*='guests'], #guest-photos blockquote")
+          .count(),
         0,
       );
       await portraits.nth(2).click();
@@ -208,6 +257,22 @@ for (const [engine, width] of [
       await goto("/guest-reviews/");
       assert.equal(
         await page
+          .locator(
+            '.review-sources a[href*="writereview?placeid=ChIJ_____8unGToRbcDplPsJIAM"] img',
+          )
+          .count(),
+        1,
+      );
+      assert.equal(
+        await page
+          .locator(
+            '.review-sources a[href*="tripadvisor.in/Hotel_Review-g297661-d12952894-"] img',
+          )
+          .count(),
+        1,
+      );
+      assert.equal(
+        await page
           .locator('blockquote[cite^="https://www.makemytrip.com"]')
           .count(),
         3,
@@ -220,7 +285,7 @@ for (const [engine, width] of [
       );
       assert.equal(
         await page
-          .locator('.feedback-invite a[href="tel:+916742470355"]')
+          .locator('.feedback-invite a[href="tel:+919937829504"]')
           .count(),
         1,
       );

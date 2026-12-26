@@ -16,7 +16,8 @@ const pages = {
   conference: "Conference hall",
   dining: "Restaurant",
   business: "Corporate & business stays",
-  tours: "Sightseeing & tours",
+  tours: "Odisha tours & travel packages",
+  package: "Bhubaneswar itinerary",
   "tour-request": "Tour enquiry",
   destination: "Destination guide",
   gallery: "Gallery",
@@ -60,7 +61,7 @@ summary{cursor:pointer;text-align:center;color:#694821}li{margin-bottom:8px}
 <li>Confirm each room photograph, the current tariff card and which options guests can book online.</li>
 <li>Please supply the latest property and banquet photographs. These screens use the most recent available hotel collection. Confirm the restaurant name and any current menu or dining images.</li>
 <li>Book now currently opens SwiftBook. Please supply the BookingGenie property ID, booking address and integration instructions.</li>
-<li>Confirm WhatsApp service on +91 99378 29504, and where the hotel wants to receive online enquiries.</li>
+<li>Check the guest enquiry process with the reservation team.</li>
 <li>Review the suggested tour routes, transport arrangements and guest feedback excerpts. The team will quote tour prices on request.</li>
 </ul></details>
 <figure><figcaption id="count" aria-live="polite"></figcaption><img id="screen" alt="Hotel website"></figure>

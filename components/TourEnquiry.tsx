@@ -15,22 +15,30 @@ export function TourEnquiry({
   const [duration, setDuration] = useState(options[0]);
   const [people, setPeople] = useState("2");
   const [date, setDate] = useState("");
+  const [stay, setStay] = useState(false);
   const [notes, setNotes] = useState("");
   const request = [
     "Hello Hotel The Suncity, please quote for the " + name + ".",
     "Duration: " + duration,
     "Travellers: " + people,
     "Date: " + (date || "Flexible"),
+    stay ? "Please also quote for rooms at Hotel The Suncity." : "",
     notes.trim(),
     "Please include transport, pickup and any additional charges.",
   ]
     .filter(Boolean)
     .join("\n");
   return (
-    <details className="tour-request">
-      <summary>
-        Enquire now <span aria-hidden="true">+</span>
-      </summary>
+    <section
+      className="tour-request"
+      id="enquire"
+      aria-labelledby="request-heading"
+    >
+      <p className="kicker">Contact Hotel The Suncity</p>
+      <h2 id="request-heading">
+        Enquire <em>now</em>
+      </h2>
+      <p className="selected-tour">{name}</p>
       <div className="tour-options">
         <label>
           Duration
@@ -53,7 +61,7 @@ export function TourEnquiry({
           </select>
         </label>
         <label>
-          Preferred date
+          Preferred date (optional)
           <input
             type="date"
             value={date}
@@ -71,9 +79,17 @@ export function TourEnquiry({
           />
         </label>
       </div>
+      <label className="tour-stay">
+        <input
+          type="checkbox"
+          checked={stay}
+          onChange={(e) => setStay(e.currentTarget.checked)}
+        />
+        Include a room quote
+      </label>
       <p>
-        Send your enquiry by WhatsApp or email for a price and confirmed
-        itinerary.
+        Send your details to Reservations for an itemised quote. Sending an
+        enquiry does not book a tour.
       </p>
       {date && date < today ? (
         <p role="alert">Please select today or a future date.</p>
@@ -100,7 +116,7 @@ export function TourEnquiry({
             }
           >
             <Mail aria-hidden="true" />
-            Email
+            Email reservations
           </a>
           <a className="text-link" href={hotelFacts.phoneHref}>
             <Phone aria-hidden="true" />
@@ -108,6 +124,6 @@ export function TourEnquiry({
           </a>
         </div>
       )}
-    </details>
+    </section>
   );
 }

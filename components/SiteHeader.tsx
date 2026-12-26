@@ -14,6 +14,7 @@ const links = [
   { label: "Dining", href: "/our-services/restaurant/" },
   { label: "Tours", href: "/sightseeing-tours/" },
   { label: "Gallery", href: "/gallery/" },
+  { label: "Reviews", href: "/guest-reviews/" },
   { label: "About us", href: "/about-us/" },
 ];
 const directory = [
@@ -31,8 +32,9 @@ const directory = [
     label: "Corporate & business stays",
     href: "/business-hotel-in-bhubaneswar/",
   },
+  { label: "Family stays", href: "/family-hotel-in-bhubaneswar/" },
+  { label: "Seasonal offers", href: "/#offers" },
   { label: "Bhubaneswar guide", href: "/near-by-tourists-attractions/" },
-  { label: "Guest reviews", href: "/guest-reviews/" },
   { label: "Contact us", href: "/contact-us/" },
 ];
 

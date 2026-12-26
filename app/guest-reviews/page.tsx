@@ -6,7 +6,7 @@ import {
 import { pageMetadata } from "@/content/metadata";
 
 export const metadata = pageMetadata({
-  title: "Guest Reviews & Feedback",
+  title: "Guest Reviews & Guest Experiences",
   description:
     "See the guest photo album, read reviews of Hotel The Suncity in Bhubaneswar and share feedback directly with the hotel manager.",
   path: "/guest-reviews/",

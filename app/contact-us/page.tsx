@@ -38,24 +38,17 @@ export default function ContactPage() {
               <a href={hotelFacts.phoneHref} data-track="call_click">
                 <Phone aria-hidden="true" />
                 <span>
-                  <small>Call reservations</small>
+                  <small>24×7 reservations</small>
                   {hotelFacts.phone.value}
                 </span>
               </a>
-              <a href={hotelFacts.reception.href}>
+              <div className="contact-landline">
                 <Phone aria-hidden="true" />
                 <span>
-                  <small>Reception</small>
+                  <small>24×7 landline</small>
                   {hotelFacts.reception.value}
                 </span>
-              </a>
-              <a href={hotelFacts.alternate.href}>
-                <Phone aria-hidden="true" />
-                <span>
-                  <small>Alternate mobile</small>
-                  {hotelFacts.alternate.value}
-                </span>
-              </a>
+              </div>
               <a
                 href={hotelFacts.whatsappHref}
                 target="_blank"
@@ -64,7 +57,7 @@ export default function ContactPage() {
               >
                 <MessageCircle aria-hidden="true" />
                 <span>
-                  <small>Message the hotel</small>WhatsApp enquiries
+                  <small>24×7 WhatsApp</small>Message reservations
                 </span>
               </a>
               <a href={"mailto:" + hotelFacts.emails[1].value}>

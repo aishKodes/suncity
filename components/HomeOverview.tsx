@@ -18,10 +18,10 @@ import { PhotoButton } from "./PhotoButton";
 import { EventDiscovery } from "./EventDiscovery";
 import { FAQSection } from "./FAQSection";
 import { GuestAlbum, GuestReviews } from "./GuestReviews";
-import { hotelFacts } from "@/content/hotel-facts";
+import { hotelFacts, whatsappLink } from "@/content/hotel-facts";
 import { rooms } from "@/content/site-content";
 import { photoById, propertyPhotos } from "@/content/photography";
-import { tours } from "@/content/tours";
+import { tours, tourPath, destinations } from "@/content/tours";
 
 const amenities = [
   [Wifi, "Guest Wi-Fi"],
@@ -130,22 +130,23 @@ export function HomeOverview() {
           <div>
             <p className="kicker">Sightseeing &amp; tour packages</p>
             <h2>
-              A day in <em>Odisha</em>
+              Explore <em>Odisha</em>
             </h2>
           </div>
           <Link className="text-link" href="/sightseeing-tours/">
-            All tours &amp; custom trips <ArrowUpRight aria-hidden="true" />
+            All {tours.length} tours &amp; custom trips{" "}
+            <ArrowUpRight aria-hidden="true" />
           </Link>
         </div>
         <div className="tour-cards">
           {tours.slice(0, 3).map((tour) => (
-            <Link href={"/sightseeing-tours/#" + tour.id} key={tour.id}>
+            <Link href={tourPath(tour.id)} key={tour.id}>
               <div>
                 <Image
                   src={"/images/odisha/" + tour.photo + ".webp"}
                   fill
                   sizes="(max-width:700px) 90vw, 30vw"
-                  alt={tour.alt}
+                  alt={destinations[tour.photo]}
                 />
               </div>
               <small>{tour.duration}</small>
@@ -158,6 +159,42 @@ export function HomeOverview() {
         <Link className="photo-credit" href="/sightseeing-tours/#credits">
           Destination photo credits
         </Link>
+      </section>
+      <section className="stay-plans" id="offers">
+        <div className="container">
+          <div>
+            <p className="kicker">Plan your stay</p>
+            <h2>
+              Seasonal <em>offers</em>
+            </h2>
+            <p>
+              Tell us your dates and how many people are travelling.
+              Reservations can check which rates, meals and seasonal offers
+              apply to your stay.
+            </p>
+            <a
+              className="text-link"
+              href={whatsappLink(
+                "Hello Hotel The Suncity, could you check current seasonal offers, available rooms and meal plans for my stay?",
+              )}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Ask about current offers <ArrowUpRight aria-hidden="true" />
+            </a>
+          </div>
+          <nav aria-label="Ways to stay">
+            <Link href="/family-hotel-in-bhubaneswar/">
+              Family stays <ArrowUpRight aria-hidden="true" />
+            </Link>
+            <Link href="/business-hotel-in-bhubaneswar/">
+              Business travel <ArrowUpRight aria-hidden="true" />
+            </Link>
+            <Link href="/sightseeing-tours/">
+              Odisha holidays <ArrowUpRight aria-hidden="true" />
+            </Link>
+          </nav>
+        </div>
       </section>
       <GuestReviews />
       <GuestAlbum />

@@ -25,12 +25,9 @@ export default function Home() {
           "@id": "https://hotelthesuncity.com/#hotel",
           name: hotelFacts.name,
           url: "https://hotelthesuncity.com/",
-          telephone: [
-            hotelFacts.phone.value,
-            hotelFacts.reception.value,
-            hotelFacts.alternate.value,
-          ],
-          email: hotelFacts.emails[0].value,
+          telephone: [hotelFacts.phone.value, hotelFacts.reception.value],
+          email: hotelFacts.emails.map((email) => email.value),
+          hasMap: hotelFacts.directionsUrl,
           address: {
             "@type": "PostalAddress",
             streetAddress:
@@ -43,6 +40,7 @@ export default function Home() {
           image:
             "https://hotelthesuncity.com/images/property/reception-arrival.jpg",
           sameAs: [
+            hotelFacts.tripadvisor,
             hotelFacts.social.facebook,
             hotelFacts.social.x,
             hotelFacts.social.youtube,

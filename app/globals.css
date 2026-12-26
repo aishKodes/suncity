@@ -2078,14 +2078,14 @@
     display: grid;
     margin-top: 40px;
   }
-  .contact-methods > a {
+  .contact-methods > :is(a, .contact-landline) {
     display: flex;
     align-items: start;
     gap: 20px;
     padding-block: 24px;
     border-top: 1px solid var(--line);
   }
-  .contact-methods > a > svg {
+  .contact-methods > :is(a, .contact-landline) > svg {
     width: 18px;
     height: 18px;
     margin-top: 4px;

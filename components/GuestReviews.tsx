@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { hotelFacts } from "@/content/hotel-facts";
@@ -24,10 +25,72 @@ export function GuestReviews({ full = false }: { full?: boolean }) {
       id="reviews"
     >
       <div className="container">
-        <p className="kicker">Guest reviews</p>
+        <p className="kicker">
+          {full ? "Hotel The Suncity · Bhubaneswar" : "Guest reviews"}
+        </p>
         <Heading>
-          In our guests’ <em>words</em>
+          {full ? (
+            <>
+              Guest reviews &amp; <em>guest experiences</em>
+            </>
+          ) : (
+            <>
+              In our guests’ <em>words</em>
+            </>
+          )}
         </Heading>
+        {full && (
+          <div className="review-sources">
+            <a
+              aria-label="Write a Google review for Hotel The Suncity"
+              href={hotelFacts.googleReview}
+              target="_blank"
+              rel="noreferrer"
+            >
+              <Image
+                src="/images/reviews/google.png"
+                width={38}
+                height={38}
+                alt=""
+                unoptimized
+              />
+              <span>
+                <strong>Google Reviews</strong>Write a review
+              </span>
+              <ArrowUpRight aria-hidden="true" />
+            </a>
+            <a
+              aria-label="Read Hotel The Suncity reviews on Tripadvisor"
+              href={hotelFacts.tripadvisor}
+              target="_blank"
+              rel="noreferrer"
+            >
+              <Image
+                src="/images/reviews/tripadvisor.svg"
+                width={43}
+                height={43}
+                alt=""
+                unoptimized
+              />
+              <span>
+                <strong>Tripadvisor</strong>Read hotel reviews
+              </span>
+              <ArrowUpRight aria-hidden="true" />
+            </a>
+          </div>
+        )}
+        {full && (
+          <p className="review-ratings">
+            December 2026 ratings ·{" "}
+            <a href={hotelFacts.directionsUrl} target="_blank" rel="noreferrer">
+              Google 4.1/5
+            </a>{" "}
+            <span aria-hidden="true">·</span>{" "}
+            <a href={hotelFacts.tripadvisor} target="_blank" rel="noreferrer">
+              Tripadvisor 4.1/5
+            </a>
+          </p>
+        )}
         <div className="voice-list">
           {feedback.slice(0, full ? 3 : 1).map((item) => (
             <figure key={item.quote}>
@@ -118,7 +181,7 @@ export function GuestFeedback() {
         <p>
           Tell the manager what worked well or what we could improve. Include
           your stay dates so the team can follow up. If you’re still at the
-          hotel, call reception for help now.
+          hotel, call the hotel for help now.
         </p>
         <div className="action-pair">
           <a
@@ -131,8 +194,8 @@ export function GuestFeedback() {
           >
             Email the manager <ArrowUpRight aria-hidden="true" />
           </a>
-          <a className="text-link" href={hotelFacts.reception.href}>
-            Call reception <ArrowUpRight aria-hidden="true" />
+          <a className="text-link" href={hotelFacts.phoneHref}>
+            Call the hotel <ArrowUpRight aria-hidden="true" />
           </a>
         </div>
       </div>

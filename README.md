@@ -35,7 +35,7 @@ npm start -- --port 3001
 - Tailored events, dining and gallery pages, plus redesigned story, contact, local, policy and journal layouts.
 - A layered CSS solar sculpture with restrained motion, mouse response and static reduced-motion/touch behavior.
 - Native dialog navigation, accessible gallery controls, deliberately composed mobile layouts and sticky booking access.
-- The gallery has 74 property photos and eight approved guest portraits. The guest album also appears on the homepage and guest reviews page, separate from review excerpts. The tour pages have seven credited Odisha images.
+- The gallery has 74 property photos and eight approved guest portraits. The guest album also appears on the homepage and guest reviews page, separate from review excerpts. The tour pages have 11 credited Odisha images, 11 dedicated itineraries and route-specific enquiries.
 - Transparent SwiftBook handoffs with verified provider category labels. Non-AC availability goes to reservations.
 - Contact and event enquiries support a delivery webhook or guest-sent drafts. Room and sightseeing requests prepare a personalised message for email or WhatsApp.
 - Patched Next.js 16.4.6 and compatible dependency security updates.
@@ -81,7 +81,7 @@ Unverified room areas, occupancies, amenities, venue capacities, prices and revi
 
 ## SEO continuity
 
-The existing routes, canonical domain, sitemap and redirect/retirement rules remain in place. The 101-URL inventory has intentional outcomes: 30 retained pages, 41 permanent redirects and 30 unrelated demo URLs retired with 410 and noindex. The sitemap contains 36 indexable URLs.
+The existing routes, canonical domain, sitemap and redirect/retirement rules remain in place. The 101-URL inventory has intentional outcomes: 30 retained pages, 41 permanent redirects and 30 unrelated demo URLs retired with 410 and noindex. The sitemap contains 47 URLs on the hotel domain.
 
 All 86 available legacy WordPress image files are also retained at their original `/wp-content/uploads/` URLs. Three image URLs were already missing on the old host; see `migration/legacy-media-unavailable.json`. They need a WordPress backup to recover. The compatibility archive does not supply unverified photos to the new page layouts.
 
@@ -93,6 +93,6 @@ Changing the hotel domain requires final hotel approval. The existing Vercel pro
 
 Set `ENQUIRY_WEBHOOK_URL` to the hotel-approved HTTP endpoint for real form delivery. Without it, guests choose a prepared email or WhatsApp draft and send it themselves. Local fixture tests do not verify real hotel receipt.
 
-The default booking provider is SwiftBook. After verifying the hotel’s BookingGenie details, set NEXT_PUBLIC_BOOKINGGENIE_URL to the full property-specific HTTPS link and rebuild. Set NEXT_PUBLIC_HOTEL_WHATSAPP to the approved international number with country code. The guest chooses dates and completes payment with the provider. The separate tariff form prepares an enquiry only.
+The default booking provider is SwiftBook. After verifying the hotel’s BookingGenie details, set NEXT_PUBLIC_BOOKINGGENIE_URL to the full property-specific HTTPS link and rebuild. Hotel management confirmed one number for all calls and WhatsApp enquiries in content/hotel-facts.ts. The guest chooses dates and completes payment with the provider. The separate tariff form prepares an enquiry only.
 
 Before release, reconcile the missing hotel facts and media in the content inventory, approve the policy copy, test the actual enquiry receiver, and review the migration report. The production domain and DNS have not been changed.

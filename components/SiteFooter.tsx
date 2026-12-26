@@ -10,14 +10,21 @@ export function SiteFooter() {
         <div className="site-footer__identity">
           <BrandMark />
           <p>{hotelFacts.address.value}</p>
-          <a href={hotelFacts.reception.href}>{hotelFacts.reception.value}</a>
-          <a href={hotelFacts.alternate.href}>{hotelFacts.alternate.value}</a>
+          <p>24×7 landline · {hotelFacts.reception.value}</p>
+          <a href={hotelFacts.phoneHref}>
+            24×7 mobile · {hotelFacts.phone.value}
+          </a>
           <a href={hotelFacts.whatsappHref} target="_blank" rel="noreferrer">
             WhatsApp enquiries
           </a>
-          <a href={"mailto:" + hotelFacts.emails[1].value}>
-            {hotelFacts.emails[1].value}
-          </a>
+          {hotelFacts.emails.map((email, i) => (
+            <a key={email.value} href={"mailto:" + email.value}>
+              <span className="footer-contact-label">
+                {i === 0 ? "Reservations" : "General manager"}
+              </span>
+              {email.value}
+            </a>
+          ))}
           <div className="footer-socials">
             <a
               href={hotelFacts.social.facebook}
@@ -41,6 +48,7 @@ export function SiteFooter() {
         <div>
           <p className="footer-title">Stay</p>
           <Link href="/rooms/">All rooms</Link>
+          <Link href="/#offers">Seasonal offers</Link>
           {rooms.map((room) => (
             <Link key={room.slug} href={room.href}>
               {room.name}
@@ -76,10 +84,6 @@ export function SiteFooter() {
           <Link href="/wedding-venue-in-bhubaneswar/">Wedding venue</Link>
           <Link href="/news/">Journal</Link>
           <Link href="/contact-us/">Contact</Link>
-          <a href={hotelFacts.phoneHref}>{hotelFacts.phone.value}</a>
-          <a href={`mailto:${hotelFacts.emails[0].value}`}>
-            {hotelFacts.emails[0].value}
-          </a>
           <a href={hotelFacts.directionsUrl} target="_blank" rel="noreferrer">
             Get directions
           </a>

@@ -61,6 +61,27 @@ for (const path of paths) {
   const r = await fetch(origin + path);
   const $ = load(await r.text());
   documents.set(path, $);
+  const footer = $("footer");
+  for (const text of [
+    "0674 2470355",
+    "+91 99378 29504",
+    "reservationhotelsuncity@gmail.com",
+    "ggmsuncity@gmail.com",
+  ])
+    assert.ok(footer.text().includes(text), path + " missing " + text);
+  $('a[href^="tel:"]').each((_, el) =>
+    assert.equal($(el).attr("href"), "tel:+919937829504", path),
+  );
+  $('a[href*="wa.me/"]').each((_, el) =>
+    assert.equal(new URL($(el).attr("href")).pathname, "/919937829504", path),
+  );
+  $('a[href^="mailto:"]').each((_, el) =>
+    assert.match(
+      $(el).attr("href"),
+      /^mailto:(reservationhotelsuncity|ggmsuncity)@gmail\.com(\?|$)/,
+      path,
+    ),
+  );
   const canonical = $("link[rel=canonical]").attr("href");
   const schema = $('script[type="application/ld+json"]')
     .toArray()
@@ -148,6 +169,7 @@ const cases = [
   ["home", "/"],
   ["rooms", "/rooms/"],
   ["tours", "/sightseeing-tours/"],
+  ["package", "/sightseeing-tours/bhubaneswar/"],
   ["reviews", "/guest-reviews/"],
   ["business", "/business-hotel-in-bhubaneswar/"],
   ["executive", "/booking/suite-room/"],
@@ -519,7 +541,10 @@ try {
       report.gallery = livePhotos;
       await p.getByRole("button", { name: "Guests", exact: true }).click();
       assert.equal(await p.locator(".photo-gallery figure").count(), 8);
-      assert.equal(await p.locator('.photo-gallery img[src*="guests"]').count(), 8);
+      assert.equal(
+        await p.locator('.photo-gallery img[src*="guests"]').count(),
+        8,
+      );
       await p.getByRole("button", { name: "Rooms", exact: true }).click();
       assert.match(
         await p.locator(".gallery-collection-count").textContent(),
